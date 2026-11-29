@@ -1,7 +1,7 @@
 {
  "generated": "2026-11-29",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1509082,
+ "rows_scanned": 1509181,
  "data_through": "2026-11-22",
  "years_covered": [
   2000,
@@ -10,7 +10,7 @@
  "years_missing": [
   2008
  ],
- "total_spend": 13237968.63,
+ "total_spend": 13238162.79,
  "gov_year_share": 0.5444,
  "by_year": {
   "2000": 27912.25,
@@ -38,7 +38,7 @@
   "2023": 924539.54,
   "2024": 148725.88,
   "2025": 218989.49,
-  "2026": 166638.81
+  "2026": 166832.97
  },
  "stations": [
   {
@@ -3633,10 +3633,10 @@
     "AM",
     "FM"
    ],
-   "spend": 34448.58,
-   "rows": 113,
+   "spend": 34642.74,
+   "rows": 114,
    "committees": 30,
-   "avg_buy": 304.85,
+   "avg_buy": 303.88,
    "by_year": {
     "2000": 170.0,
     "2001": 145.0,
@@ -3658,7 +3658,8 @@
     "2021": 139.0,
     "2022": 1191.74,
     "2023": 904.0,
-    "2024": 2667.03
+    "2024": 2667.03,
+    "2026": 194.16
    },
    "top_committees": [
     {
@@ -4266,7 +4267,7 @@
    ]
   }
  ],
- "classified_spend": 11192299.98,
+ "classified_spend": 11192494.14,
  "unclassified_tail": {
   "amount": 2045668.65,
   "stations": 254,
@@ -4320,12 +4321,12 @@
   },
   {
    "category": "Cajun / Americana",
-   "spend": 377847.18,
+   "spend": 378041.34,
    "stations": 3,
-   "rows": 766,
+   "rows": 767,
    "committees": 147,
-   "avg_buy": 493.27,
-   "share": 0.0285
+   "avg_buy": 492.88,
+   "share": 0.0286
   },
   {
    "category": "Christian",
@@ -4373,7 +4374,7 @@
   },
   {
    "owner": "Local",
-   "spend": 2251901.76,
+   "spend": 2252095.92,
    "stations": 23,
    "share": 0.1701
   },
@@ -7335,17 +7336,17 @@
     2024,
     2026
    ],
-   "total": 644458.28,
+   "total": 644652.44,
    "categories": [
     {
      "category": "News/Talk",
      "spend": 244088.34,
-     "share": 0.3787
+     "share": 0.3786
     },
     {
      "category": "Black-audience",
      "spend": 183020.65,
-     "share": 0.284
+     "share": 0.2839
     },
     {
      "category": "Unclassified (long tail)",
@@ -7364,8 +7365,8 @@
     },
     {
      "category": "Cajun / Americana",
-     "spend": 18365.28,
-     "share": 0.0285
+     "spend": 18559.44,
+     "share": 0.0288
     },
     {
      "category": "Pop / AC",
@@ -7626,7 +7627,7 @@
    "note": "in the total and shown as its own bucket, but absent from the format breakdown"
   },
   "name_collisions_rejected": {
-   "amount": 9219673.19,
+   "amount": 9219713.26,
    "examples": [
     "WORD",
     "WEST",

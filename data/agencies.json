@@ -2085,11 +2085,11 @@
     }
    },
    "paid": {
-    "total": 9966275,
+    "total": 9967275,
     "media": 2341188,
-    "rows": 2836,
+    "rows": 2838,
     "media_cycle": 148430,
-    "cycle": 1591621,
+    "cycle": 1592621,
     "years": {
      "2000": 22813,
      "2001": 24656,
@@ -2116,7 +2116,7 @@
      "2023": 936326,
      "2024": 391979,
      "2025": 56112,
-     "2026": 207205
+     "2026": 208205
     },
     "committees": 179,
     "top": [
@@ -2173,8 +2173,8 @@
       "f": "6646",
       "n": "Joseph R. McMahon III",
       "p": "OTH",
-      "usd": 56506,
-      "cycle": 56506
+      "usd": 57506,
+      "cycle": 57506
      },
      {
       "f": "1374",
@@ -6812,16 +6812,16 @@
     }
    },
    "paid": {
-    "total": 138656,
+    "total": 147433,
     "media": 3000,
-    "rows": 41,
+    "rows": 45,
     "media_cycle": 3000,
-    "cycle": 138656,
+    "cycle": 147433,
     "years": {
      "2023": 9000,
      "2024": 44987,
      "2025": 6535,
-     "2026": 78134
+     "2026": 86911
     },
     "committees": 5,
     "top": [
@@ -6836,8 +6836,8 @@
       "f": "6646",
       "n": "Joseph R. McMahon III",
       "p": "OTH",
-      "usd": 32669,
-      "cycle": 32669
+      "usd": 41446,
+      "cycle": 41446
      },
      {
       "f": "7532",
@@ -10175,11 +10175,11 @@
     }
    },
    "paid": {
-    "total": 778043,
+    "total": 782543,
     "media": 62780,
-    "rows": 232,
+    "rows": 233,
     "media_cycle": 0,
-    "cycle": 27709,
+    "cycle": 32209,
     "years": {
      "2003": 14498,
      "2004": 2500,
@@ -10201,9 +10201,9 @@
      "2023": 10000,
      "2024": 10000,
      "2025": 3209,
-     "2026": 4500
+     "2026": 9000
     },
-    "committees": 44,
+    "committees": 45,
     "top": [
      {
       "f": "1285",
@@ -10229,6 +10229,13 @@
      {
       "f": "7263",
       "n": "SAL BROCATO",
+      "p": "OTH",
+      "usd": 4500,
+      "cycle": 4500
+     },
+     {
+      "f": "6646",
+      "n": "Joseph R. McMahon III",
       "p": "OTH",
       "usd": 4500,
       "cycle": 4500
@@ -10301,13 +10308,6 @@
       "n": "Allen David Leone Jr.",
       "p": "REP",
       "usd": 25338,
-      "cycle": 0
-     },
-     {
-      "f": "1071",
-      "n": "John D. Georges",
-      "p": "DEM",
-      "usd": 25000,
       "cycle": 0
      }
     ],
@@ -61148,24 +61148,24 @@
    {
     "k": "BUISSONCREATIVESTRATEGIES",
     "n": "Buisson Creative Strategies",
-    "usd": 56506,
-    "cycle": 56506,
+    "usd": 57506,
+    "cycle": 57506,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 56506
+     "2026": 57506
     }
    },
    {
     "k": "JBCOMMUNICATIONS",
     "n": "JB Communications",
-    "usd": 32669,
-    "cycle": 32669,
+    "usd": 41446,
+    "cycle": 41446,
     "media": 0,
     "fcc": true,
     "y": {
      "2025": 6535,
-     "2026": 26134
+     "2026": 34911
     }
    },
    {
@@ -61177,6 +61177,17 @@
     "fcc": true,
     "y": {
      "2026": 10861
+    }
+   },
+   {
+    "k": "ALLERTONAND",
+    "n": "ALLERTON & COMPANY",
+    "usd": 4500,
+    "cycle": 4500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 4500
     }
    }
   ],
