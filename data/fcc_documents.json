@@ -161238,6 +161238,27 @@
    "name_kind": "order",
    "read_at": "2026-10-23T16:07:43Z"
   },
+  "f5408141-1116-4852-90f1-72a3eb713dfc": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Power Coalition for Equity and Justice",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "WVLA",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/POWER OF COALITION AND JUSTICE",
+   "name": "Power of Coalition and Justice WVLA NAB 11.30.26",
+   "uploaded": "2026-11-30T16:21:37-05:00",
+   "name_kind": "request",
+   "read_at": "2026-12-01T12:04:15Z"
+  },
   "f54b47cb-7a30-45a1-83b9-0de1525934bd": {
    "kind": "invoice",
    "layout": "invoice",
@@ -167595,6 +167616,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-01T00:13:06Z",
+ "updated": "2026-12-01T12:04:56Z",
  "blocked": null
 }
