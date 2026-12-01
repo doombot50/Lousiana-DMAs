@@ -1,8 +1,8 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-01",
  "data_through": "2026-11-22",
  "cycle_from": 2023,
- "documents_read": 7679,
+ "documents_read": 7684,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -12509,11 +12509,11 @@
     }
    },
    "paid": {
-    "total": 305221,
+    "total": 306001,
     "media": 22471,
-    "rows": 69,
+    "rows": 70,
     "media_cycle": 0,
-    "cycle": 15888,
+    "cycle": 16667,
     "years": {
      "2004": 41913,
      "2005": 29487,
@@ -12526,7 +12526,7 @@
      "2018": 1000,
      "2019": 26315,
      "2023": 1000,
-     "2026": 14888
+     "2026": 15667
     },
     "committees": 11,
     "top": [
@@ -12534,8 +12534,8 @@
       "f": "2908",
       "n": "Jimmie (Jim) Whitman",
       "p": "REP",
-      "usd": 127006,
-      "cycle": 14888
+      "usd": 127785,
+      "cycle": 15667
      },
      {
       "f": "6205",
@@ -40011,13 +40011,13 @@
    {
     "k": "LEGRANDANDASSOCIATES",
     "n": "Legrand & Associates",
-    "usd": 127006,
-    "cycle": 14888,
+    "usd": 127785,
+    "cycle": 15667,
     "media": 0,
     "fcc": true,
     "y": {
      "2014": 112118,
-     "2026": 14888
+     "2026": 15667
     }
    },
    {

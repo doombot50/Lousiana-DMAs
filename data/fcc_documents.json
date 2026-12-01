@@ -29245,6 +29245,27 @@
    "name_kind": "order",
    "read_at": "2026-10-23T16:07:43Z"
   },
+  "2bbba649-58be-481b-936c-310c5288e070": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 4500.0,
+   "net": 3825.0,
+   "agency": null,
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "38840545",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "blake_miguez_for_congress_invoice_5524516257_1100687513",
+   "uploaded": "2026-11-30T14:55:02-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-01T00:12:20Z"
+  },
   "2bbecb08-c3d0-42cd-ada4-891684226f8a": {
    "kind": "order",
    "layout": "contract",
@@ -30915,6 +30936,27 @@
    "uploaded": "2026-06-27T12:33:42-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-26T22:18:47Z"
+  },
+  "2ebfde2a-23a7-41fc-8a60-4489ed3c071c": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 4500.0,
+   "net": 3825.0,
+   "agency": null,
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "38803228",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "blake_miguez_for_congress_invoice_5524434189_1100683886",
+   "uploaded": "2026-11-30T14:55:01-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-01T00:12:20Z"
   },
   "2ec3160b-3f89-4fbd-8cff-92f8f927b47a": {
    "kind": "order",
@@ -47446,6 +47488,27 @@
    "uploaded": "2026-04-10T16:18:38-04:00",
    "name_kind": "order",
    "read_at": "2026-10-22T16:13:24Z"
+  },
+  "4a176673-c77b-456c-9dc5-e38e3bbc57a9": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 3600.0,
+   "net": 3060.0,
+   "agency": null,
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "38878969",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "blake_miguez_for_congress_invoice_5524567607_1100692514",
+   "uploaded": "2026-11-30T14:55:05-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-01T00:12:20Z"
   },
   "4a1b26e5-e455-44ef-8c22-b7c6cc07609e": {
    "kind": "invoice",
@@ -70002,6 +70065,27 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T17:09:16Z"
   },
+  "6cf3b463-7110-4d0f-81f9-6cb2746ff105": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 4500.0,
+   "net": 3825.0,
+   "agency": null,
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "38816272",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "blake_miguez_for_congress_invoice_5524455547_1100685837",
+   "uploaded": "2026-11-30T14:55:06-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-01T00:12:20Z"
+  },
   "6cf96cc6-f4c6-4fdf-9fd0-5040a7e623a5": {
    "kind": "order",
    "layout": "order",
@@ -78914,6 +78998,27 @@
    "uploaded": "2026-09-21T15:01:15-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T02:21:20Z"
+  },
+  "7a7a6fb0-3641-4c9d-a835-09a57edbf045": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 4500.0,
+   "net": 3825.0,
+   "agency": null,
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "38830688",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "blake_miguez_for_congress_invoice_5524466280_1100687033",
+   "uploaded": "2026-11-30T14:54:58-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-01T00:12:20Z"
   },
   "7a887430-4285-4624-b102-f090ebdcb570": {
    "kind": "order",
@@ -167490,6 +167595,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-11-30T04:25:58Z",
+ "updated": "2026-12-01T00:13:06Z",
  "blocked": null
 }
