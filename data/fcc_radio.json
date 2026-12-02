@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "radio",
- "scraped": "2026-12-01T12:03:08Z",
+ "scraped": "2026-12-02T09:11:14Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "34377",
    "root_folder": "f0ae9f95-558c-277a-75dd-b2e28ffe51cb",
    "profile": "am-profile/wwl",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2017": "38eb5549-6323-1e6d-bd47-90c80751145c",
     "2018": "73751ad0-9e0e-9d04-16a4-de57a6bc586f",
@@ -984,7 +984,7 @@
    "facility_id": "60707",
    "root_folder": "49864aa4-4269-2f4d-cc27-6bb284bcc2cf",
    "profile": "am-profile/wyld",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "a465475b-29e4-fdd5-d1fc-706f085f0b17",
     "2015": "f67a1ebc-567e-38cb-d239-d19973103ed6",
@@ -1234,7 +1234,7 @@
    "facility_id": "54890",
    "root_folder": "2c634176-7d25-f7b9-6f93-1df6083e7736",
    "profile": "fm-profile/wrno-fm",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "cbf5076c-a386-a661-007f-04219e8a41df",
     "2015": "0b768790-1e57-e958-6b83-ff3eed4ee6c7",
@@ -2799,7 +2799,7 @@
    "facility_id": "11915",
    "root_folder": "593affec-3748-8fab-612a-c0f829ef734c",
    "profile": "fm-profile/wque-fm",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "098af428-b143-6a5d-9c60-c113cd91f997",
     "2015": "5db0f113-dec9-2dcc-b051-38b24f52574e",
@@ -2818,10 +2818,29 @@
    "folders": {
     "Political Files/2026": "f8022aee-e4a2-8d77-c8f7-b6f396b84174",
     "Political Files/2026/Federal": "09d5f226-f27e-0eb9-2c75-f8972fa264b7",
+    "Political Files/2026/Federal/US House": "221f3b09-3d7b-b856-662d-8270d0bbc3fb",
     "Political Files/2026/Federal/US Senate": "18fcaa63-cd04-c0e0-3472-0a5b3adbdb7d",
     "Political Files/2026/Non-Candidate Issue Ads": "f14d33bb-a809-4f01-eb84-e3aef4161174"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "patricia_moore_for_congress_order_confirmation_9001437424",
+     "ext": "pdf",
+     "uploaded": "2026-12-02T02:27:59-05:00",
+     "folder_id": "221f3b09-3d7b-b856-662d-8270d0bbc3fb",
+     "file_id": "18f33926-9d60-5b23-0800-0f17f51b11e8",
+     "file_manager_id": "2fbbe305-11d1-4d56-aa05-458003e4069b"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "patricia_moore_for_congress_nab_a3gps00000elhrfiaz_9001437424",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T17:06:53-05:00",
+     "folder_id": "221f3b09-3d7b-b856-662d-8270d0bbc3fb",
+     "file_id": "15ad2190-1bca-0c80-b094-9019595bea3e",
+     "file_manager_id": "a55afbea-72f4-4a1a-97ca-19386fc61612"
+    },
     {
      "path": "Political Files/2026/Non-Candidate Issue Ads",
      "name": "louisiana_housing_corporation_nab_multi",
@@ -3056,7 +3075,7 @@
    "facility_id": "12682",
    "root_folder": "5f817903-4735-2b57-e988-4aac3edae047",
    "profile": "am-profile/kpel",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "d022ecb2-8215-4bf2-e3c8-fbc7b8d42d2a",
     "2015": "dbed64b7-5bca-073d-7315-b6c9685b394c",
@@ -3158,7 +3177,7 @@
    "facility_id": "4054",
    "root_folder": "7a26cfff-38dd-e41c-8521-21d394e9d42a",
    "profile": "am-profile/wjbo",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "372007e5-244c-e8d6-662f-3d768451f313",
     "2015": "c51a627d-df94-e1b0-d6ad-49b9aa6edb5c",
@@ -3183,6 +3202,51 @@
     "Political Files/2026/Non-Candidate Issue Ads": "f31077ea-05a1-ca1d-18dd-eb0023da05ce"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "club_for_growth_order_confirmation_1100698884",
+     "ext": "pdf",
+     "uploaded": "2026-12-02T02:28:32-05:00",
+     "folder_id": "f31077ea-05a1-ca1d-18dd-eb0023da05ce",
+     "file_id": "c6342c16-0854-adf2-5a08-a5a7d09f50b7",
+     "file_manager_id": "74b584fc-8f75-4125-9d59-a40a735c7cb1"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "club_for_growth_nab_1100698884_revised",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:09:54-05:00",
+     "folder_id": "f31077ea-05a1-ca1d-18dd-eb0023da05ce",
+     "file_id": "63e5fdd2-ad37-74ac-6e04-ed2b90b699e1",
+     "file_manager_id": "c61fb9ca-9641-4d38-942a-b66f0026d2c6"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "club_for_growth_nab_a3gps00000ekxbjiar_1100698884",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T09:06:44-05:00",
+     "folder_id": "f31077ea-05a1-ca1d-18dd-eb0023da05ce",
+     "file_id": "d8bb9d8d-ae7a-973a-8ca2-8cc2adc2c4c5",
+     "file_manager_id": "9ef5b961-02f9-4747-8e44-d753b2dc5363"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "club_for_growth_nab_1100698884",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T08:59:57-05:00",
+     "folder_id": "f31077ea-05a1-ca1d-18dd-eb0023da05ce",
+     "file_id": "d84448c4-0fcf-59f1-106a-565b8d796175",
+     "file_manager_id": "ce8e53b4-3624-4991-8264-81218fc4e0de"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "club_for_growth_order_confirmation_1100698884",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T02:11:04-05:00",
+     "folder_id": "f31077ea-05a1-ca1d-18dd-eb0023da05ce",
+     "file_id": "ceec199b-a974-4fdf-e853-76022bef247b",
+     "file_manager_id": "a32fca45-4243-4446-b007-5f3eeaec4595"
+    },
     {
      "path": "Political Files/2026/Federal/US House",
      "name": "blake_miguez_for_congress_invoice_5524455547_1100685837",
@@ -6630,7 +6694,7 @@
    "facility_id": "46983",
    "root_folder": "f5c9ed49-1e9e-0987-42e8-1a5f5ac5a2bb",
    "profile": "am-profile/keel",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "30b2b76d-7e1a-c097-c846-5fefcdecfbe8",
     "2015": "c5764378-5b4e-ecae-effc-22ebef86b221",
@@ -10123,7 +10187,7 @@
    "facility_id": "59289",
    "root_folder": "1e6fcc3d-ed9a-bf5e-91b2-3f32dd2ae950",
    "profile": "fm-profile/kmdl",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "5e1570fe-fd2e-f295-5509-0b88b8bc70ad",
     "2015": "ed2ac383-e7dd-09ac-4cd6-35186fc24118",
@@ -10147,6 +10211,15 @@
     "Political Files/2026/Non-Candidate Issue Ads": "0f3501ed-4f32-52f8-ea00-a49ee686cbdf"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local",
+     "name": "James Klock for City Court Judge KMDL & KPEL-FM 12.2-12.11.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T16:46:42-05:00",
+     "folder_id": "b93e7e00-0850-c65e-4794-346ba038cd9f",
+     "file_id": "f0186791-b30a-773b-518e-0a892d868dc6",
+     "file_manager_id": "56fd7be6-53e3-4268-8048-3a9f79f8b44e"
+    },
     {
      "path": "Political Files/2026/Local",
      "name": "Jean Paul Broussard for Chief 10.21.26",
@@ -10381,7 +10454,7 @@
    "facility_id": "60867",
    "root_folder": "5e3f76f3-ebf0-46c9-3174-493d08581d07",
    "profile": "fm-profile/kbon",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "196a7c0d-499e-0a54-5268-f676673fe844",
     "2015": "3c348312-8be1-efa7-84a4-425cf95a06c0",
@@ -10456,7 +10529,7 @@
    "facility_id": "15801",
    "root_folder": "b0bb9061-bd56-e7a3-98ee-095d25cd0682",
    "profile": "am-profile/knek",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2018": "e33ba627-70b5-9954-a6b5-d8e600a7ce3e",
     "2019": "7a9e3275-1a3c-1b8a-ed83-0886bc22bba7",
@@ -10471,12 +10544,40 @@
    "folders": {
     "Political Files/2026": "f09c7511-a45a-be58-aa2e-27485373eea8",
     "Political Files/2026/Federal": "55e19d5e-7887-98b5-2c6f-dd35941022ca",
+    "Political Files/2026/Federal/US House": "adce141b-318a-8470-5e71-16c46c3b54d3",
     "Political Files/2026/Federal/US Senate": "4e546e6f-7abe-2fb6-6e30-b52e7e044470",
     "Political Files/2026/Local": "66478016-b670-46d4-c06c-b221785a64a2",
     "Political Files/2026/Non-Candidate Issue Ads": "8dfd5cc6-af5d-23f1-49b0-8ae0b36c8392",
     "Political Files/2026/State": "0f1ca8d3-0869-c6ca-b2d7-9ca9f02eb24b"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "16611334 Moore D Representative KNEK",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T18:40:00-05:00",
+     "folder_id": "adce141b-318a-8470-5e71-16c46c3b54d3",
+     "file_id": "bea0d9c4-7c24-65b3-2170-4e6050244edb",
+     "file_manager_id": "0101bd76-f627-4a26-8139-03969effae2b"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate",
+     "name": "16611334 Moore D Representative KNEK",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T18:39:22-05:00",
+     "folder_id": "4e546e6f-7abe-2fb6-6e30-b52e7e044470",
+     "file_id": "c122dd60-3173-59c3-0bcc-085da26f1940",
+     "file_manager_id": "810fa851-5795-403d-8982-d7bb55a7363d"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "1661908 City Judge KNEK",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T18:34:24-05:00",
+     "folder_id": "66478016-b670-46d4-c06c-b221785a64a2",
+     "file_id": "aa48ceb9-549e-6fe9-dc1e-ef44c2b672b3",
+     "file_manager_id": "8f2c6a1a-d167-40ed-bad8-11475f32fed5"
+    },
     {
      "path": "Political Files/2026/State",
      "name": "1648608 Way R District Court Judge KNEK",
@@ -10540,7 +10641,7 @@
    "facility_id": "40580",
    "root_folder": "ecd6a63b-011f-5420-8b31-735e83a3b188",
    "profile": "fm-profile/kbze",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "54b179fa-b954-65a6-dfd5-aeb779649aa4",
     "2015": "8a94f2f3-fd7f-52dc-0ac1-2ea438eacc2b",
@@ -10568,7 +10669,7 @@
    "facility_id": "12674",
    "root_folder": "ee006e3e-9b24-964f-b807-d0bea6065bf5",
    "profile": "fm-profile/ktdy",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "5fbdf594-6a34-7034-2589-ffa1693107f1",
     "2015": "00641e98-842e-7d89-1e40-9e308dd96432",
@@ -10826,7 +10927,7 @@
    "facility_id": "47402",
    "root_folder": "14503b97-f8d4-f991-37c0-efc8375f3c24",
    "profile": "fm-profile/wynk-fm",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "69afb846-ded3-3464-aadf-49a6cc871703",
     "2015": "979a71b5-fa23-35d3-ad50-cc79cd695969",
@@ -11472,7 +11573,7 @@
    "facility_id": "3422",
    "root_folder": "347f4fbb-08fe-edd2-c560-db492d687aa5",
    "profile": "fm-profile/kzwa",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "1b7370ce-c0ef-9fcf-dc65-69717d1eccb4",
     "2015": "6dc29083-6efd-efa2-365b-913b10db8821",
@@ -11756,7 +11857,7 @@
    "facility_id": "64675",
    "root_folder": "450a2c3e-dfbc-bd60-faf5-7d0a1f67149b",
    "profile": "fm-profile/kqki-fm",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "54919287-f678-6396-3d65-c3da2d0d955d",
     "2015": "26b0b43a-5dfd-77e4-b0fd-7f623b6374a3",
@@ -11981,7 +12082,7 @@
    "facility_id": "58931",
    "root_folder": "9d092d1f-0b73-92bd-32e4-5f5fbacd7484",
    "profile": "fm-profile/wemx",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2018": "cebd8cbb-fd04-cb0a-2551-c3af18a1e413",
     "2019": "6a09cf47-d5f4-fcaf-e572-dbcbc66087b1",
@@ -11996,12 +12097,31 @@
    "folders": {
     "Political Files/2026": "ea6a1ef5-af55-bf24-52c8-245e99a309c3",
     "Political Files/2026/Federal": "8b561bc7-c42c-fffe-61ad-e28c40b822c6",
+    "Political Files/2026/Federal/US House": "c1802e92-3a67-3559-0cd0-3b1456b55a5b",
     "Political Files/2026/Federal/US Senate": "f04aa22d-3263-5d12-419c-5fbc6faba789",
     "Political Files/2026/Local": "8c915060-377c-a9e9-eaa6-eb43033e7a6b",
     "Political Files/2026/Non-Candidate Issue Ads": "57cb7ee0-9489-0521-7088-5fcd21511bf3",
     "Political Files/2026/Terms and Disclosures": "35e9c825-7ef7-8664-7eea-36839e458041"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "1662260-Banks_D_Congress-WEMX-FM",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T19:14:54-05:00",
+     "folder_id": "c1802e92-3a67-3559-0cd0-3b1456b55a5b",
+     "file_id": "1c184e80-317c-993b-e51d-d1c2b626629c",
+     "file_manager_id": "48957142-d5a0-4c7a-aa4b-f937cca7fc9d"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "1662640-Moore_D_Congress-WEMX-FM",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T17:45:37-05:00",
+     "folder_id": "c1802e92-3a67-3559-0cd0-3b1456b55a5b",
+     "file_id": "a2ae7203-ecc7-9258-1e26-f968bc3c14aa",
+     "file_manager_id": "37002825-6a54-40dc-845c-9d86beb6375d"
+    },
     {
      "path": "Political Files/2026/Non-Candidate Issue Ads",
      "name": "1660767-Power Coalition for Equity & Justice-Direct-WEMX-FM",
@@ -12506,7 +12626,7 @@
    "facility_id": "1305",
    "root_folder": "6fa5cfa2-ab40-e381-3538-b98d39c742a6",
    "profile": "am-profile/krmd",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "4fee8c9e-bf34-d82c-d632-74a16093889b",
     "2015": "248604ff-473f-425b-7229-629fa64de283",
@@ -12534,7 +12654,7 @@
    "facility_id": "11606",
    "root_folder": "8142b74b-c409-13dc-f779-76f97e6caf31",
    "profile": "am-profile/wxok",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2018": "5d29202a-4fbc-96f5-a0fc-696999dc5d4f",
     "2019": "59326ab7-45e3-0c7c-d9da-d56d0333bd02",
@@ -12549,12 +12669,22 @@
    "folders": {
     "Political Files/2026": "0371f35d-541c-7c7e-5e02-c76b9bbfa708",
     "Political Files/2026/Federal": "31eec021-756c-350b-2cc6-5cf53876107b",
+    "Political Files/2026/Federal/US House": "4613e6fd-5790-faed-fce8-8882d36b04a7",
     "Political Files/2026/Federal/US Senate": "b5acc507-febc-2cbb-c95d-9ca8de3e426d",
     "Political Files/2026/Local": "07f73b31-7125-dcd7-9f55-5305bb737935",
     "Political Files/2026/Non-Candidate Issue Ads": "1a8441ae-e200-cf77-e739-f8c897bd4a54",
     "Political Files/2026/Terms and Disclosures": "28cdda15-1eab-0834-2d96-30a55207bc11"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "1662271-Banks_D_Congress-WXOK-AM",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T17:58:55-05:00",
+     "folder_id": "4613e6fd-5790-faed-fce8-8882d36b04a7",
+     "file_id": "cf110dcf-f26f-e59b-ca59-0a0883b1b1a0",
+     "file_manager_id": "8659a4e1-a491-4e05-874b-4dbad9f2635e"
+    },
     {
      "path": "Political Files/2026/Non-Candidate Issue Ads",
      "name": "1660774-Power Coalition for Equity & Justice-Direct-WXOK-AM",
@@ -13014,7 +13144,7 @@
    "facility_id": "52434",
    "root_folder": "8afd8730-3401-83dd-991a-ce99b40a7af4",
    "profile": "fm-profile/wkbu",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2017": "3a78327f-4f94-3ce9-fc58-d582bd8f2219",
     "2018": "59d233af-5873-a280-63d8-eb1cf7f39499",
@@ -13144,7 +13274,7 @@
    "facility_id": "41054",
    "root_folder": "ad29251b-2867-d10e-29d3-94256bcee35a",
    "profile": "am-profile/kfxz",
-   "scraped_at": "2026-12-01T00:07:46Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "a3533337-4ff7-d863-260a-a3ecf945e2b9",
     "2015": "84ec7675-db87-99bc-da8c-9d0114ca0692",
@@ -17098,7 +17228,7 @@
    "facility_id": "9750",
    "root_folder": "13657063-875e-7c49-e9d4-d776143fa881",
    "profile": "am-profile/ksyl",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "76107b99-876d-1883-148d-c8acfd1ba8ac",
     "2015": "be8692f0-7fa9-5fd7-aafb-06b07736f70d",
@@ -17468,7 +17598,7 @@
    "facility_id": "48632",
    "root_folder": "21540095-3d95-735e-2bf9-0ca6b395e375",
    "profile": "fm-profile/kjlo-fm",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "c6ad5ac8-914b-bad7-f990-0fc6196d58bd",
     "2015": "44af8572-964d-2d76-218a-236e6597e13d",
@@ -17655,7 +17785,7 @@
    "facility_id": "36227",
    "root_folder": "a5929b9a-b261-7510-5c54-4412c6fad212",
    "profile": "fm-profile/krrq",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2018": "55e2c0d9-dc72-6da1-df56-0ef6f065014d",
     "2019": "4316a936-f15d-eed3-2168-50708257d0d3",
@@ -17670,10 +17800,20 @@
    "folders": {
     "Political Files/2026": "8f56a672-30a6-3dea-4622-0b929a1f67df",
     "Political Files/2026/Federal": "a2ea2ce5-ff99-2604-8c7a-94197dcfe8bd",
+    "Political Files/2026/Federal/US House": "3df61620-f37c-1c33-1d3f-61255da5a158",
     "Political Files/2026/Federal/US Senate": "29437b38-ed84-336a-76d1-2b79e58bb7fe",
     "Political Files/2026/Non-Candidate Issue Ads": "0971e992-ca97-9e09-959e-62fe4a011d51"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "16611338 Moore D Representative KRRQ",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T18:46:06-05:00",
+     "folder_id": "3df61620-f37c-1c33-1d3f-61255da5a158",
+     "file_id": "c158eb0c-7df6-efec-bfe3-68b71635b186",
+     "file_manager_id": "c66987a1-9389-4abc-9324-a3351c339809"
+    },
     {
      "path": "Political Files/2026/Federal/US Senate",
      "name": "1649919B-Davis D Senate- KRRQ",
@@ -17755,7 +17895,7 @@
    "facility_id": "19560",
    "root_folder": "d784ddba-85b6-42f7-7822-8e73af021a9f",
    "profile": "fm-profile/kvki-fm",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "c8570be8-d34b-ba64-2671-bcbd458b723d",
     "2015": "57043981-bd25-68f5-68fd-b4c6ce435acb",
@@ -18194,7 +18334,7 @@
    "facility_id": "8164",
    "root_folder": "8e664d80-3785-0cd4-8b68-b98e1135be50",
    "profile": "fm-profile/klil",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "f48f82ef-91b9-9e87-9581-48a7b1c012df",
     "2015": "6e813e8c-5db2-5844-b484-7ea242f9b801",
@@ -18751,7 +18891,7 @@
    "facility_id": "8382",
    "root_folder": "4ed270ce-7a07-679b-ab20-4e007c902633",
    "profile": "fm-profile/wtix-fm",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2018": "d5861ddd-577e-942c-a664-a4e6ed738d22",
     "2019": "0ae3859b-86cd-a01a-759f-234a90fee559",
@@ -19104,7 +19244,7 @@
    "facility_id": "67330",
    "root_folder": "1fffd821-c414-b4a1-7993-129cf680685b",
    "profile": "am-profile/kaok",
-   "scraped_at": "2026-11-29T19:17:22Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "58db9ee7-7ebc-a6c1-d594-cec74964688f",
     "2015": "9521ad92-708e-25a3-1129-ff5be4479609",
@@ -19472,7 +19612,7 @@
    "facility_id": "27468",
    "root_folder": "79367ac0-862e-77c5-d4dd-76cdd5bf44b6",
    "profile": "fm-profile/krvv",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "46bdd06e-b451-9f0a-a7fd-abb0bf600f00",
     "2015": "665ce676-0a5d-3b1f-15c7-3f2941e81500",
@@ -19633,7 +19773,7 @@
    "facility_id": "9222",
    "root_folder": "180488e9-a4c8-f887-df4d-b0213a7a4ad7",
    "profile": "am-profile/koka",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "c44c87f2-9426-526d-cc3a-bce32c6f972f",
     "2015": "4037f555-b961-fa0d-2882-778fa9dad729",
@@ -19658,6 +19798,51 @@
     "Political Files/2026/State": "4956d5a0-c2f8-8442-f771-d282b1ba7291"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026KOKA TOM ARCENEAUX FOR SHREVEPORT MAYOR 11-12 INVOICE ",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:48:17-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "eaf29ee1-4de0-fcb7-9076-977a3292d5c2",
+     "file_manager_id": "f01388ab-b1e9-495e-97a5-242c66097eac"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026 KOKA BILLY ANDERSON FOR SHREVEPORT CITY COUNCIL DIST F 11-30",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:39:28-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "c29f3d01-c5d0-7cf1-389a-3b08ccc6b52e",
+     "file_manager_id": "258229a0-2558-4e60-9689-53293233e498"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026 KOKA KARLA MCCULLOUGH FOR CADDO PARISH SCHOOL BOARD DIST 5 11-30",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:39:28-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "af5d8c6c-c323-4adc-0e09-3b99cc92338c",
+     "file_manager_id": "7b0ad830-1481-46c7-a8d6-e7e404e44bde"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026KOKA KHARMEN DAVIS TAYLOR FOR SHREVEPORT CITY JUDGE 11-30",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:39:28-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "c2432976-6eb9-a0dd-13c8-662942588ec8",
+     "file_manager_id": "875c6c74-d8e6-4872-bcf2-2d4b59f051de"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026KOKA LESTER SMITH FOR CITY COUNCILMAN DIST F 11-30",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:39:28-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "709d9598-b7a3-7e89-db4c-855e9954685c",
+     "file_manager_id": "74250351-3e8e-4343-9d1d-3a7380d3e6ef"
+    },
     {
      "path": "Political Files/2026/Federal/US Senate",
      "name": "2026KOKA JAMIE DAVIS FOR US SENATE INVOICE #2",
@@ -20450,7 +20635,7 @@
    "facility_id": "4490",
    "root_folder": "5f954d0c-abfc-476f-3ad7-2748bcb63303",
    "profile": "fm-profile/wbrp",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2018": "3463514c-ede0-9b82-43c8-91611aad1cfe",
     "2019": "dfe9c804-9d72-3e0e-0252-680a62f9130c",
@@ -22815,7 +23000,7 @@
    "facility_id": "20346",
    "root_folder": "838364ab-b32a-c5d5-423d-579856247ed4",
    "profile": "fm-profile/wezb",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2017": "2df8d4ed-2c77-e750-2352-d63de578af9a",
     "2018": "41a45330-e77f-9814-55ae-5edf6f969477",
@@ -22919,7 +23104,7 @@
    "facility_id": "15095",
    "root_folder": "e142023f-6a78-c3d0-f067-49a6e1fac52e",
    "profile": "fm-profile/kjmg",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "b5af1f13-40d2-f199-27f2-730a432ac4d5",
     "2015": "aa8c57c4-65a6-f60b-f547-065fc7a1ebcb",
@@ -22947,7 +23132,7 @@
    "facility_id": "9221",
    "root_folder": "7b0b4e4d-92e4-3803-b7ab-2db050e8f68d",
    "profile": "fm-profile/kbtt",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "5bc16c51-dcee-c88e-3c73-592287a1bc96",
     "2015": "4075ece4-dc0b-93e8-d9e6-07ac6aea596c",
@@ -22972,6 +23157,15 @@
     "Political Files/2026/State": "9f115819-cc50-ab8d-8d96-9a60b663b0e6"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026 KBTT BILLY ANDERSON FOR SHREVEPORT CITY COUNCIL DIST F 11-30",
+     "ext": "pdf",
+     "uploaded": "2026-12-01T15:31:03-05:00",
+     "folder_id": "c94514bb-0eb1-1bdf-7e58-f0a1ac8f888e",
+     "file_id": "38c35724-17ae-d649-1a46-817646c73c4d",
+     "file_manager_id": "c55e91e2-ea33-4378-8c44-922d420979c2"
+    },
     {
      "path": "Political Files/2026/State",
      "name": "2026KBTT JAMES GREEN FOR LOUISIANA PUBLIC SERVICE COMM INVOICE #2",
@@ -23242,7 +23436,7 @@
    "facility_id": "49016",
    "root_folder": "aa1207a6-72cf-48cc-75a7-cb530291dcb0",
    "profile": "am-profile/ksyb",
-   "scraped_at": "2026-11-30T04:22:05Z",
+   "scraped_at": "2026-12-02T09:06:53Z",
    "year_folders": {
     "2014": "0cf7ea7c-2907-079f-77ba-d295fb854dec",
     "2015": "e4edc85a-c565-47d1-c506-2848f2083ef7",
@@ -23759,71 +23953,71 @@
  "blocked": null,
  "attempted": {
   "KAJN": "2026-12-01T12:00:46Z",
-  "KAOK": "2026-11-29T19:17:22Z",
-  "KBON": "2026-11-30T04:22:05Z",
-  "KBTT": "2026-11-30T04:22:05Z",
-  "KBZE": "2026-11-30T04:22:05Z",
+  "KAOK": "2026-12-02T09:06:53Z",
+  "KBON": "2026-12-02T09:06:53Z",
+  "KBTT": "2026-12-02T09:06:53Z",
+  "KBZE": "2026-12-02T09:06:53Z",
   "KDKS": "2026-12-01T12:00:46Z",
-  "KEEL": "2026-12-01T00:07:46Z",
+  "KEEL": "2026-12-02T09:06:53Z",
   "KEUN": "2026-12-01T12:00:46Z",
-  "KFXZ": "2026-12-01T00:07:46Z",
+  "KFXZ": "2026-12-02T09:06:53Z",
   "KGLA": "2026-12-01T12:00:46Z",
   "KHLA": "2026-12-01T12:00:46Z",
   "KJAE": "2026-12-01T00:07:46Z",
-  "KJLO": "2026-11-29T19:17:22Z",
-  "KJMG": "2026-11-30T04:22:05Z",
+  "KJLO": "2026-12-02T09:06:53Z",
+  "KJMG": "2026-12-02T09:06:53Z",
   "KKND": "2026-12-01T00:07:46Z",
-  "KLIL": "2026-11-29T19:17:22Z",
+  "KLIL": "2026-12-02T09:06:53Z",
   "KLKL": "2026-12-01T00:07:46Z",
   "KLWB": "2026-12-01T00:07:46Z",
-  "KMDL": "2026-11-30T04:22:05Z",
+  "KMDL": "2026-12-02T09:06:53Z",
   "KMEZ": "2026-12-01T12:00:46Z",
   "KMJJ": "2026-12-01T12:00:46Z",
   "KMLB": "2026-12-01T00:07:46Z",
   "KMXH": "2026-12-01T00:07:46Z",
-  "KNEK": "2026-11-30T04:22:05Z",
-  "KOKA": "2026-11-30T04:22:05Z",
-  "KPEL": "2026-12-01T00:07:46Z",
-  "KQKI": "2026-11-30T04:22:05Z",
+  "KNEK": "2026-12-02T09:06:53Z",
+  "KOKA": "2026-12-02T09:06:53Z",
+  "KPEL": "2026-12-02T09:06:53Z",
+  "KQKI": "2026-12-02T09:06:53Z",
   "KQXL": "2026-12-01T12:00:46Z",
-  "KRMD": "2026-11-30T04:22:05Z",
+  "KRMD": "2026-12-02T09:06:53Z",
   "KROF": "2026-12-01T00:07:46Z",
-  "KRRQ": "2026-11-29T19:17:22Z",
+  "KRRQ": "2026-12-02T09:06:53Z",
   "KRVE": "2026-12-01T12:00:46Z",
-  "KRVV": "2026-11-30T04:22:05Z",
+  "KRVV": "2026-12-02T09:06:53Z",
   "KSIG": "2026-12-01T00:07:46Z",
   "KSMB": "2026-12-01T12:00:46Z",
-  "KSYB": "2026-11-30T04:22:05Z",
-  "KSYL": "2026-11-29T19:17:22Z",
-  "KTDY": "2026-11-30T04:22:05Z",
-  "KVKI": "2026-11-29T19:17:22Z",
+  "KSYB": "2026-12-02T09:06:53Z",
+  "KSYL": "2026-12-02T09:06:53Z",
+  "KTDY": "2026-12-02T09:06:53Z",
+  "KVKI": "2026-12-02T09:06:53Z",
   "KVPI": "2026-12-01T00:07:46Z",
   "KXKS": "2026-12-01T00:07:46Z",
   "KYKZ": "2026-12-01T12:00:46Z",
   "KZMZ": "2026-12-01T00:07:46Z",
   "KZRZ": "2026-12-01T12:00:46Z",
-  "KZWA": "2026-11-30T04:22:05Z",
+  "KZWA": "2026-12-02T09:06:53Z",
   "WBOK": "2026-12-01T12:00:46Z",
-  "WBRP": "2026-11-30T04:22:05Z",
+  "WBRP": "2026-12-02T09:06:53Z",
   "WDGL": "2026-12-01T12:00:46Z",
-  "WEMX": "2026-11-30T04:22:05Z",
-  "WEZB": "2026-11-30T04:22:05Z",
+  "WEMX": "2026-12-02T09:06:53Z",
+  "WEZB": "2026-12-02T09:06:53Z",
   "WFMF": "2026-12-01T12:00:46Z",
   "WGSO": "2026-12-01T12:00:46Z",
   "WGUO": "2026-12-01T00:07:46Z",
-  "WJBO": "2026-12-01T00:07:46Z",
-  "WKBU": "2026-12-01T00:07:46Z",
+  "WJBO": "2026-12-02T09:06:53Z",
+  "WKBU": "2026-12-02T09:06:53Z",
   "WLMG": "2026-12-01T12:00:46Z",
   "WNOE": "2026-12-01T12:00:46Z",
   "WNXX": "2026-12-01T00:07:46Z",
-  "WQUE": "2026-12-01T00:07:46Z",
-  "WRNO": "2026-11-30T04:22:05Z",
+  "WQUE": "2026-12-02T09:06:53Z",
+  "WRNO": "2026-12-02T09:06:53Z",
   "WRQQ": "2026-12-01T12:00:46Z",
   "WTGE": "2026-12-01T12:00:46Z",
-  "WTIX": "2026-11-29T19:17:22Z",
-  "WWL": "2026-11-30T04:22:05Z",
-  "WXOK": "2026-12-01T00:07:46Z",
-  "WYLD": "2026-11-30T04:22:05Z",
-  "WYNK": "2026-11-30T04:22:05Z"
+  "WTIX": "2026-12-02T09:06:53Z",
+  "WWL": "2026-12-02T09:06:53Z",
+  "WXOK": "2026-12-02T09:06:53Z",
+  "WYLD": "2026-12-02T09:06:53Z",
+  "WYNK": "2026-12-02T09:06:53Z"
  }
 }

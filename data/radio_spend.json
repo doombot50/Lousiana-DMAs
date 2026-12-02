@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-02",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1509247,
- "data_through": "2026-11-22",
+ "rows_scanned": 1509660,
+ "data_through": "2026-12-02",
  "years_covered": [
   2000,
   2026
@@ -10,8 +10,8 @@
  "years_missing": [
   2008
  ],
- "total_spend": 13238162.79,
- "gov_year_share": 0.5444,
+ "total_spend": 13239762.79,
+ "gov_year_share": 0.5443,
  "by_year": {
   "2000": 27912.25,
   "2001": 14308.0,
@@ -4269,7 +4269,7 @@
  ],
  "classified_spend": 11192494.14,
  "unclassified_tail": {
-  "amount": 2045668.65,
+  "amount": 2047268.65,
   "stations": 254,
   "note": "identifiable as radio by an explicit band marker, but not in the verified station reference — a long tail of small stations, the largest about $55K"
  },
@@ -4357,12 +4357,12 @@
   },
   {
    "category": "Unclassified (long tail)",
-   "spend": 2045668.65,
+   "spend": 2047268.65,
    "stations": 254,
    "rows": 0,
    "committees": 0,
    "avg_buy": 0,
-   "share": 0.1545
+   "share": 0.1546
   }
  ],
  "owners": [
@@ -7336,37 +7336,37 @@
     2024,
     2026
    ],
-   "total": 644652.44,
+   "total": 646252.44,
    "categories": [
     {
      "category": "News/Talk",
      "spend": 244088.34,
-     "share": 0.3786
+     "share": 0.3777
     },
     {
      "category": "Black-audience",
      "spend": 183020.65,
-     "share": 0.2839
+     "share": 0.2832
     },
     {
      "category": "Unclassified (long tail)",
-     "spend": 110104.1,
-     "share": 0.1708
+     "spend": 111704.1,
+     "share": 0.1728
     },
     {
      "category": "Country",
      "spend": 43942.16,
-     "share": 0.0682
+     "share": 0.068
     },
     {
      "category": "Classic rock & hits",
      "spend": 19642.67,
-     "share": 0.0305
+     "share": 0.0304
     },
     {
      "category": "Cajun / Americana",
      "spend": 18559.44,
-     "share": 0.0288
+     "share": 0.0287
     },
     {
      "category": "Pop / AC",
@@ -7376,7 +7376,7 @@
     {
      "category": "Sports",
      "spend": 7387.67,
-     "share": 0.0115
+     "share": 0.0114
     },
     {
      "category": "Christian",
@@ -7620,14 +7620,14 @@
   }
  ],
  "caveats": {
-  "classified_share": 0.8455,
+  "classified_share": 0.8454,
   "unclassified_station_shaped": {
-   "amount": 2045668.65,
+   "amount": 2047268.65,
    "calls": 254,
    "note": "in the total and shown as its own bucket, but absent from the format breakdown"
   },
   "name_collisions_rejected": {
-   "amount": 9219713.26,
+   "amount": 9220913.26,
    "examples": [
     "WORD",
     "WEST",

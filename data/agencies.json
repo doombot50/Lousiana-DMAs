@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-01",
- "data_through": "2026-11-22",
+ "generated": "2026-12-02",
+ "data_through": "2026-12-02",
  "cycle_from": 2023,
- "documents_read": 7685,
+ "documents_read": 7730,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -1190,11 +1190,11 @@
     }
    },
    "paid": {
-    "total": 10965959,
+    "total": 10980959,
     "media": 2183299,
-    "rows": 939,
+    "rows": 940,
     "media_cycle": 664579,
-    "cycle": 2042819,
+    "cycle": 2057819,
     "years": {
      "2012": 123833,
      "2013": 72797,
@@ -1210,7 +1210,7 @@
      "2023": 611799,
      "2024": 225777,
      "2025": 446734,
-     "2026": 758508
+     "2026": 773508
     },
     "committees": 100,
     "top": [
@@ -1657,9 +1657,9 @@
    "name": "MEDIUM BUYING",
    "found_by": "political file",
    "fcc": {
-    "docs": 55,
-    "priced": 16,
-    "usd": 688325,
+    "docs": 60,
+    "priced": 17,
+    "usd": 701825,
     "stations": [
      "002460",
      "WAFB",
@@ -1673,7 +1673,7 @@
      "Club for Growth"
     ],
     "first": "2026-09-18",
-    "last": "2026-11-20",
+    "last": "2026-12-02",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -5221,11 +5221,11 @@
     }
    },
    "paid": {
-    "total": 1957846,
+    "total": 1977245,
     "media": 101412,
-    "rows": 552,
+    "rows": 555,
     "media_cycle": 80025,
-    "cycle": 1139239,
+    "cycle": 1158638,
     "years": {
      "2011": 120349,
      "2012": 91056,
@@ -5242,7 +5242,7 @@
      "2023": 596930,
      "2024": 147938,
      "2025": 115341,
-     "2026": 279030
+     "2026": 298428
     },
     "committees": 71,
     "top": [
@@ -5338,18 +5338,18 @@
       "cycle": 34344
      },
      {
+      "f": "8036",
+      "n": "Tucker Sharer",
+      "p": "OTH",
+      "usd": 34232,
+      "cycle": 34232
+     },
+     {
       "f": "4604",
       "n": "KELLY BALFOUR",
       "p": "REP",
       "usd": 32625,
       "cycle": 32625
-     },
-     {
-      "f": "5907",
-      "n": "Rex \"Eddie\" Albritton",
-      "p": "OTH",
-      "usd": 34079,
-      "cycle": 31472
      }
     ],
     "spellings": [
@@ -6786,6 +6786,128 @@
    }
   },
   {
+   "key": "EASONADVERTISING",
+   "name": "Eason Advertising",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 6,
+    "priced": 3,
+    "usd": 12588,
+    "stations": [
+     "KATC",
+     "KLFY",
+     "KMDL",
+     "KNEK",
+     "KRRQ"
+    ],
+    "clients": [
+     "r Chief",
+     "ty Court Judge"
+    ],
+    "first": "2026-08-21",
+    "last": "2026-12-01",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 126263,
+    "media": 61394,
+    "rows": 33,
+    "media_cycle": 45981,
+    "cycle": 97505,
+    "years": {
+     "2011": 15454,
+     "2015": 10351,
+     "2019": 2953,
+     "2023": 35003,
+     "2024": 2000,
+     "2025": 22530,
+     "2026": 37971
+    },
+    "committees": 10,
+    "top": [
+     {
+      "f": "5960",
+      "n": "Cynthia Simon Spadoni",
+      "p": "REP",
+      "usd": 30353,
+      "cycle": 30353
+     },
+     {
+      "f": "4239",
+      "n": "Jesse Garrett Regan",
+      "p": "REP",
+      "usd": 22530,
+      "cycle": 22530
+     },
+     {
+      "f": "5974",
+      "n": "David Way",
+      "p": "REP",
+      "usd": 20235,
+      "cycle": 20235
+     },
+     {
+      "f": "8111",
+      "n": "James Klock",
+      "p": "OTH",
+      "usd": 17736,
+      "cycle": 17736
+     },
+     {
+      "f": "2192",
+      "n": "Walter Russell Campbell",
+      "p": "REP",
+      "usd": 4650,
+      "cycle": 4650
+     },
+     {
+      "f": "2020",
+      "n": "David Groner",
+      "p": "REP",
+      "usd": 2000,
+      "cycle": 2000
+     },
+     {
+      "f": "3378",
+      "n": "Carol Ross",
+      "p": "REP",
+      "usd": 10351,
+      "cycle": 0
+     },
+     {
+      "f": "2089",
+      "n": "Marshall Montgomery",
+      "p": "REP",
+      "usd": 7819,
+      "cycle": 0
+     },
+     {
+      "f": "2097",
+      "n": "Craig P. Spikes",
+      "p": "IND",
+      "usd": 7635,
+      "cycle": 0
+     },
+     {
+      "f": "4802",
+      "n": "Joshua Slavone Guillory",
+      "p": "OTH",
+      "usd": 2953,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "EASON ADVERTISING",
+     "EASON ADVERTISING, LLC",
+     "EASON ADVERTISING LLC"
+    ]
+   }
+  },
+  {
    "key": "JBCOMMUNICATIONS",
    "name": "JB Communications",
    "found_by": "political file",
@@ -7139,127 +7261,6 @@
    }
   },
   {
-   "key": "EASONADVERTISING",
-   "name": "Eason Advertising",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 5,
-    "priced": 2,
-    "usd": 11396,
-    "stations": [
-     "KATC",
-     "KLFY",
-     "KMDL",
-     "KNEK",
-     "KRRQ"
-    ],
-    "clients": [
-     "r Chief"
-    ],
-    "first": "2026-08-21",
-    "last": "2026-10-29",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 126263,
-    "media": 61394,
-    "rows": 33,
-    "media_cycle": 45981,
-    "cycle": 97505,
-    "years": {
-     "2011": 15454,
-     "2015": 10351,
-     "2019": 2953,
-     "2023": 35003,
-     "2024": 2000,
-     "2025": 22530,
-     "2026": 37971
-    },
-    "committees": 10,
-    "top": [
-     {
-      "f": "5960",
-      "n": "Cynthia Simon Spadoni",
-      "p": "REP",
-      "usd": 30353,
-      "cycle": 30353
-     },
-     {
-      "f": "4239",
-      "n": "Jesse Garrett Regan",
-      "p": "REP",
-      "usd": 22530,
-      "cycle": 22530
-     },
-     {
-      "f": "5974",
-      "n": "David Way",
-      "p": "REP",
-      "usd": 20235,
-      "cycle": 20235
-     },
-     {
-      "f": "8111",
-      "n": "James Klock",
-      "p": "OTH",
-      "usd": 17736,
-      "cycle": 17736
-     },
-     {
-      "f": "2192",
-      "n": "Walter Russell Campbell",
-      "p": "REP",
-      "usd": 4650,
-      "cycle": 4650
-     },
-     {
-      "f": "2020",
-      "n": "David Groner",
-      "p": "REP",
-      "usd": 2000,
-      "cycle": 2000
-     },
-     {
-      "f": "3378",
-      "n": "Carol Ross",
-      "p": "REP",
-      "usd": 10351,
-      "cycle": 0
-     },
-     {
-      "f": "2089",
-      "n": "Marshall Montgomery",
-      "p": "REP",
-      "usd": 7819,
-      "cycle": 0
-     },
-     {
-      "f": "2097",
-      "n": "Craig P. Spikes",
-      "p": "IND",
-      "usd": 7635,
-      "cycle": 0
-     },
-     {
-      "f": "4802",
-      "n": "Joshua Slavone Guillory",
-      "p": "OTH",
-      "usd": 2953,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "EASON ADVERTISING",
-     "EASON ADVERTISING, LLC",
-     "EASON ADVERTISING LLC"
-    ]
-   }
-  },
-  {
    "key": "SALESREGION",
    "name": "Sales Region",
    "found_by": "political file",
@@ -7597,11 +7598,11 @@
    "name": "Rougarou Consulting",
    "found_by": "filings",
    "paid": {
-    "total": 2372478,
+    "total": 2373278,
     "media": 388327,
-    "rows": 398,
+    "rows": 399,
     "media_cycle": 48926,
-    "cycle": 745072,
+    "cycle": 745872,
     "years": {
      "2015": 4750,
      "2016": 2500,
@@ -7614,7 +7615,7 @@
      "2023": 600582,
      "2024": 14953,
      "2025": 25280,
-     "2026": 104257
+     "2026": 105057
     },
     "committees": 63,
     "top": [
@@ -8122,150 +8123,6 @@
    }
   },
   {
-   "key": "QUESTCOMMCONSULT",
-   "name": "Questcomm Consultants",
-   "found_by": "filings",
-   "paid": {
-    "total": 1348052,
-    "media": 517557,
-    "rows": 320,
-    "media_cycle": 35537,
-    "cycle": 307204,
-    "years": {
-     "2010": 12408,
-     "2011": 276349,
-     "2014": 32350,
-     "2015": 259639,
-     "2016": 28163,
-     "2017": 35463,
-     "2018": 201254,
-     "2019": 122682,
-     "2020": 2856,
-     "2021": 18762,
-     "2022": 50922,
-     "2023": 135296,
-     "2024": 2256,
-     "2025": 15140,
-     "2026": 154511
-    },
-    "committees": 37,
-    "top": [
-     {
-      "f": "4602",
-      "n": "Dana Benson",
-      "p": "IND",
-      "usd": 57852,
-      "cycle": 57852
-     },
-     {
-      "f": "5990",
-      "n": "Marc David Mashaw",
-      "p": "OTH",
-      "usd": 53235,
-      "cycle": 53235
-     },
-     {
-      "f": "7557",
-      "n": "Adam Cossey",
-      "p": "OTH",
-      "usd": 52499,
-      "cycle": 52499
-     },
-     {
-      "f": "1800",
-      "n": "Jay B. McCallum",
-      "p": "REP",
-      "usd": 73440,
-      "cycle": 42400
-     },
-     {
-      "f": "6787",
-      "n": "Staci Albritton Mitchell",
-      "p": "REP",
-      "usd": 31662,
-      "cycle": 31662
-     },
-     {
-      "f": "5337",
-      "n": "Yumeaka Robinson Washington",
-      "p": "IND",
-      "usd": 15544,
-      "cycle": 15544
-     },
-     {
-      "f": "7543",
-      "n": "Michael Smith",
-      "p": "OTH",
-      "usd": 15280,
-      "cycle": 15280
-     },
-     {
-      "f": "3123",
-      "n": "John F. K. Belton",
-      "p": "IND",
-      "usd": 68775,
-      "cycle": 12388
-     },
-     {
-      "f": "6720",
-      "n": "Cindy Poston Lavespere",
-      "p": "OTH",
-      "usd": 6694,
-      "cycle": 6694
-     },
-     {
-      "f": "6573",
-      "n": "Neal Glenn Harwell",
-      "p": "OTH",
-      "usd": 5572,
-      "cycle": 5572
-     },
-     {
-      "f": "5967",
-      "n": "Melissa Cumpton Morris",
-      "p": "REP",
-      "usd": 4280,
-      "cycle": 4280
-     },
-     {
-      "f": "1999",
-      "n": "Jefferson Bryan (Jeff) Joyce",
-      "p": "OTH",
-      "usd": 12305,
-      "cycle": 3314
-     },
-     {
-      "f": "1672",
-      "n": "Francis C. Thompson",
-      "p": "REP",
-      "usd": 2504,
-      "cycle": 2504
-     },
-     {
-      "f": "5168",
-      "n": "Mennon Campbell",
-      "p": "REP",
-      "usd": 1723,
-      "cycle": 1723
-     },
-     {
-      "f": "1546",
-      "n": "John Michael Guidry",
-      "p": "DEM",
-      "usd": 1500,
-      "cycle": 1500
-     }
-    ],
-    "spellings": [
-     "QUESTCOMM CONSULTANTS",
-     "QUEST COMM CONSULTANTS",
-     "QUEST COMM CONSULTANTS INC.",
-     "QUESTCOMM CONSULTANT",
-     "QUEST COMM CONSULTANT"
-    ]
-   }
-  },
-  {
    "key": "QUESTCOMMUNICATIONCONSULT",
    "name": "Quest Communication Consultants",
    "found_by": "political file",
@@ -8357,6 +8214,162 @@
     ],
     "spellings": [
      "QUEST COMMUNICATION CONSULTANTS"
+    ]
+   }
+  },
+  {
+   "key": "HOLBROOKMULTIMEDIA",
+   "name": "Holbrook Multi Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "KLFY"
+    ],
+    "clients": [
+     "Susan Theall for Judge Campaign Committee"
+    ],
+    "first": "2026-10-30",
+    "last": "2026-10-30",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 335843,
+    "media": 119291,
+    "rows": 73,
+    "media_cycle": 34184,
+    "cycle": 74604,
+    "years": {
+     "2014": 6164,
+     "2015": 37734,
+     "2017": 122723,
+     "2018": 11619,
+     "2019": 50500,
+     "2020": 32500,
+     "2023": 8500,
+     "2026": 66104
+    },
+    "committees": 15,
+    "top": [
+     {
+      "f": "527",
+      "n": "Susan Theall",
+      "p": "REP",
+      "usd": 150777,
+      "cycle": 66104
+     },
+     {
+      "f": "1484",
+      "n": "John Schroder",
+      "p": "REP",
+      "usd": 74900,
+      "cycle": 8500
+     },
+     {
+      "f": "1099",
+      "n": "Robert Kyle Ardoin",
+      "p": "REP",
+      "usd": 22369,
+      "cycle": 0
+     },
+     {
+      "f": "3334",
+      "n": "M. Larry Richard",
+      "p": "IND",
+      "usd": 17861,
+      "cycle": 0
+     },
+     {
+      "f": "1079",
+      "n": "Ricky L. Moses",
+      "p": "DEM",
+      "usd": 11812,
+      "cycle": 0
+     },
+     {
+      "f": "3306",
+      "n": "Lewis H. Pitman, Jr.",
+      "p": "REP",
+      "usd": 10189,
+      "cycle": 0
+     },
+     {
+      "f": "1551",
+      "n": "M. Kirk Talbot",
+      "p": "REP",
+      "usd": 8500,
+      "cycle": 0
+     },
+     {
+      "f": "4444",
+      "n": "Brian Douglas Theriot",
+      "p": "REP",
+      "usd": 6750,
+      "cycle": 0
+     },
+     {
+      "f": "4223",
+      "n": "Robert \"Bobby\" Webre",
+      "p": "REP",
+      "usd": 6750,
+      "cycle": 0
+     },
+     {
+      "f": "1625",
+      "n": "Jeff Landry",
+      "p": "REP",
+      "usd": 6164,
+      "cycle": 0
+     },
+     {
+      "f": "1218",
+      "n": "Jan Swift",
+      "p": "REP",
+      "usd": 5871,
+      "cycle": 0
+     },
+     {
+      "f": "4414",
+      "n": "Christopher Turner",
+      "p": "REP",
+      "usd": 5000,
+      "cycle": 0
+     },
+     {
+      "f": "3559",
+      "n": "Whitney Higginbotham Greene",
+      "p": "REP",
+      "usd": 4150,
+      "cycle": 0
+     },
+     {
+      "f": "2639",
+      "n": "Dee E. Stanley",
+      "p": "REP",
+      "usd": 4000,
+      "cycle": 0
+     },
+     {
+      "f": "4182",
+      "n": "Jonathan Goudeau",
+      "p": "REP",
+      "usd": 750,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "HOLBROOK MULTI MEDIA, INC.",
+     "HOLBROOK MULTI-MEDIA, INC.",
+     "HOLBROOK MULTI-MEDIA INC",
+     "HOLBROOK MULTI-MEDIA INC.",
+     "HOLBROOK MULTI MEDIA INC",
+     "HOLBROOK MULTI-MEDIA, INC"
     ]
    }
   },
@@ -8768,21 +8781,26 @@
    }
   },
   {
-   "key": "HOLBROOKMULTIMEDIA",
-   "name": "Holbrook Multi Media",
+   "key": "ALPHAMEDIAANDPUBLICRELATIONS",
+   "name": "Alpha Media & Public Relations",
    "found_by": "political file",
    "fcc": {
-    "docs": 1,
-    "priced": 0,
-    "usd": 0,
+    "docs": 9,
+    "priced": 7,
+    "usd": 24839,
     "stations": [
-     "KLFY"
+     "KMJJ",
+     "KQXL",
+     "KRRQ",
+     "WEMX",
+     "WQUE"
     ],
     "clients": [
-     "Susan Theall for Judge Campaign Committee"
+     "Louisiana Coalition for Fair Schools",
+     "Patricia Moore for Congress"
     ],
-    "first": "2026-10-30",
-    "last": "2026-10-30",
+    "first": "2026-05-13",
+    "last": "2026-12-02",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -8790,136 +8808,147 @@
     }
    },
    "paid": {
-    "total": 326659,
-    "media": 110108,
-    "rows": 70,
-    "media_cycle": 25000,
-    "cycle": 65420,
+    "total": 715537,
+    "media": 138551,
+    "rows": 307,
+    "media_cycle": 0,
+    "cycle": 136254,
     "years": {
-     "2014": 6164,
-     "2015": 37734,
-     "2017": 122723,
-     "2018": 11619,
-     "2019": 50500,
-     "2020": 32500,
-     "2023": 8500,
-     "2026": 56920
+     "2003": 38544,
+     "2007": 41265,
+     "2009": 1800,
+     "2010": 20685,
+     "2011": 74845,
+     "2012": 1500,
+     "2014": 23410,
+     "2015": 93500,
+     "2016": 41391,
+     "2017": 26719,
+     "2018": 30258,
+     "2019": 105994,
+     "2020": 35309,
+     "2021": 16119,
+     "2022": 27942,
+     "2023": 131974,
+     "2024": 1500,
+     "2025": 1780,
+     "2026": 1000
     },
-    "committees": 15,
+    "committees": 92,
     "top": [
      {
-      "f": "527",
-      "n": "Susan Theall",
-      "p": "REP",
-      "usd": 141593,
-      "cycle": 56920
-     },
-     {
-      "f": "1484",
-      "n": "John Schroder",
-      "p": "REP",
-      "usd": 74900,
-      "cycle": 8500
-     },
-     {
-      "f": "1099",
-      "n": "Robert Kyle Ardoin",
-      "p": "REP",
-      "usd": 22369,
-      "cycle": 0
-     },
-     {
-      "f": "3334",
-      "n": "M. Larry Richard",
-      "p": "IND",
-      "usd": 17861,
-      "cycle": 0
-     },
-     {
-      "f": "1079",
-      "n": "Ricky L. Moses",
+      "f": "1190",
+      "n": "Shawn Wilson",
       "p": "DEM",
-      "usd": 11812,
-      "cycle": 0
+      "usd": 81786,
+      "cycle": 76456
      },
      {
-      "f": "3306",
-      "n": "Lewis H. Pitman, Jr.",
-      "p": "REP",
-      "usd": 10189,
-      "cycle": 0
+      "f": "4454",
+      "n": "Larvadain, III Edward",
+      "p": "OTH",
+      "usd": 28123,
+      "cycle": 28123
      },
      {
-      "f": "1551",
-      "n": "M. Kirk Talbot",
-      "p": "REP",
-      "usd": 8500,
-      "cycle": 0
+      "f": "5640",
+      "n": "James U. Jefferson",
+      "p": "DEM",
+      "usd": 10400,
+      "cycle": 10400
      },
      {
-      "f": "4444",
-      "n": "Brian Douglas Theriot",
-      "p": "REP",
-      "usd": 6750,
-      "cycle": 0
+      "f": "5603",
+      "n": "Hunter W. Lundy",
+      "p": "DEM",
+      "usd": 9879,
+      "cycle": 9879
      },
      {
-      "f": "4223",
-      "n": "Robert \"Bobby\" Webre",
-      "p": "REP",
-      "usd": 6750,
-      "cycle": 0
+      "f": "4933",
+      "n": "Daryl Joy Walters",
+      "p": "DEM",
+      "usd": 6459,
+      "cycle": 1659
      },
      {
-      "f": "1625",
-      "n": "Jeff Landry",
-      "p": "REP",
-      "usd": 6164,
-      "cycle": 0
+      "f": "5759",
+      "n": "Alan Jackson",
+      "p": "DEM",
+      "usd": 1590,
+      "cycle": 1590
      },
      {
-      "f": "1218",
-      "n": "Jan Swift",
-      "p": "REP",
-      "usd": 5871,
-      "cycle": 0
+      "f": "6431",
+      "n": "RENEW SHREVEPORT PAC, LLC",
+      "p": "OTH",
+      "usd": 1500,
+      "cycle": 1500
      },
      {
-      "f": "4414",
-      "n": "Christopher Turner",
-      "p": "REP",
-      "usd": 5000,
-      "cycle": 0
+      "f": "6298",
+      "n": "Jasmine Green",
+      "p": "DEM",
+      "usd": 1200,
+      "cycle": 1200
      },
      {
-      "f": "3559",
-      "n": "Whitney Higginbotham Greene",
-      "p": "REP",
-      "usd": 4150,
-      "cycle": 0
+      "f": "7316",
+      "n": "Louisiana Coalition for Fair Schools",
+      "p": "OTH",
+      "usd": 1000,
+      "cycle": 1000
      },
      {
-      "f": "2639",
-      "n": "Dee E. Stanley",
-      "p": "REP",
-      "usd": 4000,
-      "cycle": 0
+      "f": "2638",
+      "n": "Lyndon B. Johnson",
+      "p": "DEM",
+      "usd": 900,
+      "cycle": 900
      },
      {
-      "f": "4182",
-      "n": "Jonathan Goudeau",
+      "f": "4360",
+      "n": "Grayson Boucher",
       "p": "REP",
-      "usd": 750,
-      "cycle": 0
+      "usd": 884,
+      "cycle": 884
+     },
+     {
+      "f": "2884",
+      "n": "Sam L. Jenkins, Jr.",
+      "p": "DEM",
+      "usd": 2343,
+      "cycle": 600
+     },
+     {
+      "f": "4441",
+      "n": "Thomas Alexander Pressly IV",
+      "p": "REP",
+      "usd": 600,
+      "cycle": 600
+     },
+     {
+      "f": "5436",
+      "n": "Lee Arthur Jeter, Sr",
+      "p": "DEM",
+      "usd": 580,
+      "cycle": 580
+     },
+     {
+      "f": "4905",
+      "n": "Hersy Jones",
+      "p": "DEM",
+      "usd": 1330,
+      "cycle": 278
      }
     ],
     "spellings": [
-     "HOLBROOK MULTI-MEDIA, INC.",
-     "HOLBROOK MULTI MEDIA, INC.",
-     "HOLBROOK MULTI-MEDIA INC",
-     "HOLBROOK MULTI-MEDIA INC.",
-     "HOLBROOK MULTI MEDIA INC",
-     "HOLBROOK MULTI-MEDIA, INC"
+     "ALPHA MEDIA",
+     "ALPHA MEDIA & PUBLIC RELATIONS",
+     "ALPHA MEDIA AND PUBLIC RELATIONS",
+     "ALPHA MEDIA LLC",
+     "ALPHA MEDIA, LLC",
+     "ALPHAMEDIA"
     ]
    }
   },
@@ -10035,16 +10064,16 @@
     }
    },
    "paid": {
-    "total": 86434,
+    "total": 90964,
     "media": 20281,
-    "rows": 46,
+    "rows": 49,
     "media_cycle": 3795,
-    "cycle": 56416,
+    "cycle": 60947,
     "years": {
      "2020": 30018,
      "2023": 24165,
      "2025": 1214,
-     "2026": 31037
+     "2026": 35568
     },
     "committees": 4,
     "top": [
@@ -10052,8 +10081,8 @@
       "f": "5168",
       "n": "Mennon Campbell",
       "p": "REP",
-      "usd": 55576,
-      "cycle": 25558
+      "usd": 60106,
+      "cycle": 30089
      },
      {
       "f": "5977",
@@ -11191,177 +11220,6 @@
    }
   },
   {
-   "key": "ALPHAMEDIAANDPUBLICRELATIONS",
-   "name": "Alpha Media & Public Relations",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 8,
-    "priced": 6,
-    "usd": 6809,
-    "stations": [
-     "KMJJ",
-     "KQXL",
-     "KRRQ",
-     "WEMX",
-     "WQUE"
-    ],
-    "clients": [
-     "Louisiana Coalition for Fair Schools"
-    ],
-    "first": "2026-05-13",
-    "last": "2026-11-17",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 715537,
-    "media": 138551,
-    "rows": 307,
-    "media_cycle": 0,
-    "cycle": 136254,
-    "years": {
-     "2003": 38544,
-     "2007": 41265,
-     "2009": 1800,
-     "2010": 20685,
-     "2011": 74845,
-     "2012": 1500,
-     "2014": 23410,
-     "2015": 93500,
-     "2016": 41391,
-     "2017": 26719,
-     "2018": 30258,
-     "2019": 105994,
-     "2020": 35309,
-     "2021": 16119,
-     "2022": 27942,
-     "2023": 131974,
-     "2024": 1500,
-     "2025": 1780,
-     "2026": 1000
-    },
-    "committees": 92,
-    "top": [
-     {
-      "f": "1190",
-      "n": "Shawn Wilson",
-      "p": "DEM",
-      "usd": 81786,
-      "cycle": 76456
-     },
-     {
-      "f": "4454",
-      "n": "Larvadain, III Edward",
-      "p": "OTH",
-      "usd": 28123,
-      "cycle": 28123
-     },
-     {
-      "f": "5640",
-      "n": "James U. Jefferson",
-      "p": "DEM",
-      "usd": 10400,
-      "cycle": 10400
-     },
-     {
-      "f": "5603",
-      "n": "Hunter W. Lundy",
-      "p": "DEM",
-      "usd": 9879,
-      "cycle": 9879
-     },
-     {
-      "f": "4933",
-      "n": "Daryl Joy Walters",
-      "p": "DEM",
-      "usd": 6459,
-      "cycle": 1659
-     },
-     {
-      "f": "5759",
-      "n": "Alan Jackson",
-      "p": "DEM",
-      "usd": 1590,
-      "cycle": 1590
-     },
-     {
-      "f": "6431",
-      "n": "RENEW SHREVEPORT PAC, LLC",
-      "p": "OTH",
-      "usd": 1500,
-      "cycle": 1500
-     },
-     {
-      "f": "6298",
-      "n": "Jasmine Green",
-      "p": "DEM",
-      "usd": 1200,
-      "cycle": 1200
-     },
-     {
-      "f": "7316",
-      "n": "Louisiana Coalition for Fair Schools",
-      "p": "OTH",
-      "usd": 1000,
-      "cycle": 1000
-     },
-     {
-      "f": "2638",
-      "n": "Lyndon B. Johnson",
-      "p": "DEM",
-      "usd": 900,
-      "cycle": 900
-     },
-     {
-      "f": "4360",
-      "n": "Grayson Boucher",
-      "p": "REP",
-      "usd": 884,
-      "cycle": 884
-     },
-     {
-      "f": "2884",
-      "n": "Sam L. Jenkins, Jr.",
-      "p": "DEM",
-      "usd": 2343,
-      "cycle": 600
-     },
-     {
-      "f": "4441",
-      "n": "Thomas Alexander Pressly IV",
-      "p": "REP",
-      "usd": 600,
-      "cycle": 600
-     },
-     {
-      "f": "5436",
-      "n": "Lee Arthur Jeter, Sr",
-      "p": "DEM",
-      "usd": 580,
-      "cycle": 580
-     },
-     {
-      "f": "4905",
-      "n": "Hersy Jones",
-      "p": "DEM",
-      "usd": 1330,
-      "cycle": 278
-     }
-    ],
-    "spellings": [
-     "ALPHA MEDIA",
-     "ALPHA MEDIA & PUBLIC RELATIONS",
-     "ALPHA MEDIA AND PUBLIC RELATIONS",
-     "ALPHA MEDIA LLC",
-     "ALPHA MEDIA, LLC",
-     "ALPHAMEDIA"
-    ]
-   }
-  },
-  {
    "key": "HULSENMEDIASERVICES",
    "name": "Hulsen Media Services",
    "found_by": "political file",
@@ -11385,6 +11243,150 @@
      "usd": 0,
      "clients": []
     }
+   }
+  },
+  {
+   "key": "QUESTCOMMCONSULT",
+   "name": "Questcomm Consultants",
+   "found_by": "filings",
+   "paid": {
+    "total": 1300053,
+    "media": 488141,
+    "rows": 314,
+    "media_cycle": 6122,
+    "cycle": 259205,
+    "years": {
+     "2010": 12408,
+     "2011": 276349,
+     "2014": 32350,
+     "2015": 259639,
+     "2016": 28163,
+     "2017": 35463,
+     "2018": 201254,
+     "2019": 122682,
+     "2020": 2856,
+     "2021": 18762,
+     "2022": 50922,
+     "2023": 135296,
+     "2024": 2256,
+     "2025": 15140,
+     "2026": 106512
+    },
+    "committees": 37,
+    "top": [
+     {
+      "f": "4602",
+      "n": "Dana Benson",
+      "p": "IND",
+      "usd": 57852,
+      "cycle": 57852
+     },
+     {
+      "f": "5990",
+      "n": "Marc David Mashaw",
+      "p": "OTH",
+      "usd": 53235,
+      "cycle": 53235
+     },
+     {
+      "f": "1800",
+      "n": "Jay B. McCallum",
+      "p": "REP",
+      "usd": 73440,
+      "cycle": 42400
+     },
+     {
+      "f": "6787",
+      "n": "Staci Albritton Mitchell",
+      "p": "REP",
+      "usd": 31662,
+      "cycle": 31662
+     },
+     {
+      "f": "5337",
+      "n": "Yumeaka Robinson Washington",
+      "p": "IND",
+      "usd": 15544,
+      "cycle": 15544
+     },
+     {
+      "f": "7543",
+      "n": "Michael Smith",
+      "p": "OTH",
+      "usd": 15280,
+      "cycle": 15280
+     },
+     {
+      "f": "3123",
+      "n": "John F. K. Belton",
+      "p": "IND",
+      "usd": 68775,
+      "cycle": 12388
+     },
+     {
+      "f": "6720",
+      "n": "Cindy Poston Lavespere",
+      "p": "OTH",
+      "usd": 6694,
+      "cycle": 6694
+     },
+     {
+      "f": "6573",
+      "n": "Neal Glenn Harwell",
+      "p": "OTH",
+      "usd": 5572,
+      "cycle": 5572
+     },
+     {
+      "f": "7557",
+      "n": "Adam Cossey",
+      "p": "OTH",
+      "usd": 4500,
+      "cycle": 4500
+     },
+     {
+      "f": "5967",
+      "n": "Melissa Cumpton Morris",
+      "p": "REP",
+      "usd": 4280,
+      "cycle": 4280
+     },
+     {
+      "f": "1999",
+      "n": "Jefferson Bryan (Jeff) Joyce",
+      "p": "OTH",
+      "usd": 12305,
+      "cycle": 3314
+     },
+     {
+      "f": "1672",
+      "n": "Francis C. Thompson",
+      "p": "REP",
+      "usd": 2504,
+      "cycle": 2504
+     },
+     {
+      "f": "5168",
+      "n": "Mennon Campbell",
+      "p": "REP",
+      "usd": 1723,
+      "cycle": 1723
+     },
+     {
+      "f": "1546",
+      "n": "John Michael Guidry",
+      "p": "DEM",
+      "usd": 1500,
+      "cycle": 1500
+     }
+    ],
+    "spellings": [
+     "QUESTCOMM CONSULTANTS",
+     "QUEST COMM CONSULTANTS",
+     "QUEST COMM CONSULTANTS INC.",
+     "QUESTCOMM CONSULTANT",
+     "QUEST COMM CONSULTANT"
+    ]
    }
   },
   {
@@ -11434,6 +11436,82 @@
      "usd": 0,
      "clients": []
     }
+   }
+  },
+  {
+   "key": "MOBILECOMMUNICATIONSSERVICE",
+   "name": "Mobile Communications Service",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 41,
+    "priced": 12,
+    "usd": 5507,
+    "stations": [
+     "KDKS",
+     "KEEL",
+     "KOKA",
+     "KPXJ",
+     "KRVV",
+     "KSLA",
+     "KTBS"
+    ],
+    "clients": [
+     "Phelps for Mayor Campaign",
+     "Kharmen Davis-Taylor for Judge",
+     "Tammy Phelps for Shreveport Mayor",
+     "John Atkins campaign",
+     "Tammy Phelps for Mayor",
+     "JOHN ATKINS FOR LA PUBLIC SERVICE COMMISSIONER",
+     "Ravari for Shreveport",
+     "Matt Gromlich for Louisiana",
+     "Siavosh Ravarl",
+     "Mero for Mayor campaign"
+    ],
+    "first": "2026-05-18",
+    "last": "2026-12-01",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 6440,
+    "media": 450,
+    "rows": 5,
+    "media_cycle": 0,
+    "cycle": 5990,
+    "years": {
+     "2014": 450,
+     "2023": 5990
+    },
+    "committees": 3,
+    "top": [
+     {
+      "f": "6043",
+      "n": "Regina Webb",
+      "p": "DEM",
+      "usd": 4990,
+      "cycle": 4990
+     },
+     {
+      "f": "3394",
+      "n": "John Milkovich",
+      "p": "DEM",
+      "usd": 1000,
+      "cycle": 1000
+     },
+     {
+      "f": "2686",
+      "n": "Don Decovan Otis",
+      "p": "DEM",
+      "usd": 450,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "MOBILE COMMUNICATIONS SERVICE"
+    ]
    }
   },
   {
@@ -11600,82 +11678,6 @@
      "usd": 0,
      "clients": []
     }
-   }
-  },
-  {
-   "key": "MOBILECOMMUNICATIONSSERVICE",
-   "name": "Mobile Communications Service",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 36,
-    "priced": 10,
-    "usd": 3992,
-    "stations": [
-     "KDKS",
-     "KEEL",
-     "KOKA",
-     "KPXJ",
-     "KRVV",
-     "KSLA",
-     "KTBS"
-    ],
-    "clients": [
-     "Phelps for Mayor Campaign",
-     "Tammy Phelps for Shreveport Mayor",
-     "John Atkins campaign",
-     "Tammy Phelps for Mayor",
-     "Kharmen Davis-Taylor for Judge",
-     "JOHN ATKINS FOR LA PUBLIC SERVICE COMMISSIONER",
-     "Ravari for Shreveport",
-     "Matt Gromlich for Louisiana",
-     "Siavosh Ravarl",
-     "Mero for Mayor campaign"
-    ],
-    "first": "2026-05-18",
-    "last": "2026-11-06",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 6440,
-    "media": 450,
-    "rows": 5,
-    "media_cycle": 0,
-    "cycle": 5990,
-    "years": {
-     "2014": 450,
-     "2023": 5990
-    },
-    "committees": 3,
-    "top": [
-     {
-      "f": "6043",
-      "n": "Regina Webb",
-      "p": "DEM",
-      "usd": 4990,
-      "cycle": 4990
-     },
-     {
-      "f": "3394",
-      "n": "John Milkovich",
-      "p": "DEM",
-      "usd": 1000,
-      "cycle": 1000
-     },
-     {
-      "f": "2686",
-      "n": "Don Decovan Otis",
-      "p": "DEM",
-      "usd": 450,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "MOBILE COMMUNICATIONS SERVICE"
-    ]
    }
   },
   {
@@ -12613,6 +12615,29 @@
      "LEGRAND AND ASSOCIATES",
      "LEGRAND & ASSOC"
     ]
+   }
+  },
+  {
+   "key": "LOCALSHREVEPORT",
+   "name": "Local-Shreveport",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 1,
+    "usd": 1152,
+    "stations": [
+     "KOKA"
+    ],
+    "clients": [
+     "Pol26/Tom Arceneux for Mayor"
+    ],
+    "first": "2026-12-01",
+    "last": "2026-12-01",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
    }
   },
   {
@@ -19285,16 +19310,17 @@
    "name": "MCS ADVERTISING AGENCY",
    "found_by": "political file",
    "fcc": {
-    "docs": 4,
+    "docs": 5,
     "priced": 0,
     "usd": 0,
     "stations": [
+     "KOKA",
      "KPXJ",
      "KSLA"
     ],
     "clients": [],
     "first": "2026-04-09",
-    "last": "2026-04-28",
+    "last": "2026-12-01",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -21299,6 +21325,27 @@
     "clients": [],
     "first": "2026-10-22",
     "last": "2026-10-22",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
+   "key": "CAMPAIGNPURCHASINGDIRECTLY",
+   "name": "campaign purchasing directly",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "KALB"
+    ],
+    "clients": [],
+    "first": "2026-12-01",
+    "last": "2026-12-01",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -53565,15 +53612,15 @@
    {
     "k": "ANGIESANDERSAD",
     "n": "Angie Sanders Ad Group",
-    "usd": 55576,
-    "cycle": 25558,
+    "usd": 60106,
+    "cycle": 30089,
     "media": 0,
     "fcc": true,
     "y": {
      "2020": 30018,
      "2023": 2552,
      "2025": 1214,
-     "2026": 21792
+     "2026": 26323
     }
    },
    {
@@ -54196,14 +54243,14 @@
    {
     "k": "HOLBROOKMULTIMEDIA",
     "n": "Holbrook Multi Media",
-    "usd": 141593,
-    "cycle": 56920,
-    "media": 16500,
+    "usd": 150777,
+    "cycle": 66104,
+    "media": 25684,
     "fcc": true,
     "y": {
      "2017": 52173,
      "2020": 32500,
-     "2026": 56920
+     "2026": 66104
     }
    },
    {
@@ -62265,12 +62312,12 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 18686,
-    "cycle": 18686,
+    "usd": 33686,
+    "cycle": 33686,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 18686
+     "2026": 33686
     }
    }
   ],
@@ -62528,12 +62575,12 @@
    {
     "k": "ROUGAROUCONSULT",
     "n": "Rougarou Consulting",
-    "usd": 1100,
-    "cycle": 1100,
+    "usd": 1900,
+    "cycle": 1900,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 1100
+     "2026": 1900
     }
    }
   ],
@@ -62979,12 +63026,12 @@
    {
     "k": "QUESTCOMMCONSULT",
     "n": "Questcomm Consultants",
-    "usd": 52499,
-    "cycle": 52499,
-    "media": 29416,
+    "usd": 4500,
+    "cycle": 4500,
+    "media": 0,
     "fcc": false,
     "y": {
-     "2026": 52499
+     "2026": 4500
     }
    }
   ],
@@ -63650,12 +63697,12 @@
    {
     "k": "CAPITALBUSINESSSERVICES",
     "n": "Capital Business Services",
-    "usd": 14833,
-    "cycle": 14833,
+    "usd": 34232,
+    "cycle": 34232,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 14833
+     "2026": 34232
     }
    }
   ],
