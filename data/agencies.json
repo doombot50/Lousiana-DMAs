@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "data_through": "2026-12-02",
  "cycle_from": 2023,
- "documents_read": 7742,
+ "documents_read": 7757,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -63,11 +63,11 @@
     }
    },
    "paid": {
-    "total": 16210797,
+    "total": 16424446,
     "media": 7107645,
-    "rows": 1189,
+    "rows": 1202,
     "media_cycle": 5125141,
-    "cycle": 10670293,
+    "cycle": 10883942,
     "years": {
      "2017": 64480,
      "2018": 251392,
@@ -78,7 +78,7 @@
      "2023": 9411336,
      "2024": 91239,
      "2025": 279774,
-     "2026": 887944
+     "2026": 1101593
     },
     "committees": 46,
     "top": [
@@ -116,6 +116,13 @@
       "p": "REP",
       "usd": 347465,
       "cycle": 347465
+     },
+     {
+      "f": "7602",
+      "n": "Robert P Hodges",
+      "p": "OTH",
+      "usd": 270029,
+      "cycle": 270029
      },
      {
       "f": "4538",
@@ -179,13 +186,6 @@
       "p": "OTH",
       "usd": 72528,
       "cycle": 72528
-     },
-     {
-      "f": "992",
-      "n": "LA Conservative Majority PAC (formerly LA Committee for a Republican Majority)",
-      "p": "OTH",
-      "usd": 132692,
-      "cycle": 71766
      }
     ],
     "spellings": [
@@ -1034,9 +1034,9 @@
    "name": "Smart Media Group",
    "found_by": "political file",
    "fcc": {
-    "docs": 77,
-    "priced": 41,
-    "usd": 388004,
+    "docs": 78,
+    "priced": 42,
+    "usd": 401849,
     "stations": [
      "003478",
      "004321",
@@ -1069,7 +1069,7 @@
      "John E Atkins Campalgn"
     ],
     "first": "2026-02-17",
-    "last": "2026-11-12",
+    "last": "2026-12-02",
     "away": {
      "docs": 26,
      "usd": 99935,
@@ -1190,11 +1190,11 @@
     }
    },
    "paid": {
-    "total": 10980959,
-    "media": 2183299,
-    "rows": 940,
-    "media_cycle": 664579,
-    "cycle": 2057819,
+    "total": 11228154,
+    "media": 2254132,
+    "rows": 960,
+    "media_cycle": 735411,
+    "cycle": 2305014,
     "years": {
      "2012": 123833,
      "2013": 72797,
@@ -1210,23 +1210,23 @@
      "2023": 611799,
      "2024": 225777,
      "2025": 446734,
-     "2026": 773508
+     "2026": 1020704
     },
     "committees": 100,
     "top": [
+     {
+      "f": "4525",
+      "n": "Donald D. Landry",
+      "p": "REP",
+      "usd": 434413,
+      "cycle": 348995
+     },
      {
       "f": "6677",
       "n": "Calvin F. Duncan",
       "p": "DEM",
       "usd": 251932,
       "cycle": 251932
-     },
-     {
-      "f": "4525",
-      "n": "Donald D. Landry",
-      "p": "REP",
-      "usd": 316860,
-      "cycle": 231442
      },
      {
       "f": "1190",
@@ -1250,6 +1250,13 @@
       "cycle": 141170
      },
      {
+      "f": "616",
+      "n": "Camille Buras",
+      "p": "OTH",
+      "usd": 132080,
+      "cycle": 132080
+     },
+     {
       "f": "5839",
       "n": "Brach Myers",
       "p": "REP",
@@ -1260,8 +1267,15 @@
       "f": "8182",
       "n": "William Armshaw Keaty II",
       "p": "REP",
-      "usd": 105676,
-      "cycle": 105676
+      "usd": 109901,
+      "cycle": 109901
+     },
+     {
+      "f": "6897",
+      "n": "Michael Jay Marsiglia",
+      "p": "OTH",
+      "usd": 98906,
+      "cycle": 98906
      },
      {
       "f": "1703",
@@ -1269,13 +1283,6 @@
       "p": "REP",
       "usd": 81941,
       "cycle": 81941
-     },
-     {
-      "f": "616",
-      "n": "Camille Buras",
-      "p": "OTH",
-      "usd": 77600,
-      "cycle": 77600
      },
      {
       "f": "6712",
@@ -1311,13 +1318,6 @@
       "p": "REP",
       "usd": 44906,
       "cycle": 44906
-     },
-     {
-      "f": "6694",
-      "n": "Andre C. Gaudin Jr.",
-      "p": "DEM",
-      "usd": 44630,
-      "cycle": 44630
      }
     ],
     "spellings": [
@@ -1657,7 +1657,7 @@
    "name": "MEDIUM BUYING",
    "found_by": "political file",
    "fcc": {
-    "docs": 62,
+    "docs": 63,
     "priced": 18,
     "usd": 706888,
     "stations": [
@@ -2016,34 +2016,6 @@
    }
   },
   {
-   "key": "VCREEK",
-   "name": "Vcreek",
-   "found_by": "filings",
-   "paid": {
-    "total": 690204,
-    "media": 450000,
-    "rows": 4,
-    "media_cycle": 450000,
-    "cycle": 690204,
-    "years": {
-     "2023": 690204
-    },
-    "committees": 1,
-    "top": [
-     {
-      "f": "6022",
-      "n": "Americas PAC",
-      "p": "OTH",
-      "usd": 690204,
-      "cycle": 690204
-     }
-    ],
-    "spellings": [
-     "VCREEK"
-    ]
-   }
-  },
-  {
    "key": "BUISSONCREATIVESTRATEGIES",
    "name": "Buisson Creative Strategies",
    "found_by": "political file",
@@ -2086,11 +2058,11 @@
     }
    },
    "paid": {
-    "total": 9967275,
-    "media": 2341188,
-    "rows": 2838,
-    "media_cycle": 148430,
-    "cycle": 1592621,
+    "total": 10033158,
+    "media": 2378946,
+    "rows": 2856,
+    "media_cycle": 186188,
+    "cycle": 1658503,
     "years": {
      "2000": 22813,
      "2001": 24656,
@@ -2117,7 +2089,7 @@
      "2023": 936326,
      "2024": 391979,
      "2025": 56112,
-     "2026": 208205
+     "2026": 274087
     },
     "committees": 179,
     "top": [
@@ -2157,6 +2129,13 @@
       "cycle": 72621
      },
      {
+      "f": "6646",
+      "n": "Joseph R. McMahon III",
+      "p": "OTH",
+      "usd": 72355,
+      "cycle": 72355
+     },
+     {
       "f": "2781",
       "n": "Dominick Impastato",
       "p": "REP",
@@ -2171,11 +2150,11 @@
       "cycle": 69562
      },
      {
-      "f": "6646",
-      "n": "Joseph R. McMahon III",
-      "p": "OTH",
-      "usd": 57506,
-      "cycle": 57506
+      "f": "5599",
+      "n": "W. Keith Hinkley",
+      "p": "REP",
+      "usd": 130546,
+      "cycle": 61117
      },
      {
       "f": "1374",
@@ -2190,6 +2169,13 @@
       "p": "REP",
       "usd": 48037,
       "cycle": 48037
+     },
+     {
+      "f": "7517",
+      "n": "Jessica Raines",
+      "p": "OTH",
+      "usd": 43722,
+      "cycle": 43722
      },
      {
       "f": "3731",
@@ -2211,20 +2197,6 @@
       "p": "REP",
       "usd": 40231,
       "cycle": 40231
-     },
-     {
-      "f": "3409",
-      "n": "Jerry Turlich",
-      "p": "REP",
-      "usd": 84434,
-      "cycle": 39533
-     },
-     {
-      "f": "5599",
-      "n": "W. Keith Hinkley",
-      "p": "REP",
-      "usd": 104724,
-      "cycle": 35296
      }
     ],
     "spellings": [
@@ -2234,6 +2206,34 @@
      "BUISSON CREATIVE STRATEGIES LLC",
      "BUISSON CREATIVE STRATEGIES, L.L.C.",
      "BUISSON CREATIVE STRATEGIES L.L.C."
+    ]
+   }
+  },
+  {
+   "key": "VCREEK",
+   "name": "Vcreek",
+   "found_by": "filings",
+   "paid": {
+    "total": 690204,
+    "media": 450000,
+    "rows": 4,
+    "media_cycle": 450000,
+    "cycle": 690204,
+    "years": {
+     "2023": 690204
+    },
+    "committees": 1,
+    "top": [
+     {
+      "f": "6022",
+      "n": "Americas PAC",
+      "p": "OTH",
+      "usd": 690204,
+      "cycle": 690204
+     }
+    ],
+    "spellings": [
+     "VCREEK"
     ]
    }
   },
@@ -2427,6 +2427,170 @@
    }
   },
   {
+   "key": "BULLSEYEMEDIA",
+   "name": "Bull's Eye Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 10,
+    "priced": 9,
+    "usd": 93749,
+    "stations": [
+     "005341",
+     "WDSU",
+     "WGNO",
+     "WVUE",
+     "WWL-TV"
+    ],
+    "clients": [
+     "New Horizons USA",
+     "Candace N. Newell / D / Judge Orleans / LA",
+     "Newell for Judge",
+     "Newell/D/Orl Parish Civil Dist Court, Div",
+     "Candace Newell/Judicial Court Judge/LA/Dem"
+    ],
+    "first": "2026-06-09",
+    "last": "2026-11-10",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 764245,
+    "media": 498635,
+    "rows": 51,
+    "media_cycle": 231020,
+    "cycle": 391992,
+    "years": {
+     "2014": 5130,
+     "2015": 40061,
+     "2017": 72000,
+     "2020": 15780,
+     "2021": 5057,
+     "2022": 234225,
+     "2023": 153020,
+     "2024": 50658,
+     "2025": 82000,
+     "2026": 106314
+    },
+    "committees": 19,
+    "top": [
+     {
+      "f": "5090",
+      "n": "Timothy \"Timmy\" P. Kerner, Jr.",
+      "p": "REP",
+      "usd": 82000,
+      "cycle": 82000
+     },
+     {
+      "f": "4161",
+      "n": "The Voice of the People LLC",
+      "p": "OTH",
+      "usd": 70678,
+      "cycle": 70678
+     },
+     {
+      "f": "5753",
+      "n": "NoLaToya",
+      "p": "OTH",
+      "usd": 298575,
+      "cycle": 68000
+     },
+     {
+      "f": "4660",
+      "n": "Candace N. Newell",
+      "p": "DEM",
+      "usd": 60000,
+      "cycle": 60000
+     },
+     {
+      "f": "3847",
+      "n": "New Horizon's USA",
+      "p": "OTH",
+      "usd": 45000,
+      "cycle": 45000
+     },
+     {
+      "f": "5872",
+      "n": "One Hundred Percent",
+      "p": "OTH",
+      "usd": 36000,
+      "cycle": 36000
+     },
+     {
+      "f": "1333",
+      "n": "Melanie Talia",
+      "p": "DEM",
+      "usd": 24000,
+      "cycle": 24000
+     },
+     {
+      "f": "2268",
+      "n": "Gregory Miller",
+      "p": "REP",
+      "usd": 5000,
+      "cycle": 5000
+     },
+     {
+      "f": "7104",
+      "n": "Wesley K. Elmer",
+      "p": "OTH",
+      "usd": 1314,
+      "cycle": 1314
+     },
+     {
+      "f": "1101",
+      "n": "Tracey Flemings-Davillier",
+      "p": "DEM",
+      "usd": 72000,
+      "cycle": 0
+     },
+     {
+      "f": "1070",
+      "n": "Natalie Robottom",
+      "p": "DEM",
+      "usd": 25061,
+      "cycle": 0
+     },
+     {
+      "f": "1754",
+      "n": "Jude Gravois",
+      "p": "DEM",
+      "usd": 15390,
+      "cycle": 0
+     },
+     {
+      "f": "54",
+      "n": "Michael Waguespack",
+      "p": "OTH",
+      "usd": 15000,
+      "cycle": 0
+     },
+     {
+      "f": "2825",
+      "n": "Jason Verdigets",
+      "p": "REP",
+      "usd": 5130,
+      "cycle": 0
+     },
+     {
+      "f": "2798",
+      "n": "Michael Sigur",
+      "p": "OTH",
+      "usd": 3650,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "BULL'S EYE MEDIA",
+     "BULLS EYE MEDIA",
+     "BULLSEYE MEDIA",
+     "BULL'S EYE MEDIA, INC."
+    ]
+   }
+  },
+  {
    "key": "VICTORIACOULONCONSULT",
    "name": "Victoria Coulon Consulting",
    "found_by": "political file",
@@ -2463,18 +2627,18 @@
     }
    },
    "paid": {
-    "total": 754643,
+    "total": 781143,
     "media": 166925,
-    "rows": 131,
+    "rows": 134,
     "media_cycle": 148305,
-    "cycle": 577873,
+    "cycle": 604373,
     "years": {
      "2021": 73470,
      "2022": 103301,
      "2023": 148107,
      "2024": 63200,
      "2025": 222983,
-     "2026": 143583
+     "2026": 170083
     },
     "committees": 43,
     "top": [
@@ -2528,6 +2692,13 @@
       "cycle": 35000
      },
      {
+      "f": "7515",
+      "n": "Marko Marjanovic",
+      "p": "OTH",
+      "usd": 30000,
+      "cycle": 30000
+     },
+     {
       "f": "4623",
       "n": "Scott Walker",
       "p": "REP",
@@ -2549,6 +2720,13 @@
       "cycle": 20000
      },
      {
+      "f": "7263",
+      "n": "SAL BROCATO",
+      "p": "OTH",
+      "usd": 17000,
+      "cycle": 17000
+     },
+     {
       "f": "2727",
       "n": "Richard Perque",
       "p": "DEM",
@@ -2563,30 +2741,189 @@
       "cycle": 15000
      },
      {
-      "f": "7515",
-      "n": "Marko Marjanovic",
-      "p": "OTH",
-      "usd": 15000,
-      "cycle": 15000
-     },
-     {
       "f": "1759",
       "n": "Joseph P. Lopinto, III",
       "p": "REP",
       "usd": 11800,
       "cycle": 11800
-     },
-     {
-      "f": "1195",
-      "n": "Patrick Connick",
-      "p": "REP",
-      "usd": 10000,
-      "cycle": 10000
      }
     ],
     "spellings": [
      "VICTORIA COULON CONSULTING",
      "VICTORIA COULON"
+    ]
+   }
+  },
+  {
+   "key": "CARVINCONSULT",
+   "name": "Carvin Consulting",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 59,
+    "priced": 42,
+    "usd": 185047,
+    "stations": [
+     "005341",
+     "WDSU",
+     "WGNO",
+     "WUPL",
+     "WVUE",
+     "WWL",
+     "WWL-TV"
+    ],
+    "clients": [
+     "Scott Illing / R / Sheriff / LA",
+     "John F Lee / R / Judge / LA",
+     "Illing/R/St. Tammany Parish Sheriff",
+     "Illing for Sheriff",
+     "Cao for LA BESE",
+     "Cao/R/BESE District 1",
+     "Sydney Barthelemy for Senate District 3",
+     "Lee/R/JP 1st Parish Court Div",
+     "Lee for Judge",
+     "John F Lee/1st Parish Court/DivB/LA/Rep",
+     "Barthelemy/D/State Senate Dist 3"
+    ],
+    "first": "2026-02-05",
+    "last": "2026-11-10",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 726266,
+    "media": 168290,
+    "rows": 134,
+    "media_cycle": 123727,
+    "cycle": 308977,
+    "years": {
+     "2013": 101098,
+     "2014": 32964,
+     "2016": 6991,
+     "2018": 2000,
+     "2020": 250539,
+     "2022": 23698,
+     "2023": 53000,
+     "2025": 44050,
+     "2026": 211927
+    },
+    "committees": 27,
+    "top": [
+     {
+      "f": "7611",
+      "n": "JOHN F. LEE",
+      "p": "REP",
+      "usd": 93379,
+      "cycle": 93379
+     },
+     {
+      "f": "3442",
+      "n": "Scott P. Illing",
+      "p": "REP",
+      "usd": 71758,
+      "cycle": 71758
+     },
+     {
+      "f": "6457",
+      "n": "Holly Friedman",
+      "p": "DEM",
+      "usd": 28050,
+      "cycle": 28050
+     },
+     {
+      "f": "2081",
+      "n": "Anh Joseph Cao",
+      "p": "OTH",
+      "usd": 23851,
+      "cycle": 23851
+     },
+     {
+      "f": "1388",
+      "n": "Arnie Fielkow",
+      "p": "DEM",
+      "usd": 20000,
+      "cycle": 20000
+     },
+     {
+      "f": "6845",
+      "n": "Sidney Barthelemy II",
+      "p": "DEM",
+      "usd": 17939,
+      "cycle": 17939
+     },
+     {
+      "f": "1498",
+      "n": "Ricky Templet",
+      "p": "REP",
+      "usd": 17500,
+      "cycle": 17500
+     },
+     {
+      "f": "5842",
+      "n": "Hunter P. Harris",
+      "p": "OTH",
+      "usd": 10000,
+      "cycle": 10000
+     },
+     {
+      "f": "4183",
+      "n": "Royce Duplessis",
+      "p": "DEM",
+      "usd": 15000,
+      "cycle": 8000
+     },
+     {
+      "f": "1315",
+      "n": "Arthur L. Hunter",
+      "p": "DEM",
+      "usd": 6000,
+      "cycle": 6000
+     },
+     {
+      "f": "2781",
+      "n": "Dominick Impastato",
+      "p": "REP",
+      "usd": 5000,
+      "cycle": 5000
+     },
+     {
+      "f": "5698",
+      "n": "Simone Levine",
+      "p": "DEM",
+      "usd": 5000,
+      "cycle": 5000
+     },
+     {
+      "f": "5471",
+      "n": "Delisha Boyd",
+      "p": "DEM",
+      "usd": 2500,
+      "cycle": 2500
+     },
+     {
+      "f": "2992",
+      "n": "Pat Rooney",
+      "p": "REP",
+      "usd": 141786,
+      "cycle": 0
+     },
+     {
+      "f": "1719",
+      "n": "Terri Love",
+      "p": "DEM",
+      "usd": 98753,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "CARVIN CONSULTING, INC.",
+     "CARVIN CONSULTING",
+     "CARVIN CONSULTING INC",
+     "CARVIN CONSULTING INC.",
+     "CARVIN CONSULTING GROUP",
+     "CARVIN CONSULTANTS, INC."
     ]
    }
   },
@@ -2724,421 +3061,6 @@
    }
   },
   {
-   "key": "BULLSEYEMEDIA",
-   "name": "Bull's Eye Media",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 10,
-    "priced": 9,
-    "usd": 93749,
-    "stations": [
-     "005341",
-     "WDSU",
-     "WGNO",
-     "WVUE",
-     "WWL-TV"
-    ],
-    "clients": [
-     "New Horizons USA",
-     "Candace N. Newell / D / Judge Orleans / LA",
-     "Newell for Judge",
-     "Newell/D/Orl Parish Civil Dist Court, Div",
-     "Candace Newell/Judicial Court Judge/LA/Dem"
-    ],
-    "first": "2026-06-09",
-    "last": "2026-11-10",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 704245,
-    "media": 438635,
-    "rows": 50,
-    "media_cycle": 171020,
-    "cycle": 331992,
-    "years": {
-     "2014": 5130,
-     "2015": 40061,
-     "2017": 72000,
-     "2020": 15780,
-     "2021": 5057,
-     "2022": 234225,
-     "2023": 153020,
-     "2024": 50658,
-     "2025": 82000,
-     "2026": 46314
-    },
-    "committees": 18,
-    "top": [
-     {
-      "f": "5090",
-      "n": "Timothy \"Timmy\" P. Kerner, Jr.",
-      "p": "REP",
-      "usd": 82000,
-      "cycle": 82000
-     },
-     {
-      "f": "4161",
-      "n": "The Voice of the People LLC",
-      "p": "OTH",
-      "usd": 70678,
-      "cycle": 70678
-     },
-     {
-      "f": "5753",
-      "n": "NoLaToya",
-      "p": "OTH",
-      "usd": 298575,
-      "cycle": 68000
-     },
-     {
-      "f": "3847",
-      "n": "New Horizon's USA",
-      "p": "OTH",
-      "usd": 45000,
-      "cycle": 45000
-     },
-     {
-      "f": "5872",
-      "n": "One Hundred Percent",
-      "p": "OTH",
-      "usd": 36000,
-      "cycle": 36000
-     },
-     {
-      "f": "1333",
-      "n": "Melanie Talia",
-      "p": "DEM",
-      "usd": 24000,
-      "cycle": 24000
-     },
-     {
-      "f": "2268",
-      "n": "Gregory Miller",
-      "p": "REP",
-      "usd": 5000,
-      "cycle": 5000
-     },
-     {
-      "f": "7104",
-      "n": "Wesley K. Elmer",
-      "p": "OTH",
-      "usd": 1314,
-      "cycle": 1314
-     },
-     {
-      "f": "1101",
-      "n": "Tracey Flemings-Davillier",
-      "p": "DEM",
-      "usd": 72000,
-      "cycle": 0
-     },
-     {
-      "f": "1070",
-      "n": "Natalie Robottom",
-      "p": "DEM",
-      "usd": 25061,
-      "cycle": 0
-     },
-     {
-      "f": "1754",
-      "n": "Jude Gravois",
-      "p": "DEM",
-      "usd": 15390,
-      "cycle": 0
-     },
-     {
-      "f": "54",
-      "n": "Michael Waguespack",
-      "p": "OTH",
-      "usd": 15000,
-      "cycle": 0
-     },
-     {
-      "f": "2825",
-      "n": "Jason Verdigets",
-      "p": "REP",
-      "usd": 5130,
-      "cycle": 0
-     },
-     {
-      "f": "2798",
-      "n": "Michael Sigur",
-      "p": "OTH",
-      "usd": 3650,
-      "cycle": 0
-     },
-     {
-      "f": "1454",
-      "n": "Austin Badon",
-      "p": "DEM",
-      "usd": 3145,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "BULL'S EYE MEDIA",
-     "BULLS EYE MEDIA",
-     "BULLSEYE MEDIA"
-    ]
-   }
-  },
-  {
-   "key": "SRCPMEDIAPOL",
-   "name": "SRCP Media, Inc / POL",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 23,
-    "priced": 19,
-    "usd": 258216,
-    "stations": [
-     "WWL-TV"
-    ],
-    "clients": [
-     "Bill Cassidy / R / US SEN / LA"
-    ],
-    "first": "2026-03-02",
-    "last": "2026-06-01",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   }
-  },
-  {
-   "key": "CARVINCONSULT",
-   "name": "Carvin Consulting",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 59,
-    "priced": 42,
-    "usd": 185047,
-    "stations": [
-     "005341",
-     "WDSU",
-     "WGNO",
-     "WUPL",
-     "WVUE",
-     "WWL",
-     "WWL-TV"
-    ],
-    "clients": [
-     "Scott Illing / R / Sheriff / LA",
-     "John F Lee / R / Judge / LA",
-     "Illing/R/St. Tammany Parish Sheriff",
-     "Illing for Sheriff",
-     "Cao for LA BESE",
-     "Cao/R/BESE District 1",
-     "Sydney Barthelemy for Senate District 3",
-     "Lee/R/JP 1st Parish Court Div",
-     "Lee for Judge",
-     "John F Lee/1st Parish Court/DivB/LA/Rep",
-     "Barthelemy/D/State Senate Dist 3"
-    ],
-    "first": "2026-02-05",
-    "last": "2026-11-10",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 653700,
-    "media": 115543,
-    "rows": 124,
-    "media_cycle": 70980,
-    "cycle": 236411,
-    "years": {
-     "2013": 101098,
-     "2014": 32964,
-     "2016": 6991,
-     "2018": 2000,
-     "2020": 250539,
-     "2022": 23698,
-     "2023": 53000,
-     "2025": 44050,
-     "2026": 139361
-    },
-    "committees": 27,
-    "top": [
-     {
-      "f": "7611",
-      "n": "JOHN F. LEE",
-      "p": "REP",
-      "usd": 67560,
-      "cycle": 67560
-     },
-     {
-      "f": "6457",
-      "n": "Holly Friedman",
-      "p": "DEM",
-      "usd": 28050,
-      "cycle": 28050
-     },
-     {
-      "f": "3442",
-      "n": "Scott P. Illing",
-      "p": "REP",
-      "usd": 25011,
-      "cycle": 25011
-     },
-     {
-      "f": "2081",
-      "n": "Anh Joseph Cao",
-      "p": "OTH",
-      "usd": 23851,
-      "cycle": 23851
-     },
-     {
-      "f": "1388",
-      "n": "Arnie Fielkow",
-      "p": "DEM",
-      "usd": 20000,
-      "cycle": 20000
-     },
-     {
-      "f": "6845",
-      "n": "Sidney Barthelemy II",
-      "p": "DEM",
-      "usd": 17939,
-      "cycle": 17939
-     },
-     {
-      "f": "1498",
-      "n": "Ricky Templet",
-      "p": "REP",
-      "usd": 17500,
-      "cycle": 17500
-     },
-     {
-      "f": "5842",
-      "n": "Hunter P. Harris",
-      "p": "OTH",
-      "usd": 10000,
-      "cycle": 10000
-     },
-     {
-      "f": "4183",
-      "n": "Royce Duplessis",
-      "p": "DEM",
-      "usd": 15000,
-      "cycle": 8000
-     },
-     {
-      "f": "1315",
-      "n": "Arthur L. Hunter",
-      "p": "DEM",
-      "usd": 6000,
-      "cycle": 6000
-     },
-     {
-      "f": "2781",
-      "n": "Dominick Impastato",
-      "p": "REP",
-      "usd": 5000,
-      "cycle": 5000
-     },
-     {
-      "f": "5698",
-      "n": "Simone Levine",
-      "p": "DEM",
-      "usd": 5000,
-      "cycle": 5000
-     },
-     {
-      "f": "5471",
-      "n": "Delisha Boyd",
-      "p": "DEM",
-      "usd": 2500,
-      "cycle": 2500
-     },
-     {
-      "f": "2992",
-      "n": "Pat Rooney",
-      "p": "REP",
-      "usd": 141786,
-      "cycle": 0
-     },
-     {
-      "f": "1719",
-      "n": "Terri Love",
-      "p": "DEM",
-      "usd": 98753,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "CARVIN CONSULTING, INC.",
-     "CARVIN CONSULTING",
-     "CARVIN CONSULTING INC",
-     "CARVIN CONSULTING INC.",
-     "CARVIN CONSULTING GROUP",
-     "CARVIN CONSULTANTS, INC."
-    ]
-   }
-  },
-  {
-   "key": "AXADVOCACY",
-   "name": "Axadvocacy",
-   "found_by": "filings",
-   "paid": {
-    "total": 250000,
-    "media": 234000,
-    "rows": 3,
-    "media_cycle": 234000,
-    "cycle": 250000,
-    "years": {
-     "2026": 250000
-    },
-    "committees": 1,
-    "top": [
-     {
-      "f": "8205",
-      "n": "Keep Louisiana Affordable",
-      "p": "OTH",
-      "usd": 250000,
-      "cycle": 250000
-     }
-    ],
-    "spellings": [
-     "AXADVOCACY"
-    ]
-   }
-  },
-  {
-   "key": "CONVERGENCEMEDIA",
-   "name": "Convergence Media",
-   "found_by": "filings",
-   "paid": {
-    "total": 623403,
-    "media": 227679,
-    "rows": 35,
-    "media_cycle": 227679,
-    "cycle": 623403,
-    "years": {
-     "2023": 623403
-    },
-    "committees": 1,
-    "top": [
-     {
-      "f": "5947",
-      "n": "Stephen Waguespack",
-      "p": "REP",
-      "usd": 623403,
-      "cycle": 623403
-     }
-    ],
-    "spellings": [
-     "CONVERGENCE MEDIA, LLC"
-    ]
-   }
-  },
-  {
    "key": "TAYLORMEDIASERVICES",
    "name": "Taylor Media Services",
    "found_by": "political file",
@@ -3167,11 +3089,11 @@
     }
    },
    "paid": {
-    "total": 1378631,
-    "media": 110147,
-    "rows": 316,
-    "media_cycle": 96304,
-    "cycle": 496333,
+    "total": 1476482,
+    "media": 194166,
+    "rows": 320,
+    "media_cycle": 180323,
+    "cycle": 594183,
     "years": {
      "2002": 2587,
      "2003": 11609,
@@ -3193,7 +3115,7 @@
      "2023": 81605,
      "2024": 55500,
      "2025": 31226,
-     "2026": 328002
+     "2026": 425852
     },
     "committees": 41,
     "top": [
@@ -3201,8 +3123,8 @@
       "f": "1475",
       "n": "Sherman Q. Mack",
       "p": "REP",
-      "usd": 276565,
-      "cycle": 269065
+      "usd": 374415,
+      "cycle": 366915
      },
      {
       "f": "1314",
@@ -3313,6 +3235,154 @@
    }
   },
   {
+   "key": "SRCPMEDIAPOL",
+   "name": "SRCP Media, Inc / POL",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 23,
+    "priced": 19,
+    "usd": 258216,
+    "stations": [
+     "WWL-TV"
+    ],
+    "clients": [
+     "Bill Cassidy / R / US SEN / LA"
+    ],
+    "first": "2026-03-02",
+    "last": "2026-06-01",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
+   "key": "AXADVOCACY",
+   "name": "Axadvocacy",
+   "found_by": "filings",
+   "paid": {
+    "total": 250000,
+    "media": 234000,
+    "rows": 3,
+    "media_cycle": 234000,
+    "cycle": 250000,
+    "years": {
+     "2026": 250000
+    },
+    "committees": 1,
+    "top": [
+     {
+      "f": "8205",
+      "n": "Keep Louisiana Affordable",
+      "p": "OTH",
+      "usd": 250000,
+      "cycle": 250000
+     }
+    ],
+    "spellings": [
+     "AXADVOCACY"
+    ]
+   }
+  },
+  {
+   "key": "COUNTERPOINTMESSAGING",
+   "name": "Counterpoint Messaging",
+   "found_by": "filings",
+   "paid": {
+    "total": 1093693,
+    "media": 592019,
+    "rows": 44,
+    "media_cycle": 233573,
+    "cycle": 249593,
+    "years": {
+     "2019": 292277,
+     "2020": 437787,
+     "2022": 114036,
+     "2024": 123795,
+     "2026": 125798
+    },
+    "committees": 6,
+    "top": [
+     {
+      "f": "1528",
+      "n": "Jacques Roy",
+      "p": "DEM",
+      "usd": 239834,
+      "cycle": 125798
+     },
+     {
+      "f": "194",
+      "n": "Sharon Weston Broome",
+      "p": "DEM",
+      "usd": 553882,
+      "cycle": 123795
+     },
+     {
+      "f": "3394",
+      "n": "John Milkovich",
+      "p": "DEM",
+      "usd": 189910,
+      "cycle": 0
+     },
+     {
+      "f": "4304",
+      "n": "Beverly Brooks Thompson",
+      "p": "DEM",
+      "usd": 102400,
+      "cycle": 0
+     },
+     {
+      "f": "1597",
+      "n": "LA Federation of Teachers PAC",
+      "p": "OTH",
+      "usd": 4667,
+      "cycle": 0
+     },
+     {
+      "f": "595",
+      "n": "Louisiana Association of Educators (LAE PAC)",
+      "p": "OTH",
+      "usd": 3000,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "COUNTERPOINT MESSAGING LLC",
+     "COUNTERPOINT MESSAGING",
+     "COUNTERPOINT MESSAGING, LLC"
+    ]
+   }
+  },
+  {
+   "key": "CONVERGENCEMEDIA",
+   "name": "Convergence Media",
+   "found_by": "filings",
+   "paid": {
+    "total": 623403,
+    "media": 227679,
+    "rows": 35,
+    "media_cycle": 227679,
+    "cycle": 623403,
+    "years": {
+     "2023": 623403
+    },
+    "committees": 1,
+    "top": [
+     {
+      "f": "5947",
+      "n": "Stephen Waguespack",
+      "p": "REP",
+      "usd": 623403,
+      "cycle": 623403
+     }
+    ],
+    "spellings": [
+     "CONVERGENCE MEDIA, LLC"
+    ]
+   }
+  },
+  {
    "key": "VELOCITYAGENCY",
    "name": "Velocity Agency",
    "found_by": "political file",
@@ -3340,11 +3410,11 @@
     }
    },
    "paid": {
-    "total": 1686576,
+    "total": 1692959,
     "media": 226930,
-    "rows": 159,
+    "rows": 161,
     "media_cycle": 44044,
-    "cycle": 556749,
+    "cycle": 563132,
     "years": {
      "2015": 307335,
      "2017": 450,
@@ -3356,7 +3426,7 @@
      "2023": 279577,
      "2024": 61028,
      "2025": 15150,
-     "2026": 200994
+     "2026": 207377
     },
     "committees": 23,
     "top": [
@@ -3364,8 +3434,8 @@
       "f": "7714",
       "n": "Daniel Seuzeneau",
       "p": "OTH",
-      "usd": 168989,
-      "cycle": 168989
+      "usd": 175372,
+      "cycle": 175372
      },
      {
       "f": "5988",
@@ -3607,71 +3677,162 @@
    }
   },
   {
-   "key": "COUNTERPOINTMESSAGING",
-   "name": "Counterpoint Messaging",
-   "found_by": "filings",
+   "key": "FIREONBAYOUPOL",
+   "name": "Fire on the Bayou / POL",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 1,
+    "usd": 2870,
+    "stations": [
+     "WWL-TV"
+    ],
+    "clients": [
+     "Sydney Barthelemy Jr / D / State Senate / LA"
+    ],
+    "first": "2026-03-02",
+    "last": "2026-03-02",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
    "paid": {
-    "total": 1047022,
-    "media": 545348,
-    "rows": 42,
-    "media_cycle": 186902,
-    "cycle": 202922,
+    "total": 878578,
+    "media": 272736,
+    "rows": 122,
+    "media_cycle": 181336,
+    "cycle": 511230,
     "years": {
-     "2019": 292277,
-     "2020": 437787,
-     "2022": 114036,
-     "2024": 123795,
-     "2026": 79127
+     "2009": 5000,
+     "2010": 10225,
+     "2011": 9500,
+     "2014": 11950,
+     "2015": 2500,
+     "2017": 53400,
+     "2018": 24000,
+     "2019": 12700,
+     "2020": 86984,
+     "2021": 55325,
+     "2022": 95764,
+     "2023": 260815,
+     "2024": 45235,
+     "2025": 71725,
+     "2026": 133455
     },
-    "committees": 6,
+    "committees": 54,
     "top": [
      {
-      "f": "194",
-      "n": "Sharon Weston Broome",
-      "p": "DEM",
-      "usd": 553882,
-      "cycle": 123795
-     },
-     {
-      "f": "1528",
-      "n": "Jacques Roy",
-      "p": "DEM",
-      "usd": 193163,
-      "cycle": 79127
-     },
-     {
-      "f": "3394",
-      "n": "John Milkovich",
-      "p": "DEM",
-      "usd": 189910,
-      "cycle": 0
-     },
-     {
-      "f": "4304",
-      "n": "Beverly Brooks Thompson",
-      "p": "DEM",
-      "usd": 102400,
-      "cycle": 0
-     },
-     {
-      "f": "1597",
-      "n": "LA Federation of Teachers PAC",
+      "f": "5753",
+      "n": "NoLaToya",
       "p": "OTH",
-      "usd": 4667,
-      "cycle": 0
+      "usd": 177550,
+      "cycle": 112550
      },
      {
-      "f": "595",
-      "n": "Louisiana Association of Educators (LAE PAC)",
+      "f": "7515",
+      "n": "Marko Marjanovic",
       "p": "OTH",
-      "usd": 3000,
-      "cycle": 0
+      "usd": 52200,
+      "cycle": 52200
+     },
+     {
+      "f": "6351",
+      "n": "JACQUELINE MALONEY",
+      "p": "REP",
+      "usd": 32735,
+      "cycle": 32735
+     },
+     {
+      "f": "4161",
+      "n": "The Voice of the People LLC",
+      "p": "OTH",
+      "usd": 40150,
+      "cycle": 29150
+     },
+     {
+      "f": "4623",
+      "n": "Scott Walker",
+      "p": "REP",
+      "usd": 34550,
+      "cycle": 29050
+     },
+     {
+      "f": "4660",
+      "n": "Candace N. Newell",
+      "p": "DEM",
+      "usd": 27880,
+      "cycle": 27880
+     },
+     {
+      "f": "5090",
+      "n": "Timothy \"Timmy\" P. Kerner, Jr.",
+      "p": "REP",
+      "usd": 27575,
+      "cycle": 27575
+     },
+     {
+      "f": "1781",
+      "n": "Jack Rizzuto",
+      "p": "REP",
+      "usd": 24500,
+      "cycle": 24500
+     },
+     {
+      "f": "3635",
+      "n": "Louis Pomes",
+      "p": "REP",
+      "usd": 24000,
+      "cycle": 24000
+     },
+     {
+      "f": "3395",
+      "n": "Jennifer Van Vrancken",
+      "p": "REP",
+      "usd": 23265,
+      "cycle": 23265
+     },
+     {
+      "f": "7611",
+      "n": "JOHN F. LEE",
+      "p": "REP",
+      "usd": 20450,
+      "cycle": 20450
+     },
+     {
+      "f": "6457",
+      "n": "Holly Friedman",
+      "p": "DEM",
+      "usd": 19325,
+      "cycle": 19325
+     },
+     {
+      "f": "5511",
+      "n": "Oliver Thomas",
+      "p": "DEM",
+      "usd": 14575,
+      "cycle": 14575
+     },
+     {
+      "f": "6845",
+      "n": "Sidney Barthelemy II",
+      "p": "DEM",
+      "usd": 13550,
+      "cycle": 13550
+     },
+     {
+      "f": "5817",
+      "n": "Diane Schnell",
+      "p": "REP",
+      "usd": 10000,
+      "cycle": 10000
      }
     ],
     "spellings": [
-     "COUNTERPOINT MESSAGING LLC",
-     "COUNTERPOINT MESSAGING, LLC",
-     "COUNTERPOINT MESSAGING"
+     "FIRE ON THE BAYOU",
+     "FIRE ON THE BAYOU LLC",
+     "FIRE ON THE BAYOU, LLC"
     ]
    }
   },
@@ -3851,21 +4012,33 @@
    }
   },
   {
-   "key": "FIREONBAYOUPOL",
-   "name": "Fire on the Bayou / POL",
+   "key": "BRANDONGUICHARDDIGITAL",
+   "name": "Brandon Guichard Digital Group",
    "found_by": "political file",
    "fcc": {
-    "docs": 1,
-    "priced": 1,
-    "usd": 2870,
+    "docs": 22,
+    "priced": 13,
+    "usd": 150270,
     "stations": [
+     "WAFB",
+     "WBRZ",
+     "WDSU",
+     "WGNO",
+     "WVUE",
      "WWL-TV"
     ],
     "clients": [
-     "Sydney Barthelemy Jr / D / State Senate / LA"
+     "Justice PAC",
+     "Jewett/D/Congress",
+     "Holmes/D/OP Crim Dist Court Div",
+     "Justin for Public Service Commission",
+     "Holmes for Judge",
+     "Roche/D/Judge",
+     "Justin/NP/PSC District 1",
+     "Lauren Jewett/US Congress/LA/Dem Invoice"
     ],
-    "first": "2026-03-02",
-    "last": "2026-03-02",
+    "first": "2026-08-06",
+    "last": "2026-11-06",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -3873,140 +4046,131 @@
     }
    },
    "paid": {
-    "total": 865578,
-    "media": 267736,
-    "rows": 119,
-    "media_cycle": 176336,
-    "cycle": 498230,
+    "total": 405511,
+    "media": 22000,
+    "rows": 79,
+    "media_cycle": 22000,
+    "cycle": 293824,
     "years": {
-     "2009": 5000,
-     "2010": 10225,
-     "2011": 9500,
-     "2014": 11950,
-     "2015": 2500,
-     "2017": 53400,
-     "2018": 24000,
-     "2019": 12700,
-     "2020": 86984,
-     "2021": 55325,
-     "2022": 95764,
-     "2023": 260815,
-     "2024": 45235,
-     "2025": 71725,
-     "2026": 120455
+     "2020": 31762,
+     "2021": 33750,
+     "2022": 46175,
+     "2023": 68556,
+     "2025": 165568,
+     "2026": 59700
     },
-    "committees": 54,
+    "committees": 20,
     "top": [
      {
-      "f": "5753",
-      "n": "NoLaToya",
+      "f": "1921",
+      "n": "Helena Moreno",
+      "p": "DEM",
+      "usd": 161924,
+      "cycle": 161924
+     },
+     {
+      "f": "2598",
+      "n": "Kimya Holmes",
+      "p": "DEM",
+      "usd": 32000,
+      "cycle": 32000
+     },
+     {
+      "f": "5507",
+      "n": "Dustin Granger",
+      "p": "DEM",
+      "usd": 28000,
+      "cycle": 28000
+     },
+     {
+      "f": "4399",
+      "n": "Jeremy LaCombe",
+      "p": "REP",
+      "usd": 36150,
+      "cycle": 15000
+     },
+     {
+      "f": "6149",
+      "n": "Madison O'Malley",
+      "p": "DEM",
+      "usd": 13950,
+      "cycle": 13950
+     },
+     {
+      "f": "5219",
+      "n": "Elroy James",
+      "p": "DEM",
+      "usd": 10700,
+      "cycle": 10700
+     },
+     {
+      "f": "7779",
+      "n": "Lacy Landrum",
       "p": "OTH",
-      "usd": 177550,
-      "cycle": 112550
+      "usd": 9500,
+      "cycle": 9500
      },
      {
-      "f": "7515",
-      "n": "Marko Marjanovic",
-      "p": "OTH",
-      "usd": 52200,
-      "cycle": 52200
-     },
-     {
-      "f": "6351",
-      "n": "JACQUELINE MALONEY",
-      "p": "REP",
-      "usd": 32735,
-      "cycle": 32735
-     },
-     {
-      "f": "4161",
-      "n": "The Voice of the People LLC",
-      "p": "OTH",
-      "usd": 40150,
-      "cycle": 29150
-     },
-     {
-      "f": "4623",
-      "n": "Scott Walker",
-      "p": "REP",
-      "usd": 34550,
-      "cycle": 29050
-     },
-     {
-      "f": "5090",
-      "n": "Timothy \"Timmy\" P. Kerner, Jr.",
-      "p": "REP",
-      "usd": 27575,
-      "cycle": 27575
-     },
-     {
-      "f": "1781",
-      "n": "Jack Rizzuto",
-      "p": "REP",
-      "usd": 24500,
-      "cycle": 24500
-     },
-     {
-      "f": "3635",
-      "n": "Louis Pomes",
-      "p": "REP",
-      "usd": 24000,
-      "cycle": 24000
-     },
-     {
-      "f": "3395",
-      "n": "Jennifer Van Vrancken",
-      "p": "REP",
-      "usd": 23265,
-      "cycle": 23265
-     },
-     {
-      "f": "4660",
-      "n": "Candace N. Newell",
+      "f": "2727",
+      "n": "Richard Perque",
       "p": "DEM",
-      "usd": 19880,
-      "cycle": 19880
+      "usd": 7500,
+      "cycle": 7500
      },
      {
-      "f": "6457",
-      "n": "Holly Friedman",
+      "f": "957",
+      "n": "Byron Lee",
       "p": "DEM",
-      "usd": 19325,
-      "cycle": 19325
+      "usd": 7250,
+      "cycle": 7250
      },
      {
-      "f": "7611",
-      "n": "JOHN F. LEE",
+      "f": "1763",
+      "n": "William (Billy) Nungesser",
       "p": "REP",
-      "usd": 15450,
-      "cycle": 15450
+      "usd": 17250,
+      "cycle": 4000
      },
      {
-      "f": "5511",
-      "n": "Oliver Thomas",
+      "f": "3748",
+      "n": "Jason Hughes",
       "p": "DEM",
-      "usd": 14575,
-      "cycle": 14575
+      "usd": 4000,
+      "cycle": 4000
      },
      {
-      "f": "6845",
-      "n": "Sidney Barthelemy II",
+      "f": "5512",
+      "n": "Lesli Harris",
       "p": "DEM",
-      "usd": 13550,
-      "cycle": 13550
+      "usd": 23000,
+      "cycle": 0
      },
      {
-      "f": "5817",
-      "n": "Diane Schnell",
+      "f": "4183",
+      "n": "Royce Duplessis",
+      "p": "DEM",
+      "usd": 19675,
+      "cycle": 0
+     },
+     {
+      "f": "2345",
+      "n": "Leo J. Palazzo",
       "p": "REP",
-      "usd": 10000,
-      "cycle": 10000
+      "usd": 10500,
+      "cycle": 0
+     },
+     {
+      "f": "1315",
+      "n": "Arthur L. Hunter",
+      "p": "DEM",
+      "usd": 7257,
+      "cycle": 0
      }
     ],
     "spellings": [
-     "FIRE ON THE BAYOU",
-     "FIRE ON THE BAYOU LLC",
-     "FIRE ON THE BAYOU, LLC"
+     "BRANDON GUICHARD DIGITAL GROUP",
+     "BRANDON GUICHARD",
+     "BRANDON GUICHARD DIGITAL"
     ]
    }
   },
@@ -4266,169 +4430,6 @@
    }
   },
   {
-   "key": "BRANDONGUICHARDDIGITAL",
-   "name": "Brandon Guichard Digital Group",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 22,
-    "priced": 13,
-    "usd": 150270,
-    "stations": [
-     "WAFB",
-     "WBRZ",
-     "WDSU",
-     "WGNO",
-     "WVUE",
-     "WWL-TV"
-    ],
-    "clients": [
-     "Justice PAC",
-     "Jewett/D/Congress",
-     "Holmes/D/OP Crim Dist Court Div",
-     "Justin for Public Service Commission",
-     "Holmes for Judge",
-     "Roche/D/Judge",
-     "Justin/NP/PSC District 1",
-     "Lauren Jewett/US Congress/LA/Dem Invoice"
-    ],
-    "first": "2026-08-06",
-    "last": "2026-11-06",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 377011,
-    "media": 0,
-    "rows": 75,
-    "media_cycle": 0,
-    "cycle": 265324,
-    "years": {
-     "2020": 31762,
-     "2021": 33750,
-     "2022": 46175,
-     "2023": 68556,
-     "2025": 165568,
-     "2026": 31200
-    },
-    "committees": 20,
-    "top": [
-     {
-      "f": "1921",
-      "n": "Helena Moreno",
-      "p": "DEM",
-      "usd": 161924,
-      "cycle": 161924
-     },
-     {
-      "f": "5507",
-      "n": "Dustin Granger",
-      "p": "DEM",
-      "usd": 28000,
-      "cycle": 28000
-     },
-     {
-      "f": "4399",
-      "n": "Jeremy LaCombe",
-      "p": "REP",
-      "usd": 36150,
-      "cycle": 15000
-     },
-     {
-      "f": "6149",
-      "n": "Madison O'Malley",
-      "p": "DEM",
-      "usd": 13950,
-      "cycle": 13950
-     },
-     {
-      "f": "5219",
-      "n": "Elroy James",
-      "p": "DEM",
-      "usd": 10700,
-      "cycle": 10700
-     },
-     {
-      "f": "7779",
-      "n": "Lacy Landrum",
-      "p": "OTH",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "2727",
-      "n": "Richard Perque",
-      "p": "DEM",
-      "usd": 7500,
-      "cycle": 7500
-     },
-     {
-      "f": "957",
-      "n": "Byron Lee",
-      "p": "DEM",
-      "usd": 7250,
-      "cycle": 7250
-     },
-     {
-      "f": "2598",
-      "n": "Kimya Holmes",
-      "p": "DEM",
-      "usd": 5000,
-      "cycle": 5000
-     },
-     {
-      "f": "1763",
-      "n": "William (Billy) Nungesser",
-      "p": "REP",
-      "usd": 17250,
-      "cycle": 4000
-     },
-     {
-      "f": "3748",
-      "n": "Jason Hughes",
-      "p": "DEM",
-      "usd": 4000,
-      "cycle": 4000
-     },
-     {
-      "f": "5512",
-      "n": "Lesli Harris",
-      "p": "DEM",
-      "usd": 23000,
-      "cycle": 0
-     },
-     {
-      "f": "4183",
-      "n": "Royce Duplessis",
-      "p": "DEM",
-      "usd": 19675,
-      "cycle": 0
-     },
-     {
-      "f": "2345",
-      "n": "Leo J. Palazzo",
-      "p": "REP",
-      "usd": 10500,
-      "cycle": 0
-     },
-     {
-      "f": "1315",
-      "n": "Arthur L. Hunter",
-      "p": "DEM",
-      "usd": 7257,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "BRANDON GUICHARD DIGITAL GROUP",
-     "BRANDON GUICHARD",
-     "BRANDON GUICHARD DIGITAL"
-    ]
-   }
-  },
-  {
    "key": "ZETAGLOBAL",
    "name": "Zeta Global",
    "found_by": "filings",
@@ -4588,11 +4589,11 @@
     }
    },
    "paid": {
-    "total": 433358,
+    "total": 473590,
     "media": 174977,
-    "rows": 156,
+    "rows": 166,
     "media_cycle": 142771,
-    "cycle": 294571,
+    "cycle": 334803,
     "years": {
      "2013": 192,
      "2014": 31337,
@@ -4606,9 +4607,9 @@
      "2023": 198749,
      "2024": 15786,
      "2025": 43925,
-     "2026": 36111
+     "2026": 76343
     },
-    "committees": 18,
+    "committees": 20,
     "top": [
      {
       "f": "4489",
@@ -4616,6 +4617,13 @@
       "p": "DEM",
       "usd": 182328,
       "cycle": 182328
+     },
+     {
+      "f": "1528",
+      "n": "Jacques Roy",
+      "p": "DEM",
+      "usd": 95532,
+      "cycle": 35939
      },
      {
       "f": "5888",
@@ -4639,13 +4647,6 @@
       "cycle": 26720
      },
      {
-      "f": "1528",
-      "n": "Jacques Roy",
-      "p": "DEM",
-      "usd": 72363,
-      "cycle": 12770
-     },
-     {
       "f": "2185",
       "n": "Katrina R. Jackson",
       "p": "DEM",
@@ -4653,18 +4654,32 @@
       "cycle": 8030
      },
      {
+      "f": "2098",
+      "n": "Jerome Hopewell",
+      "p": "REP",
+      "usd": 6981,
+      "cycle": 6981
+     },
+     {
+      "f": "4845",
+      "n": "Gail Wilking",
+      "p": "REP",
+      "usd": 6417,
+      "cycle": 6417
+     },
+     {
+      "f": "5327",
+      "n": "Joseph C. Green, Jr.",
+      "p": "OTH",
+      "usd": 3990,
+      "cycle": 3990
+     },
+     {
       "f": "6189",
       "n": "Reddex Washington Jr.",
       "p": "DEM",
       "usd": 1477,
       "cycle": 1477
-     },
-     {
-      "f": "2098",
-      "n": "Jerome Hopewell",
-      "p": "REP",
-      "usd": 325,
-      "cycle": 325
      },
      {
       "f": "2563",
@@ -4700,25 +4715,11 @@
       "p": "OTH",
       "usd": 1582,
       "cycle": 0
-     },
-     {
-      "f": "3056",
-      "n": "Tiffany N. Sanders",
-      "p": "DEM",
-      "usd": 1525,
-      "cycle": 0
-     },
-     {
-      "f": "5846",
-      "n": "Linda Gram Burgess",
-      "p": "DEM",
-      "usd": 1512,
-      "cycle": 0
      }
     ],
     "spellings": [
-     "CAPTIVATE MINDS MARKETING, LLC",
      "CAPTIVATE MINDS MARKETING",
+     "CAPTIVATE MINDS MARKETING, LLC",
      "CAPTIVATE MINDS LLC",
      "CAPTIVATE MINDS",
      "CAPTIVATE MINDS MARKETING LLC",
@@ -5222,11 +5223,11 @@
     }
    },
    "paid": {
-    "total": 1977245,
+    "total": 2077878,
     "media": 101412,
-    "rows": 555,
+    "rows": 570,
     "media_cycle": 80025,
-    "cycle": 1158638,
+    "cycle": 1259271,
     "years": {
      "2011": 120349,
      "2012": 91056,
@@ -5243,7 +5244,7 @@
      "2023": 596930,
      "2024": 147938,
      "2025": 115341,
-     "2026": 298428
+     "2026": 399062
     },
     "committees": 71,
     "top": [
@@ -5265,15 +5266,15 @@
       "f": "1475",
       "n": "Sherman Q. Mack",
       "p": "REP",
-      "usd": 93152,
-      "cycle": 93152
+      "usd": 126482,
+      "cycle": 126482
      },
      {
       "f": "5304",
       "n": "Aaron Moak",
       "p": "REP",
-      "usd": 55359,
-      "cycle": 55359
+      "usd": 78182,
+      "cycle": 78182
      },
      {
       "f": "6495",
@@ -5288,6 +5289,13 @@
       "p": "IND",
       "usd": 104706,
       "cycle": 49350
+     },
+     {
+      "f": "7618",
+      "n": "Wendy Edwards",
+      "p": "OTH",
+      "usd": 46071,
+      "cycle": 46071
      },
      {
       "f": "6719",
@@ -5309,6 +5317,13 @@
       "p": "REP",
       "usd": 39038,
       "cycle": 39038
+     },
+     {
+      "f": "7161",
+      "n": "Justin Murphy DeLaune",
+      "p": "OTH",
+      "usd": 38574,
+      "cycle": 38574
      },
      {
       "f": "4138",
@@ -5337,20 +5352,6 @@
       "p": "OTH",
       "usd": 34344,
       "cycle": 34344
-     },
-     {
-      "f": "8036",
-      "n": "Tucker Sharer",
-      "p": "OTH",
-      "usd": 34232,
-      "cycle": 34232
-     },
-     {
-      "f": "4604",
-      "n": "KELLY BALFOUR",
-      "p": "REP",
-      "usd": 32625,
-      "cycle": 32625
      }
     ],
     "spellings": [
@@ -5678,11 +5679,11 @@
    "name": "The Political Firm",
    "found_by": "filings",
    "paid": {
-    "total": 12531364,
+    "total": 12615038,
     "media": 2516552,
-    "rows": 2454,
+    "rows": 2468,
     "media_cycle": 109066,
-    "cycle": 2154350,
+    "cycle": 2238024,
     "years": {
      "2006": 175561,
      "2007": 750890,
@@ -5703,9 +5704,9 @@
      "2023": 1038555,
      "2024": 296265,
      "2025": 156890,
-     "2026": 662641
+     "2026": 746315
     },
-    "committees": 184,
+    "committees": 185,
     "top": [
      {
       "f": "1314",
@@ -5720,6 +5721,13 @@
       "p": "REP",
       "usd": 226954,
       "cycle": 211954
+     },
+     {
+      "f": "3193",
+      "n": "Kristian Earles",
+      "p": "OTH",
+      "usd": 113735,
+      "cycle": 113735
      },
      {
       "f": "4604",
@@ -5741,13 +5749,6 @@
       "p": "REP",
       "usd": 75580,
       "cycle": 75580
-     },
-     {
-      "f": "3193",
-      "n": "Kristian Earles",
-      "p": "OTH",
-      "usd": 72735,
-      "cycle": 72735
      },
      {
       "f": "5979",
@@ -5792,6 +5793,13 @@
       "cycle": 53405
      },
      {
+      "f": "5259",
+      "n": "Carla S. Sigler",
+      "p": "REP",
+      "usd": 53386,
+      "cycle": 53386
+     },
+     {
       "f": "2800",
       "n": "Jean-Paul Coussan",
       "p": "REP",
@@ -5799,18 +5807,11 @@
       "cycle": 53193
      },
      {
-      "f": "3081",
-      "n": "Erick Knezek",
-      "p": "REP",
-      "usd": 49595,
-      "cycle": 49595
-     },
-     {
-      "f": "6001",
-      "n": "MICHAEL PAUL LARUSSA",
-      "p": "REP",
-      "usd": 45382,
-      "cycle": 45382
+      "f": "4996",
+      "n": "Nicole Burke",
+      "p": "OTH",
+      "usd": 50958,
+      "cycle": 50958
      }
     ],
     "spellings": [
@@ -5980,9 +5981,9 @@
    "name": "Williams Creative Group",
    "found_by": "political file",
    "fcc": {
-    "docs": 30,
-    "priced": 11,
-    "usd": 85435,
+    "docs": 31,
+    "priced": 12,
+    "usd": 88267,
     "stations": [
      "KDKS",
      "KEEL",
@@ -6009,7 +6010,7 @@
      "Deven tote, Speen t Mrveleppenp Coryota Hon"
     ],
     "first": "2026-09-30",
-    "last": "2026-11-23",
+    "last": "2026-12-02",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -6017,14 +6018,14 @@
     }
    },
    "paid": {
-    "total": 79824,
+    "total": 97722,
     "media": 0,
-    "rows": 9,
+    "rows": 10,
     "media_cycle": 0,
-    "cycle": 79824,
+    "cycle": 97722,
     "years": {
      "2025": 6235,
-     "2026": 73589
+     "2026": 91487
     },
     "committees": 1,
     "top": [
@@ -6032,12 +6033,141 @@
       "f": "5573",
       "n": "M. Thomas (\"Tom\") Arceneaux",
       "p": "REP",
-      "usd": 79824,
-      "cycle": 79824
+      "usd": 97722,
+      "cycle": 97722
      }
     ],
     "spellings": [
      "WILLIAMS CREATIVE GROUP"
+    ]
+   }
+  },
+  {
+   "key": "EASONADVERTISING",
+   "name": "Eason Advertising",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 6,
+    "priced": 3,
+    "usd": 12588,
+    "stations": [
+     "KATC",
+     "KLFY",
+     "KMDL",
+     "KNEK",
+     "KRRQ"
+    ],
+    "clients": [
+     "r Chief",
+     "ty Court Judge"
+    ],
+    "first": "2026-08-21",
+    "last": "2026-12-01",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 185480,
+    "media": 88996,
+    "rows": 39,
+    "media_cycle": 73583,
+    "cycle": 156722,
+    "years": {
+     "2011": 15454,
+     "2015": 10351,
+     "2019": 2953,
+     "2023": 35003,
+     "2024": 2000,
+     "2025": 22530,
+     "2026": 97188
+    },
+    "committees": 11,
+    "top": [
+     {
+      "f": "8111",
+      "n": "James Klock",
+      "p": "OTH",
+      "usd": 48272,
+      "cycle": 48272
+     },
+     {
+      "f": "5974",
+      "n": "David Way",
+      "p": "REP",
+      "usd": 47837,
+      "cycle": 47837
+     },
+     {
+      "f": "5960",
+      "n": "Cynthia Simon Spadoni",
+      "p": "REP",
+      "usd": 30353,
+      "cycle": 30353
+     },
+     {
+      "f": "4239",
+      "n": "Jesse Garrett Regan",
+      "p": "REP",
+      "usd": 22530,
+      "cycle": 22530
+     },
+     {
+      "f": "2192",
+      "n": "Walter Russell Campbell",
+      "p": "REP",
+      "usd": 4650,
+      "cycle": 4650
+     },
+     {
+      "f": "2020",
+      "n": "David Groner",
+      "p": "REP",
+      "usd": 2000,
+      "cycle": 2000
+     },
+     {
+      "f": "6459",
+      "n": "Jean Paul Broussard",
+      "p": "REP",
+      "usd": 1079,
+      "cycle": 1079
+     },
+     {
+      "f": "3378",
+      "n": "Carol Ross",
+      "p": "REP",
+      "usd": 10351,
+      "cycle": 0
+     },
+     {
+      "f": "2089",
+      "n": "Marshall Montgomery",
+      "p": "REP",
+      "usd": 7819,
+      "cycle": 0
+     },
+     {
+      "f": "2097",
+      "n": "Craig P. Spikes",
+      "p": "IND",
+      "usd": 7635,
+      "cycle": 0
+     },
+     {
+      "f": "4802",
+      "n": "Joshua Slavone Guillory",
+      "p": "OTH",
+      "usd": 2953,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "EASON ADVERTISING",
+     "EASON ADVERTISING, LLC",
+     "EASON ADVERTISING LLC"
     ]
    }
   },
@@ -6488,11 +6618,11 @@
     }
    },
    "paid": {
-    "total": 2278045,
+    "total": 2340775,
     "media": 94426,
-    "rows": 552,
+    "rows": 558,
     "media_cycle": 21835,
-    "cycle": 707010,
+    "cycle": 769740,
     "years": {
      "2000": 692,
      "2001": 2178,
@@ -6516,16 +6646,16 @@
      "2023": 286497,
      "2024": 52570,
      "2025": 32800,
-     "2026": 335143
+     "2026": 397873
     },
-    "committees": 60,
+    "committees": 61,
     "top": [
      {
       "f": "1475",
       "n": "Sherman Q. Mack",
       "p": "REP",
-      "usd": 383904,
-      "cycle": 231480
+      "usd": 421379,
+      "cycle": 268955
      },
      {
       "f": "2108",
@@ -6549,18 +6679,18 @@
       "cycle": 58318
      },
      {
+      "f": "8088",
+      "n": "Jasper S. Brock",
+      "p": "OTH",
+      "usd": 56250,
+      "cycle": 56250
+     },
+     {
       "f": "3359",
       "n": "Christopher Daigle",
       "p": "OTH",
       "usd": 44063,
       "cycle": 44063
-     },
-     {
-      "f": "8088",
-      "n": "Jasper S. Brock",
-      "p": "OTH",
-      "usd": 43800,
-      "cycle": 43800
      },
      {
       "f": "6544",
@@ -6591,6 +6721,13 @@
       "cycle": 19067
      },
      {
+      "f": "2436",
+      "n": "Patrick Farris",
+      "p": "REP",
+      "usd": 39655,
+      "cycle": 19020
+     },
+     {
       "f": "5822",
       "n": "Christopher Gideon",
       "p": "REP",
@@ -6617,13 +6754,6 @@
       "p": "REP",
       "usd": 7500,
       "cycle": 7500
-     },
-     {
-      "f": "6474",
-      "n": "Taylor Anthony",
-      "p": "OTH",
-      "usd": 7200,
-      "cycle": 7200
      }
     ],
     "spellings": [
@@ -6640,16 +6770,16 @@
    "name": "Political Communications Advertising",
    "found_by": "filings",
    "paid": {
-    "total": 1874543,
+    "total": 1879543,
     "media": 1805032,
-    "rows": 30,
+    "rows": 31,
     "media_cycle": 64599,
-    "cycle": 89594,
+    "cycle": 94594,
     "years": {
      "2015": 1686470,
      "2019": 98479,
      "2023": 49599,
-     "2026": 39995
+     "2026": 44995
     },
     "committees": 7,
     "top": [
@@ -6664,8 +6794,8 @@
       "f": "1846",
       "n": "Alan T. Seabaugh",
       "p": "REP",
-      "usd": 24995,
-      "cycle": 24995
+      "usd": 29995,
+      "cycle": 29995
      },
      {
       "f": "4449",
@@ -6787,128 +6917,6 @@
    }
   },
   {
-   "key": "EASONADVERTISING",
-   "name": "Eason Advertising",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 6,
-    "priced": 3,
-    "usd": 12588,
-    "stations": [
-     "KATC",
-     "KLFY",
-     "KMDL",
-     "KNEK",
-     "KRRQ"
-    ],
-    "clients": [
-     "r Chief",
-     "ty Court Judge"
-    ],
-    "first": "2026-08-21",
-    "last": "2026-12-01",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 126263,
-    "media": 61394,
-    "rows": 33,
-    "media_cycle": 45981,
-    "cycle": 97505,
-    "years": {
-     "2011": 15454,
-     "2015": 10351,
-     "2019": 2953,
-     "2023": 35003,
-     "2024": 2000,
-     "2025": 22530,
-     "2026": 37971
-    },
-    "committees": 10,
-    "top": [
-     {
-      "f": "5960",
-      "n": "Cynthia Simon Spadoni",
-      "p": "REP",
-      "usd": 30353,
-      "cycle": 30353
-     },
-     {
-      "f": "4239",
-      "n": "Jesse Garrett Regan",
-      "p": "REP",
-      "usd": 22530,
-      "cycle": 22530
-     },
-     {
-      "f": "5974",
-      "n": "David Way",
-      "p": "REP",
-      "usd": 20235,
-      "cycle": 20235
-     },
-     {
-      "f": "8111",
-      "n": "James Klock",
-      "p": "OTH",
-      "usd": 17736,
-      "cycle": 17736
-     },
-     {
-      "f": "2192",
-      "n": "Walter Russell Campbell",
-      "p": "REP",
-      "usd": 4650,
-      "cycle": 4650
-     },
-     {
-      "f": "2020",
-      "n": "David Groner",
-      "p": "REP",
-      "usd": 2000,
-      "cycle": 2000
-     },
-     {
-      "f": "3378",
-      "n": "Carol Ross",
-      "p": "REP",
-      "usd": 10351,
-      "cycle": 0
-     },
-     {
-      "f": "2089",
-      "n": "Marshall Montgomery",
-      "p": "REP",
-      "usd": 7819,
-      "cycle": 0
-     },
-     {
-      "f": "2097",
-      "n": "Craig P. Spikes",
-      "p": "IND",
-      "usd": 7635,
-      "cycle": 0
-     },
-     {
-      "f": "4802",
-      "n": "Joshua Slavone Guillory",
-      "p": "OTH",
-      "usd": 2953,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "EASON ADVERTISING",
-     "EASON ADVERTISING, LLC",
-     "EASON ADVERTISING LLC"
-    ]
-   }
-  },
-  {
    "key": "JBCOMMUNICATIONS",
    "name": "JB Communications",
    "found_by": "political file",
@@ -6935,16 +6943,16 @@
     }
    },
    "paid": {
-    "total": 147433,
+    "total": 170938,
     "media": 3000,
-    "rows": 45,
+    "rows": 53,
     "media_cycle": 3000,
-    "cycle": 147433,
+    "cycle": 170938,
     "years": {
      "2023": 9000,
      "2024": 44987,
      "2025": 6535,
-     "2026": 86911
+     "2026": 110416
     },
     "committees": 5,
     "top": [
@@ -6966,22 +6974,22 @@
       "f": "7532",
       "n": "Cameron M. Mary",
       "p": "OTH",
-      "usd": 25025,
-      "cycle": 25025
+      "usd": 39400,
+      "cycle": 39400
      },
      {
       "f": "7263",
       "n": "SAL BROCATO",
       "p": "OTH",
-      "usd": 18225,
-      "cycle": 18225
+      "usd": 24768,
+      "cycle": 24768
      },
      {
       "f": "7553",
       "n": "ALFRED GALINDO",
       "p": "OTH",
-      "usd": 8750,
-      "cycle": 8750
+      "usd": 11338,
+      "cycle": 11338
      }
     ],
     "spellings": [
@@ -7445,11 +7453,11 @@
     }
    },
    "paid": {
-    "total": 11034460,
+    "total": 11190255,
     "media": 520984,
-    "rows": 1413,
+    "rows": 1426,
     "media_cycle": 0,
-    "cycle": 1438221,
+    "cycle": 1594016,
     "years": {
      "2002": 18826,
      "2003": 305589,
@@ -7474,16 +7482,16 @@
      "2023": 737526,
      "2024": 235935,
      "2025": 60290,
-     "2026": 404470
+     "2026": 560266
     },
-    "committees": 153,
+    "committees": 154,
     "top": [
      {
       "f": "3700",
       "n": "Education Reform Now Advocacy",
       "p": "OTH",
-      "usd": 2148279,
-      "cycle": 389330
+      "usd": 2154579,
+      "cycle": 395630
      },
      {
       "f": "4013",
@@ -7500,6 +7508,13 @@
       "cycle": 141650
      },
      {
+      "f": "1287",
+      "n": "Hillar Moore",
+      "p": "DEM",
+      "usd": 110744,
+      "cycle": 94641
+     },
+     {
       "f": "194",
       "n": "Sharon Weston Broome",
       "p": "DEM",
@@ -7514,11 +7529,18 @@
       "cycle": 70960
      },
      {
-      "f": "1287",
-      "n": "Hillar Moore",
+      "f": "937",
+      "n": "LA Democrats (formerly Democratic PAC of the Demo. St. Central Comm., DEMOPAC)",
       "p": "DEM",
-      "usd": 72483,
-      "cycle": 56380
+      "usd": 159553,
+      "cycle": 64247
+     },
+     {
+      "f": "1528",
+      "n": "Jacques Roy",
+      "p": "DEM",
+      "usd": 157211,
+      "cycle": 58472
      },
      {
       "f": "5369",
@@ -7568,20 +7590,6 @@
       "p": "DEM",
       "usd": 33436,
       "cycle": 33436
-     },
-     {
-      "f": "1528",
-      "n": "Jacques Roy",
-      "p": "DEM",
-      "usd": 125018,
-      "cycle": 26278
-     },
-     {
-      "f": "7508",
-      "n": "Geaux Forward PAC",
-      "p": "OTH",
-      "usd": 23892,
-      "cycle": 23892
      }
     ],
     "spellings": [
@@ -7599,11 +7607,11 @@
    "name": "Rougarou Consulting",
    "found_by": "filings",
    "paid": {
-    "total": 2373278,
+    "total": 2417721,
     "media": 388327,
-    "rows": 399,
+    "rows": 405,
     "media_cycle": 48926,
-    "cycle": 745872,
+    "cycle": 790314,
     "years": {
      "2015": 4750,
      "2016": 2500,
@@ -7616,7 +7624,7 @@
      "2023": 600582,
      "2024": 14953,
      "2025": 25280,
-     "2026": 105057
+     "2026": 149500
     },
     "committees": 63,
     "top": [
@@ -7635,6 +7643,13 @@
       "cycle": 100602
      },
      {
+      "f": "4372",
+      "n": "Kim Segura Landry",
+      "p": "REP",
+      "usd": 65555,
+      "cycle": 65555
+     },
+     {
       "f": "6054",
       "n": "Haus Cordray",
       "p": "IND",
@@ -7642,11 +7657,11 @@
       "cycle": 61417
      },
      {
-      "f": "4372",
-      "n": "Kim Segura Landry",
-      "p": "REP",
-      "usd": 55458,
-      "cycle": 55458
+      "f": "6720",
+      "n": "Cindy Poston Lavespere",
+      "p": "OTH",
+      "usd": 52561,
+      "cycle": 52561
      },
      {
       "f": "5852",
@@ -7696,13 +7711,6 @@
       "p": "OTH",
       "usd": 22534,
       "cycle": 22534
-     },
-     {
-      "f": "6720",
-      "n": "Cindy Poston Lavespere",
-      "p": "OTH",
-      "usd": 18215,
-      "cycle": 18215
      },
      {
       "f": "6284",
@@ -8017,11 +8025,11 @@
     }
    },
    "paid": {
-    "total": 64226,
+    "total": 73226,
     "media": 36190,
-    "rows": 32,
+    "rows": 36,
     "media_cycle": 33690,
-    "cycle": 60607,
+    "cycle": 69607,
     "years": {
      "2017": 1000,
      "2018": 600,
@@ -8029,9 +8037,9 @@
      "2021": 520,
      "2022": 500,
      "2023": 50117,
-     "2026": 10490
+     "2026": 19490
     },
-    "committees": 12,
+    "committees": 13,
     "top": [
      {
       "f": "2884",
@@ -8039,6 +8047,13 @@
       "p": "DEM",
       "usd": 40622,
       "cycle": 40622
+     },
+     {
+      "f": "4964",
+      "n": "Tammy Phelps",
+      "p": "DEM",
+      "usd": 9700,
+      "cycle": 9700
      },
      {
       "f": "3375",
@@ -8062,11 +8077,11 @@
       "cycle": 3840
      },
      {
-      "f": "4964",
-      "n": "Tammy Phelps",
+      "f": "3188",
+      "n": "James Stewart",
       "p": "DEM",
-      "usd": 3000,
-      "cycle": 3000
+      "usd": 2300,
+      "cycle": 1800
      },
      {
       "f": "7600",
@@ -8074,6 +8089,13 @@
       "p": "DEM",
       "usd": 1000,
       "cycle": 1000
+     },
+     {
+      "f": "7818",
+      "n": "Karla A McCulloch",
+      "p": "OTH",
+      "usd": 500,
+      "cycle": 500
      },
      {
       "f": "2330",
@@ -8108,13 +8130,6 @@
       "n": "Darrin Dixon",
       "p": "DEM",
       "usd": 520,
-      "cycle": 0
-     },
-     {
-      "f": "3188",
-      "n": "James Stewart",
-      "p": "DEM",
-      "usd": 500,
       "cycle": 0
      }
     ],
@@ -8400,11 +8415,11 @@
     }
    },
    "paid": {
-    "total": 790937,
+    "total": 865385,
     "media": 0,
-    "rows": 249,
+    "rows": 265,
     "media_cycle": 0,
-    "cycle": 433395,
+    "cycle": 507843,
     "years": {
      "2018": 1060,
      "2019": 24273,
@@ -8414,7 +8429,7 @@
      "2023": 195392,
      "2024": 56670,
      "2025": 60756,
-     "2026": 120577
+     "2026": 195025
     },
     "committees": 44,
     "top": [
@@ -8422,8 +8437,15 @@
       "f": "1846",
       "n": "Alan T. Seabaugh",
       "p": "REP",
-      "usd": 49927,
-      "cycle": 47809
+      "usd": 72483,
+      "cycle": 70365
+     },
+     {
+      "f": "7019",
+      "n": "Hugo A. Holland, Jr",
+      "p": "OTH",
+      "usd": 41054,
+      "cycle": 41054
      },
      {
       "f": "4129",
@@ -8482,6 +8504,13 @@
       "cycle": 21212
      },
      {
+      "f": "7688",
+      "n": "Rachel Wiggins Bays",
+      "p": "OTH",
+      "usd": 20907,
+      "cycle": 20907
+     },
+     {
       "f": "3308",
       "n": "Dodie Horton",
       "p": "REP",
@@ -8508,20 +8537,6 @@
       "p": "REP",
       "usd": 47829,
       "cycle": 17509
-     },
-     {
-      "f": "7604",
-      "n": "Heather Savage Courtney",
-      "p": "OTH",
-      "usd": 15085,
-      "cycle": 15085
-     },
-     {
-      "f": "2276",
-      "n": "Julian Whittington",
-      "p": "REP",
-      "usd": 13758,
-      "cycle": 13758
      }
     ],
     "spellings": [
@@ -8529,6 +8544,150 @@
      "KDM DIGITAL SOLUTIONS LLC",
      "KDM DIGITAL",
      "KDM DIGITAL SOLUTIONS, LLC"
+    ]
+   }
+  },
+  {
+   "key": "QUESTCOMMCONSULT",
+   "name": "Questcomm Consultants",
+   "found_by": "filings",
+   "paid": {
+    "total": 1337416,
+    "media": 510224,
+    "rows": 324,
+    "media_cycle": 28205,
+    "cycle": 296568,
+    "years": {
+     "2010": 12408,
+     "2011": 276349,
+     "2014": 32350,
+     "2015": 259639,
+     "2016": 28163,
+     "2017": 35463,
+     "2018": 201254,
+     "2019": 122682,
+     "2020": 2856,
+     "2021": 18762,
+     "2022": 50922,
+     "2023": 135296,
+     "2024": 2256,
+     "2025": 15140,
+     "2026": 143875
+    },
+    "committees": 37,
+    "top": [
+     {
+      "f": "4602",
+      "n": "Dana Benson",
+      "p": "IND",
+      "usd": 57852,
+      "cycle": 57852
+     },
+     {
+      "f": "5990",
+      "n": "Marc David Mashaw",
+      "p": "OTH",
+      "usd": 53235,
+      "cycle": 53235
+     },
+     {
+      "f": "7543",
+      "n": "Michael Smith",
+      "p": "OTH",
+      "usd": 45272,
+      "cycle": 45272
+     },
+     {
+      "f": "1800",
+      "n": "Jay B. McCallum",
+      "p": "REP",
+      "usd": 73440,
+      "cycle": 42400
+     },
+     {
+      "f": "6787",
+      "n": "Staci Albritton Mitchell",
+      "p": "REP",
+      "usd": 31662,
+      "cycle": 31662
+     },
+     {
+      "f": "5337",
+      "n": "Yumeaka Robinson Washington",
+      "p": "IND",
+      "usd": 19415,
+      "cycle": 19415
+     },
+     {
+      "f": "3123",
+      "n": "John F. K. Belton",
+      "p": "IND",
+      "usd": 68775,
+      "cycle": 12388
+     },
+     {
+      "f": "7557",
+      "n": "Adam Cossey",
+      "p": "OTH",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "6720",
+      "n": "Cindy Poston Lavespere",
+      "p": "OTH",
+      "usd": 6694,
+      "cycle": 6694
+     },
+     {
+      "f": "6573",
+      "n": "Neal Glenn Harwell",
+      "p": "OTH",
+      "usd": 5572,
+      "cycle": 5572
+     },
+     {
+      "f": "5967",
+      "n": "Melissa Cumpton Morris",
+      "p": "REP",
+      "usd": 4280,
+      "cycle": 4280
+     },
+     {
+      "f": "1999",
+      "n": "Jefferson Bryan (Jeff) Joyce",
+      "p": "OTH",
+      "usd": 12305,
+      "cycle": 3314
+     },
+     {
+      "f": "1672",
+      "n": "Francis C. Thompson",
+      "p": "REP",
+      "usd": 2504,
+      "cycle": 2504
+     },
+     {
+      "f": "5168",
+      "n": "Mennon Campbell",
+      "p": "REP",
+      "usd": 1723,
+      "cycle": 1723
+     },
+     {
+      "f": "1546",
+      "n": "John Michael Guidry",
+      "p": "DEM",
+      "usd": 1500,
+      "cycle": 1500
+     }
+    ],
+    "spellings": [
+     "QUESTCOMM CONSULTANTS",
+     "QUEST COMM CONSULTANTS",
+     "QUEST COMM CONSULTANTS INC.",
+     "QUESTCOMM CONSULTANT",
+     "QUEST COMM CONSULTANT"
     ]
    }
   },
@@ -8786,13 +8945,14 @@
    "name": "Alpha Media & Public Relations",
    "found_by": "political file",
    "fcc": {
-    "docs": 9,
+    "docs": 10,
     "priced": 7,
     "usd": 24839,
     "stations": [
      "KMJJ",
      "KQXL",
      "KRRQ",
+     "KRVV",
      "WEMX",
      "WQUE"
     ],
@@ -9000,11 +9160,11 @@
     }
    },
    "paid": {
-    "total": 875966,
+    "total": 877384,
     "media": 59294,
-    "rows": 234,
+    "rows": 237,
     "media_cycle": 7350,
-    "cycle": 366290,
+    "cycle": 367708,
     "years": {
      "2017": 25490,
      "2018": 34183,
@@ -9015,9 +9175,9 @@
      "2023": 144834,
      "2024": 13572,
      "2025": 79470,
-     "2026": 128414
+     "2026": 129832
     },
-    "committees": 160,
+    "committees": 163,
     "top": [
      {
       "f": "1763",
@@ -9206,11 +9366,11 @@
     }
    },
    "paid": {
-    "total": 854402,
+    "total": 856902,
     "media": 9411,
-    "rows": 171,
+    "rows": 173,
     "media_cycle": 9411,
-    "cycle": 345033,
+    "cycle": 347533,
     "years": {
      "2017": 10415,
      "2019": 6038,
@@ -9220,7 +9380,7 @@
      "2023": 101208,
      "2024": 34327,
      "2025": 115636,
-     "2026": 93863
+     "2026": 96363
     },
     "committees": 46,
     "top": [
@@ -9277,8 +9437,8 @@
       "f": "5854",
       "n": "Leon Roche",
       "p": "DEM",
-      "usd": 16500,
-      "cycle": 16500
+      "usd": 19000,
+      "cycle": 19000
      },
      {
       "f": "6596",
@@ -9764,11 +9924,11 @@
    "name": "Lr3 Consulting",
    "found_by": "filings",
    "paid": {
-    "total": 2849233,
+    "total": 2856233,
     "media": 121085,
-    "rows": 586,
+    "rows": 588,
     "media_cycle": 17250,
-    "cycle": 1041440,
+    "cycle": 1048440,
     "years": {
      "2012": 3125,
      "2013": 16840,
@@ -9784,7 +9944,7 @@
      "2023": 480733,
      "2024": 119352,
      "2025": 137500,
-     "2026": 303855
+     "2026": 310855
     },
     "committees": 80,
     "top": [
@@ -9831,6 +9991,13 @@
       "cycle": 46167
      },
      {
+      "f": "6877",
+      "n": "Luke Lancaster",
+      "p": "OTH",
+      "usd": 45500,
+      "cycle": 45500
+     },
+     {
       "f": "4802",
       "n": "Joshua Slavone Guillory",
       "p": "OTH",
@@ -9843,13 +10010,6 @@
       "p": "REP",
       "usd": 141395,
       "cycle": 44500
-     },
-     {
-      "f": "6877",
-      "n": "Luke Lancaster",
-      "p": "OTH",
-      "usd": 42000,
-      "cycle": 42000
      },
      {
       "f": "6878",
@@ -9866,18 +10026,18 @@
       "cycle": 41085
      },
      {
+      "f": "6890",
+      "n": "Angelina Valuri",
+      "p": "OTH",
+      "usd": 39000,
+      "cycle": 39000
+     },
+     {
       "f": "6559",
       "n": "Dustin Yates",
       "p": "REP",
       "usd": 36000,
       "cycle": 36000
-     },
-     {
-      "f": "6890",
-      "n": "Angelina Valuri",
-      "p": "OTH",
-      "usd": 35500,
-      "cycle": 35500
      },
      {
       "f": "6869",
@@ -10066,9 +10226,9 @@
    },
    "paid": {
     "total": 90964,
-    "media": 20281,
+    "media": 22381,
     "rows": 49,
-    "media_cycle": 3795,
+    "media_cycle": 5895,
     "cycle": 60947,
     "years": {
      "2020": 30018,
@@ -10205,11 +10365,11 @@
     }
    },
    "paid": {
-    "total": 782543,
+    "total": 784043,
     "media": 62780,
-    "rows": 233,
+    "rows": 234,
     "media_cycle": 0,
-    "cycle": 32209,
+    "cycle": 33709,
     "years": {
      "2003": 14498,
      "2004": 2500,
@@ -10231,9 +10391,9 @@
      "2023": 10000,
      "2024": 10000,
      "2025": 3209,
-     "2026": 9000
+     "2026": 10500
     },
-    "committees": 45,
+    "committees": 46,
     "top": [
      {
       "f": "1285",
@@ -10285,6 +10445,13 @@
       "cycle": 2000
      },
      {
+      "f": "5599",
+      "n": "W. Keith Hinkley",
+      "p": "REP",
+      "usd": 1500,
+      "cycle": 1500
+     },
+     {
       "f": "1373",
       "n": "John F. Young, Jr.",
       "p": "REP",
@@ -10331,13 +10498,6 @@
       "n": "Jacquelyn Clarkson",
       "p": "DEM",
       "usd": 27000,
-      "cycle": 0
-     },
-     {
-      "f": "4220",
-      "n": "Allen David Leone Jr.",
-      "p": "REP",
-      "usd": 25338,
       "cycle": 0
      }
     ],
@@ -10841,11 +11001,11 @@
     }
    },
    "paid": {
-    "total": 966303,
+    "total": 988494,
     "media": 30330,
-    "rows": 350,
+    "rows": 352,
     "media_cycle": 0,
-    "cycle": 42161,
+    "cycle": 64352,
     "years": {
      "2001": 7452,
      "2002": 29922,
@@ -10870,10 +11030,17 @@
      "2023": 3668,
      "2024": 1094,
      "2025": 27844,
-     "2026": 9554
+     "2026": 31745
     },
-    "committees": 77,
+    "committees": 78,
     "top": [
+     {
+      "f": "616",
+      "n": "Camille Buras",
+      "p": "OTH",
+      "usd": 22191,
+      "cycle": 22191
+     },
      {
       "f": "793",
       "n": "La Independent Federation of Electors",
@@ -10971,13 +11138,6 @@
       "p": "IND",
       "usd": 75,
       "cycle": 75
-     },
-     {
-      "f": "1986",
-      "n": "Caroline Fayard",
-      "p": "DEM",
-      "usd": 97427,
-      "cycle": 0
      }
     ],
     "spellings": [
@@ -11123,17 +11283,17 @@
     }
    },
    "paid": {
-    "total": 162837,
+    "total": 198119,
     "media": 0,
-    "rows": 25,
+    "rows": 35,
     "media_cycle": 0,
-    "cycle": 162837,
+    "cycle": 198119,
     "years": {
      "2024": 57559,
      "2025": 4191,
-     "2026": 101088
+     "2026": 136369
     },
-    "committees": 11,
+    "committees": 15,
     "top": [
      {
       "f": "5061",
@@ -11160,8 +11320,36 @@
       "f": "6869",
       "n": "Brad Cascio",
       "p": "OTH",
+      "usd": 16296,
+      "cycle": 16296
+     },
+     {
+      "f": "6878",
+      "n": "Michele Moore Echols",
+      "p": "OTH",
       "usd": 10000,
       "cycle": 10000
+     },
+     {
+      "f": "6890",
+      "n": "Angelina Valuri",
+      "p": "OTH",
+      "usd": 8685,
+      "cycle": 8685
+     },
+     {
+      "f": "6877",
+      "n": "Luke Lancaster",
+      "p": "OTH",
+      "usd": 7122,
+      "cycle": 7122
+     },
+     {
+      "f": "4582",
+      "n": "Tracey Powell",
+      "p": "REP",
+      "usd": 5782,
+      "cycle": 5782
      },
      {
       "f": "6826",
@@ -11169,13 +11357,6 @@
       "p": "OTH",
       "usd": 5111,
       "cycle": 5111
-     },
-     {
-      "f": "4582",
-      "n": "Tracey Powell",
-      "p": "REP",
-      "usd": 3056,
-      "cycle": 3056
      },
      {
       "f": "7366",
@@ -11211,6 +11392,13 @@
       "p": "REP",
       "usd": 500,
       "cycle": 500
+     },
+     {
+      "f": "5593",
+      "n": "Lauren Heinen",
+      "p": "REP",
+      "usd": 453,
+      "cycle": 453
      }
     ],
     "spellings": [
@@ -11244,150 +11432,6 @@
      "usd": 0,
      "clients": []
     }
-   }
-  },
-  {
-   "key": "QUESTCOMMCONSULT",
-   "name": "Questcomm Consultants",
-   "found_by": "filings",
-   "paid": {
-    "total": 1300053,
-    "media": 488141,
-    "rows": 314,
-    "media_cycle": 6122,
-    "cycle": 259205,
-    "years": {
-     "2010": 12408,
-     "2011": 276349,
-     "2014": 32350,
-     "2015": 259639,
-     "2016": 28163,
-     "2017": 35463,
-     "2018": 201254,
-     "2019": 122682,
-     "2020": 2856,
-     "2021": 18762,
-     "2022": 50922,
-     "2023": 135296,
-     "2024": 2256,
-     "2025": 15140,
-     "2026": 106512
-    },
-    "committees": 37,
-    "top": [
-     {
-      "f": "4602",
-      "n": "Dana Benson",
-      "p": "IND",
-      "usd": 57852,
-      "cycle": 57852
-     },
-     {
-      "f": "5990",
-      "n": "Marc David Mashaw",
-      "p": "OTH",
-      "usd": 53235,
-      "cycle": 53235
-     },
-     {
-      "f": "1800",
-      "n": "Jay B. McCallum",
-      "p": "REP",
-      "usd": 73440,
-      "cycle": 42400
-     },
-     {
-      "f": "6787",
-      "n": "Staci Albritton Mitchell",
-      "p": "REP",
-      "usd": 31662,
-      "cycle": 31662
-     },
-     {
-      "f": "5337",
-      "n": "Yumeaka Robinson Washington",
-      "p": "IND",
-      "usd": 15544,
-      "cycle": 15544
-     },
-     {
-      "f": "7543",
-      "n": "Michael Smith",
-      "p": "OTH",
-      "usd": 15280,
-      "cycle": 15280
-     },
-     {
-      "f": "3123",
-      "n": "John F. K. Belton",
-      "p": "IND",
-      "usd": 68775,
-      "cycle": 12388
-     },
-     {
-      "f": "6720",
-      "n": "Cindy Poston Lavespere",
-      "p": "OTH",
-      "usd": 6694,
-      "cycle": 6694
-     },
-     {
-      "f": "6573",
-      "n": "Neal Glenn Harwell",
-      "p": "OTH",
-      "usd": 5572,
-      "cycle": 5572
-     },
-     {
-      "f": "7557",
-      "n": "Adam Cossey",
-      "p": "OTH",
-      "usd": 4500,
-      "cycle": 4500
-     },
-     {
-      "f": "5967",
-      "n": "Melissa Cumpton Morris",
-      "p": "REP",
-      "usd": 4280,
-      "cycle": 4280
-     },
-     {
-      "f": "1999",
-      "n": "Jefferson Bryan (Jeff) Joyce",
-      "p": "OTH",
-      "usd": 12305,
-      "cycle": 3314
-     },
-     {
-      "f": "1672",
-      "n": "Francis C. Thompson",
-      "p": "REP",
-      "usd": 2504,
-      "cycle": 2504
-     },
-     {
-      "f": "5168",
-      "n": "Mennon Campbell",
-      "p": "REP",
-      "usd": 1723,
-      "cycle": 1723
-     },
-     {
-      "f": "1546",
-      "n": "John Michael Guidry",
-      "p": "DEM",
-      "usd": 1500,
-      "cycle": 1500
-     }
-    ],
-    "spellings": [
-     "QUESTCOMM CONSULTANTS",
-     "QUEST COMM CONSULTANTS",
-     "QUEST COMM CONSULTANTS INC.",
-     "QUESTCOMM CONSULTANT",
-     "QUEST COMM CONSULTANT"
-    ]
    }
   },
   {
@@ -11711,11 +11755,11 @@
     }
    },
    "paid": {
-    "total": 998445,
+    "total": 1007750,
     "media": 509970,
-    "rows": 172,
+    "rows": 175,
     "media_cycle": 0,
-    "cycle": 64845,
+    "cycle": 74150,
     "years": {
      "2000": 239,
      "2002": 45654,
@@ -11734,7 +11778,7 @@
      "2023": 15280,
      "2024": 1529,
      "2025": 30967,
-     "2026": 17070
+     "2026": 26375
     },
     "committees": 19,
     "top": [
@@ -11742,8 +11786,8 @@
       "f": "6910",
       "n": "James H. Colvin Jr. (JIM)",
       "p": "OTH",
-      "usd": 32018,
-      "cycle": 32018
+      "usd": 41323,
+      "cycle": 41323
      },
      {
       "f": "3123",
@@ -12419,18 +12463,25 @@
     }
    },
    "paid": {
-    "total": 39607,
+    "total": 48777,
     "media": 0,
-    "rows": 17,
+    "rows": 21,
     "media_cycle": 0,
-    "cycle": 39607,
+    "cycle": 48777,
     "years": {
      "2023": 4920,
      "2025": 485,
-     "2026": 34202
+     "2026": 43372
     },
-    "committees": 7,
+    "committees": 9,
     "top": [
+     {
+      "f": "2598",
+      "n": "Kimya Holmes",
+      "p": "DEM",
+      "usd": 10520,
+      "cycle": 10520
+     },
      {
       "f": "5224",
       "n": "Michael J. Hall",
@@ -12444,13 +12495,6 @@
       "p": "DEM",
       "usd": 8488,
       "cycle": 8488
-     },
-     {
-      "f": "2598",
-      "n": "Kimya Holmes",
-      "p": "DEM",
-      "usd": 7000,
-      "cycle": 7000
      },
      {
       "f": "6845",
@@ -12467,11 +12511,25 @@
       "cycle": 4920
      },
      {
+      "f": "7933",
+      "n": "Kristi Boissiere August",
+      "p": "DEM",
+      "usd": 3600,
+      "cycle": 3600
+     },
+     {
       "f": "6712",
       "n": "SHERYL HOWARD",
       "p": "DEM",
       "usd": 3204,
       "cycle": 3204
+     },
+     {
+      "f": "7029",
+      "n": "Shawn Lindsay",
+      "p": "OTH",
+      "usd": 2050,
+      "cycle": 2050
      },
      {
       "f": "4183",
@@ -12483,8 +12541,9 @@
     ],
     "spellings": [
      "WOODFORK & ASSOCIATES",
+     "WOODFORK AND ASSOCIATES",
      "WOODFORK & ASSOCIATES CONSULTING",
-     "WOODFORK AND ASSOCIATES"
+     "WOODFORK & ASSOC"
     ]
    }
   },
@@ -15688,11 +15747,11 @@
    "name": "Cyber Media One",
    "found_by": "filings",
    "paid": {
-    "total": 681050,
+    "total": 684840,
     "media": 231120,
-    "rows": 177,
+    "rows": 181,
     "media_cycle": 0,
-    "cycle": 157401,
+    "cycle": 161191,
     "years": {
      "2014": 15743,
      "2015": 81628,
@@ -15703,7 +15762,7 @@
      "2023": 79921,
      "2024": 34432,
      "2025": 600,
-     "2026": 42448
+     "2026": 46238
     },
     "committees": 17,
     "top": [
@@ -15732,8 +15791,8 @@
       "f": "7609",
       "n": "Whitney Germany",
       "p": "OTH",
-      "usd": 18315,
-      "cycle": 18315
+      "usd": 22105,
+      "cycle": 22105
      },
      {
       "f": "4562",
@@ -16846,11 +16905,11 @@
    "name": "Burning Stick Creative",
    "found_by": "filings",
    "paid": {
-    "total": 804371,
+    "total": 806821,
     "media": 147754,
-    "rows": 141,
+    "rows": 142,
     "media_cycle": 0,
-    "cycle": 29865,
+    "cycle": 32315,
     "years": {
      "2018": 70398,
      "2019": 320511,
@@ -16860,7 +16919,7 @@
      "2023": 17500,
      "2024": 1204,
      "2025": 4921,
-     "2026": 6240
+     "2026": 8690
     },
     "committees": 28,
     "top": [
@@ -16875,8 +16934,8 @@
       "f": "8111",
       "n": "James Klock",
       "p": "OTH",
-      "usd": 6240,
-      "cycle": 6240
+      "usd": 8690,
+      "cycle": 8690
      },
      {
       "f": "6461",
@@ -17018,11 +17077,11 @@
    "name": "Lester Duhe & Associates",
    "found_by": "filings",
    "paid": {
-    "total": 875025,
+    "total": 932360,
     "media": 145848,
-    "rows": 180,
+    "rows": 181,
     "media_cycle": 0,
-    "cycle": 102613,
+    "cycle": 159948,
     "years": {
      "2001": 3274,
      "2002": 50034,
@@ -17043,10 +17102,18 @@
      "2021": 28568,
      "2022": 9937,
      "2023": 101122,
-     "2025": 1491
+     "2025": 1491,
+     "2026": 57335
     },
-    "committees": 27,
+    "committees": 28,
     "top": [
+     {
+      "f": "2825",
+      "n": "Jason Verdigets",
+      "p": "REP",
+      "usd": 57335,
+      "cycle": 57335
+     },
      {
       "f": "3312",
       "n": "Clint Jason Cointment",
@@ -17143,13 +17210,6 @@
       "n": "Thomas Daley",
       "p": "IND",
       "usd": 21150,
-      "cycle": 0
-     },
-     {
-      "f": "5453",
-      "n": "Clean Byways and Better Highways PAC",
-      "p": "OTH",
-      "usd": 15718,
       "cycle": 0
      }
     ],
@@ -17386,11 +17446,11 @@
    "name": "Camco Consulting",
    "found_by": "filings",
    "paid": {
-    "total": 2793704,
+    "total": 2851206,
     "media": 136405,
-    "rows": 530,
+    "rows": 535,
     "media_cycle": 0,
-    "cycle": 486022,
+    "cycle": 543524,
     "years": {
      "2000": 26532,
      "2001": 74,
@@ -17417,7 +17477,7 @@
      "2023": 346436,
      "2024": 12648,
      "2025": 67480,
-     "2026": 59458
+     "2026": 116960
     },
     "committees": 97,
     "top": [
@@ -17427,6 +17487,13 @@
       "p": "REP",
       "usd": 188425,
       "cycle": 157945
+     },
+     {
+      "f": "6883",
+      "n": "Anna Garcie",
+      "p": "OTH",
+      "usd": 109857,
+      "cycle": 109857
      },
      {
       "f": "5882",
@@ -17441,13 +17508,6 @@
       "p": "REP",
       "usd": 173050,
       "cycle": 76755
-     },
-     {
-      "f": "6883",
-      "n": "Anna Garcie",
-      "p": "OTH",
-      "usd": 52355,
-      "cycle": 52355
      },
      {
       "f": "6230",
@@ -18529,11 +18589,11 @@
    "name": "Kqxl-Fm",
    "found_by": "filings",
    "paid": {
-    "total": 220997,
+    "total": 230003,
     "media": 120206,
-    "rows": 51,
+    "rows": 53,
     "media_cycle": 0,
-    "cycle": 27184,
+    "cycle": 36190,
     "years": {
      "2003": 35395,
      "2006": 1610,
@@ -18545,7 +18605,7 @@
      "2019": 93500,
      "2022": 1500,
      "2024": 19660,
-     "2026": 7524
+     "2026": 16530
     },
     "committees": 19,
     "top": [
@@ -18560,8 +18620,8 @@
       "f": "1287",
       "n": "Hillar Moore",
       "p": "DEM",
-      "usd": 7524,
-      "cycle": 7524
+      "usd": 16530,
+      "cycle": 16530
      },
      {
       "f": "1144",
@@ -20016,11 +20076,12 @@
    "name": "Ina",
    "found_by": "political file",
    "fcc": {
-    "docs": 2,
+    "docs": 3,
     "priced": 0,
     "usd": 0,
     "stations": [
      "KDKS",
+     "KLIL",
      "KZMZ"
     ],
     "clients": [
@@ -20028,7 +20089,7 @@
      "Michael Nichals te C Cungra"
     ],
     "first": "2026-04-20",
-    "last": "2026-10-23",
+    "last": "2026-12-02",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -24921,25 +24982,25 @@
    {
     "k": "OURSOBEYCHOK",
     "n": "Ourso Beychok",
-    "usd": 72483,
-    "cycle": 56380,
+    "usd": 110744,
+    "cycle": 94641,
     "media": 0,
     "fcc": true,
     "y": {
      "2010": 15000,
      "2014": 1103,
-     "2026": 56380
+     "2026": 94641
     }
    },
    {
     "k": "KQXLFM",
     "n": "Kqxl-Fm",
-    "usd": 7524,
-    "cycle": 7524,
+    "usd": 16530,
+    "cycle": 16530,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 7524
+     "2026": 16530
     }
    }
   ],
@@ -26917,8 +26978,8 @@
    {
     "k": "GAGLIANO",
     "n": "Gagliano Group, The",
-    "usd": 383904,
-    "cycle": 231480,
+    "usd": 421379,
+    "cycle": 268955,
     "media": 17980,
     "fcc": true,
     "y": {
@@ -26929,32 +26990,32 @@
      "2019": 55425,
      "2021": 1625,
      "2025": 6000,
-     "2026": 225480
+     "2026": 262955
     }
    },
    {
     "k": "TAYLORMEDIASERVICES",
     "n": "Taylor Media Services",
-    "usd": 276565,
-    "cycle": 269065,
-    "media": 96304,
+    "usd": 374415,
+    "cycle": 366915,
+    "media": 180323,
     "fcc": true,
     "y": {
      "2015": 7500,
      "2025": 10000,
-     "2026": 259065
+     "2026": 356915
     }
    },
    {
     "k": "CAPITALBUSINESSSERVICES",
     "n": "Capital Business Services",
-    "usd": 93152,
-    "cycle": 93152,
+    "usd": 126482,
+    "cycle": 126482,
     "media": 0,
     "fcc": true,
     "y": {
      "2025": 5100,
-     "2026": 88052
+     "2026": 121382
     }
    }
   ],
@@ -27551,13 +27612,28 @@
    {
     "k": "COUNTERPOINTMESSAGING",
     "n": "Counterpoint Messaging",
-    "usd": 193163,
-    "cycle": 79127,
-    "media": 71627,
+    "usd": 239834,
+    "cycle": 125798,
+    "media": 118298,
     "fcc": false,
     "y": {
      "2022": 114036,
-     "2026": 79127
+     "2026": 125798
+    }
+   },
+   {
+    "k": "OURSOBEYCHOK",
+    "n": "Ourso Beychok",
+    "usd": 157211,
+    "cycle": 58472,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2009": 1000,
+     "2010": 29366,
+     "2014": 30178,
+     "2022": 38196,
+     "2026": 58472
     }
    },
    {
@@ -27572,25 +27648,10 @@
     }
    },
    {
-    "k": "OURSOBEYCHOK",
-    "n": "Ourso Beychok",
-    "usd": 125018,
-    "cycle": 26278,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2009": 1000,
-     "2010": 29366,
-     "2014": 30178,
-     "2022": 38196,
-     "2026": 26278
-    }
-   },
-   {
     "k": "CAPTIVATEMINDSMARKETING",
     "n": "Captivate Minds Marketing",
-    "usd": 72363,
-    "cycle": 12770,
+    "usd": 95532,
+    "cycle": 35939,
     "media": 7045,
     "fcc": true,
     "y": {
@@ -27598,7 +27659,7 @@
      "2018": 1500,
      "2022": 57684,
      "2024": 5725,
-     "2026": 7045
+     "2026": 30214
     }
    }
   ],
@@ -31559,8 +31620,8 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 49927,
-    "cycle": 47809,
+    "usd": 72483,
+    "cycle": 70365,
     "media": 0,
     "fcc": true,
     "y": {
@@ -31568,18 +31629,18 @@
      "2023": 36639,
      "2024": 2984,
      "2025": 754,
-     "2026": 7432
+     "2026": 29987
     }
    },
    {
     "k": "POLITICALCOMMUNICATIONSADVERTISING",
     "n": "Political Communications Advertising",
-    "usd": 24995,
-    "cycle": 24995,
+    "usd": 29995,
+    "cycle": 29995,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 24995
+     "2026": 29995
     }
    },
    {
@@ -34142,6 +34203,17 @@
     "fcc": true,
     "y": {
      "2011": 49820
+    }
+   },
+   {
+    "k": "CAPTIVATEMINDSMARKETING",
+    "n": "Captivate Minds Marketing",
+    "usd": 6981,
+    "cycle": 6981,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 6981
     }
    }
   ],
@@ -36744,14 +36816,14 @@
    {
     "k": "GAGLIANO",
     "n": "Gagliano Group, The",
-    "usd": 27430,
-    "cycle": 6795,
+    "usd": 39655,
+    "cycle": 19020,
     "media": 2900,
     "fcc": true,
     "y": {
      "2016": 455,
      "2020": 20180,
-     "2026": 6795
+     "2026": 19020
     }
    },
    {
@@ -37554,25 +37626,25 @@
   ],
   "2598": [
    {
-    "k": "WOODFORKANDASSOCIATES",
-    "n": "Woodfork & Associates",
-    "usd": 7000,
-    "cycle": 7000,
-    "media": 0,
+    "k": "BRANDONGUICHARDDIGITAL",
+    "n": "Brandon Guichard Digital Group",
+    "usd": 32000,
+    "cycle": 32000,
+    "media": 22000,
     "fcc": true,
     "y": {
-     "2026": 7000
+     "2026": 32000
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
-    "usd": 5000,
-    "cycle": 5000,
+    "k": "WOODFORKANDASSOCIATES",
+    "n": "Woodfork & Associates",
+    "usd": 10520,
+    "cycle": 10520,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 5000
+     "2026": 10520
     }
    }
   ],
@@ -39399,6 +39471,17 @@
   ],
   "2825": [
    {
+    "k": "LESTERDUHEANDASSOCIATES",
+    "n": "Lester Duhe & Associates",
+    "usd": 57335,
+    "cycle": 57335,
+    "media": 0,
+    "fcc": false,
+    "y": {
+     "2026": 57335
+    }
+   },
+   {
     "k": "BULLSEYEMEDIA",
     "n": "Bull's Eye Media",
     "usd": 5130,
@@ -40298,12 +40381,12 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 6378,
-    "cycle": 6378,
+    "usd": 12378,
+    "cycle": 12378,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 6378
+     "2026": 12378
     }
    }
   ],
@@ -41458,6 +41541,20 @@
     }
    }
   ],
+  "3188": [
+   {
+    "k": "MCSADAGENCYMOBILECOMMUNICATIONSSERVICE",
+    "n": "MCS Ad Agency - Mobile Communications Service",
+    "usd": 2300,
+    "cycle": 1800,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 500,
+     "2026": 1800
+    }
+   }
+  ],
   "3189": [
    {
     "k": "MUNSON",
@@ -41502,13 +41599,13 @@
    {
     "k": "POLITICALFIRM",
     "n": "The Political Firm",
-    "usd": 72735,
-    "cycle": 72735,
+    "usd": 113735,
+    "cycle": 113735,
     "media": 0,
     "fcc": false,
     "y": {
      "2025": 3800,
-     "2026": 68935
+     "2026": 109935
     }
    }
   ],
@@ -43578,6 +43675,17 @@
   ],
   "3442": [
    {
+    "k": "CARVINCONSULT",
+    "n": "Carvin Consulting",
+    "usd": 71758,
+    "cycle": 71758,
+    "media": 63727,
+    "fcc": true,
+    "y": {
+     "2026": 71758
+    }
+   },
+   {
     "k": "CYBERMEDIAONE",
     "n": "Cyber Media One",
     "usd": 49583,
@@ -43587,17 +43695,6 @@
     "y": {
      "2015": 25450,
      "2026": 24133
-    }
-   },
-   {
-    "k": "CARVINCONSULT",
-    "n": "Carvin Consulting",
-    "usd": 25011,
-    "cycle": 25011,
-    "media": 20980,
-    "fcc": true,
-    "y": {
-     "2026": 25011
     }
    },
    {
@@ -44587,8 +44684,8 @@
    {
     "k": "OURSOBEYCHOK",
     "n": "Ourso Beychok",
-    "usd": 2148279,
-    "cycle": 389330,
+    "usd": 2154579,
+    "cycle": 395630,
     "media": 0,
     "fcc": true,
     "y": {
@@ -44602,7 +44699,7 @@
      "2022": 85950,
      "2023": 258810,
      "2024": 66700,
-     "2026": 63820
+     "2026": 70120
     }
    },
    {
@@ -49010,12 +49107,12 @@
    {
     "k": "ROUGAROUCONSULT",
     "n": "Rougarou Consulting",
-    "usd": 55458,
-    "cycle": 55458,
+    "usd": 65555,
+    "cycle": 65555,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 55458
+     "2026": 65555
     }
    }
   ],
@@ -50434,8 +50531,8 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 316860,
-    "cycle": 231442,
+    "usd": 434413,
+    "cycle": 348995,
     "media": 0,
     "fcc": true,
     "y": {
@@ -50443,7 +50540,7 @@
      "2020": 75318,
      "2021": 10000,
      "2025": 11380,
-     "2026": 220062
+     "2026": 337615
     }
    },
    {
@@ -50823,6 +50920,17 @@
     }
    },
    {
+    "k": "ORIONDIGITAL",
+    "n": "Orion Digital",
+    "usd": 5782,
+    "cycle": 5782,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 5782
+    }
+   },
+   {
     "k": "LR3CONSULT",
     "n": "Lr3 Consulting",
     "usd": 5000,
@@ -50842,17 +50950,6 @@
     "fcc": true,
     "y": {
      "2026": 3173
-    }
-   },
-   {
-    "k": "ORIONDIGITAL",
-    "n": "Orion Digital",
-    "usd": 3056,
-    "cycle": 3056,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2026": 3056
     }
    }
   ],
@@ -51246,14 +51343,25 @@
   ],
   "4660": [
    {
-    "k": "FIREONBAYOUPOL",
-    "n": "Fire on the Bayou / POL",
-    "usd": 19880,
-    "cycle": 19880,
-    "media": 19880,
+    "k": "BULLSEYEMEDIA",
+    "n": "Bull's Eye Media",
+    "usd": 60000,
+    "cycle": 60000,
+    "media": 60000,
     "fcc": true,
     "y": {
-     "2026": 19880
+     "2026": 60000
+    }
+   },
+   {
+    "k": "FIREONBAYOUPOL",
+    "n": "Fire on the Bayou / POL",
+    "usd": 27880,
+    "cycle": 27880,
+    "media": 24880,
+    "fcc": true,
+    "y": {
+     "2026": 27880
     }
    }
   ],
@@ -51829,6 +51937,19 @@
     "fcc": true,
     "y": {
      "2019": 1703
+    }
+   }
+  ],
+  "4845": [
+   {
+    "k": "CAPTIVATEMINDSMARKETING",
+    "n": "Captivate Minds Marketing",
+    "usd": 6417,
+    "cycle": 6417,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 6417
     }
    }
   ],
@@ -52425,12 +52546,23 @@
    {
     "k": "MCSADAGENCYMOBILECOMMUNICATIONSSERVICE",
     "n": "MCS Ad Agency - Mobile Communications Service",
-    "usd": 3000,
-    "cycle": 3000,
+    "usd": 9700,
+    "cycle": 9700,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 3000
+     "2026": 9700
+    }
+   },
+   {
+    "k": "OURSOBEYCHOK",
+    "n": "Ourso Beychok",
+    "usd": 7408,
+    "cycle": 7408,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 7408
     }
    }
   ],
@@ -52536,13 +52668,13 @@
    {
     "k": "POLITICALFIRM",
     "n": "The Political Firm",
-    "usd": 39658,
-    "cycle": 39658,
+    "usd": 50958,
+    "cycle": 50958,
     "media": 0,
     "fcc": false,
     "y": {
      "2025": 450,
-     "2026": 39208
+     "2026": 50508
     }
    }
   ],
@@ -54169,6 +54301,17 @@
   ],
   "5259": [
    {
+    "k": "POLITICALFIRM",
+    "n": "The Political Firm",
+    "usd": 53386,
+    "cycle": 53386,
+    "media": 0,
+    "fcc": false,
+    "y": {
+     "2026": 53386
+    }
+   },
+   {
     "k": "JAMESHARTMANANDASSOCIATES",
     "n": "James Hartman & Associates",
     "usd": 52125,
@@ -54177,17 +54320,6 @@
     "fcc": true,
     "y": {
      "2020": 52125
-    }
-   },
-   {
-    "k": "POLITICALFIRM",
-    "n": "The Political Firm",
-    "usd": 32012,
-    "cycle": 32012,
-    "media": 0,
-    "fcc": false,
-    "y": {
-     "2026": 32012
     }
    }
   ],
@@ -54444,13 +54576,13 @@
    {
     "k": "CAPITALBUSINESSSERVICES",
     "n": "Capital Business Services",
-    "usd": 55359,
-    "cycle": 55359,
+    "usd": 78182,
+    "cycle": 78182,
     "media": 0,
     "fcc": true,
     "y": {
      "2023": 39443,
-     "2026": 15916
+     "2026": 38739
     }
    }
   ],
@@ -54506,12 +54638,12 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 3480,
-    "cycle": 3480,
+    "usd": 5496,
+    "cycle": 5496,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 3480
+     "2026": 5496
     }
    }
   ],
@@ -54604,6 +54736,17 @@
     "y": {
      "2026": 13825
     }
+   },
+   {
+    "k": "CAPTIVATEMINDSMARKETING",
+    "n": "Captivate Minds Marketing",
+    "usd": 3990,
+    "cycle": 3990,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 3990
+    }
    }
   ],
   "5328": [
@@ -54662,12 +54805,12 @@
    {
     "k": "QUESTCOMMCONSULT",
     "n": "Questcomm Consultants",
-    "usd": 15544,
-    "cycle": 15544,
+    "usd": 19415,
+    "cycle": 19415,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 15544
+     "2026": 19415
     }
    }
   ],
@@ -56094,13 +56237,13 @@
    {
     "k": "WILLIAMSCREATIVE",
     "n": "Williams Creative Group",
-    "usd": 79824,
-    "cycle": 79824,
+    "usd": 97722,
+    "cycle": 97722,
     "media": 0,
     "fcc": true,
     "y": {
      "2025": 6235,
-     "2026": 73589
+     "2026": 91487
     }
    },
    {
@@ -56112,6 +56255,17 @@
     "fcc": true,
     "y": {
      "2022": 19065
+    }
+   },
+   {
+    "k": "POLITICALFIRM",
+    "n": "The Political Firm",
+    "usd": 10000,
+    "cycle": 10000,
+    "media": 0,
+    "fcc": false,
+    "y": {
+     "2026": 10000
     }
    },
    {
@@ -56279,27 +56433,38 @@
    {
     "k": "BUISSONCREATIVESTRATEGIES",
     "n": "Buisson Creative Strategies",
-    "usd": 104724,
-    "cycle": 35296,
-    "media": 0,
+    "usd": 130546,
+    "cycle": 61117,
+    "media": 7447,
     "fcc": true,
     "y": {
      "2022": 69428,
      "2023": 5657,
      "2024": 416,
      "2025": 408,
-     "2026": 28814
+     "2026": 54636
     }
    },
    {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
-    "usd": 3000,
-    "cycle": 3000,
+    "usd": 6000,
+    "cycle": 6000,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 3000
+     "2026": 6000
+    }
+   },
+   {
+    "k": "ALLERTONAND",
+    "n": "ALLERTON & COMPANY",
+    "usd": 1500,
+    "cycle": 1500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 1500
     }
    }
   ],
@@ -57024,6 +57189,17 @@
   ],
   "5854": [
    {
+    "k": "CAPTURECONNECTMEDIA",
+    "n": "Capture Connect Media",
+    "usd": 19000,
+    "cycle": 19000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 19000
+    }
+   },
+   {
     "k": "WALKERSTRATEGICSOLUTIONS",
     "n": "Walker Strategic Solutions",
     "usd": 18200,
@@ -57032,17 +57208,6 @@
     "fcc": true,
     "y": {
      "2026": 18200
-    }
-   },
-   {
-    "k": "CAPTURECONNECTMEDIA",
-    "n": "Capture Connect Media",
-    "usd": 16500,
-    "cycle": 16500,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2026": 16500
     }
    },
    {
@@ -58008,12 +58173,12 @@
    {
     "k": "EASONADVERTISING",
     "n": "Eason Advertising",
-    "usd": 20235,
-    "cycle": 20235,
-    "media": 0,
+    "usd": 47837,
+    "cycle": 47837,
+    "media": 27602,
     "fcc": true,
     "y": {
-     "2026": 20235
+     "2026": 47837
     }
    }
   ],
@@ -58921,12 +59086,23 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 77600,
-    "cycle": 77600,
-    "media": 62600,
+    "usd": 132080,
+    "cycle": 132080,
+    "media": 116580,
     "fcc": true,
     "y": {
-     "2026": 77600
+     "2026": 132080
+    }
+   },
+   {
+    "k": "ENTERPRISESTRATEGIES",
+    "n": "Enterprise Strategies",
+    "usd": 22191,
+    "cycle": 22191,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 22191
     }
    },
    {
@@ -60196,6 +60372,19 @@
     }
    }
   ],
+  "6459": [
+   {
+    "k": "EASONADVERTISING",
+    "n": "Eason Advertising",
+    "usd": 1079,
+    "cycle": 1079,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 1079
+    }
+   }
+  ],
   "6460": [
    {
     "k": "FLETCHERCONSULT",
@@ -61196,12 +61385,12 @@
    {
     "k": "BUISSONCREATIVESTRATEGIES",
     "n": "Buisson Creative Strategies",
-    "usd": 57506,
-    "cycle": 57506,
-    "media": 0,
+    "usd": 72355,
+    "cycle": 72355,
+    "media": 14199,
     "fcc": true,
     "y": {
-     "2026": 57506
+     "2026": 72355
     }
    },
    {
@@ -61396,12 +61585,12 @@
    {
     "k": "ROUGAROUCONSULT",
     "n": "Rougarou Consulting",
-    "usd": 18215,
-    "cycle": 18215,
+    "usd": 52561,
+    "cycle": 52561,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 18215
+     "2026": 52561
     }
    },
    {
@@ -62005,12 +62194,12 @@
    {
     "k": "ORIONDIGITAL",
     "n": "Orion Digital",
-    "usd": 10000,
-    "cycle": 10000,
+    "usd": 16296,
+    "cycle": 16296,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 10000
+     "2026": 16296
     }
    }
   ],
@@ -62031,12 +62220,12 @@
    {
     "k": "LR3CONSULT",
     "n": "Lr3 Consulting",
-    "usd": 42000,
-    "cycle": 42000,
+    "usd": 45500,
+    "cycle": 45500,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 42000
+     "2026": 45500
     }
    },
    {
@@ -62048,6 +62237,17 @@
     "fcc": false,
     "y": {
      "2026": 11000
+    }
+   },
+   {
+    "k": "ORIONDIGITAL",
+    "n": "Orion Digital",
+    "usd": 7122,
+    "cycle": 7122,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 7122
     }
    }
   ],
@@ -62073,18 +62273,29 @@
     "y": {
      "2026": 10000
     }
+   },
+   {
+    "k": "ORIONDIGITAL",
+    "n": "Orion Digital",
+    "usd": 10000,
+    "cycle": 10000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 10000
+    }
    }
   ],
   "6883": [
    {
     "k": "CAMCOCONSULT",
     "n": "Camco Consulting",
-    "usd": 52355,
-    "cycle": 52355,
+    "usd": 109857,
+    "cycle": 109857,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 52355
+     "2026": 109857
     }
    }
   ],
@@ -62092,12 +62303,12 @@
    {
     "k": "LR3CONSULT",
     "n": "Lr3 Consulting",
-    "usd": 35500,
-    "cycle": 35500,
+    "usd": 39000,
+    "cycle": 39000,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 35500
+     "2026": 39000
     }
    },
    {
@@ -62110,18 +62321,29 @@
     "y": {
      "2026": 15000
     }
+   },
+   {
+    "k": "ORIONDIGITAL",
+    "n": "Orion Digital",
+    "usd": 8685,
+    "cycle": 8685,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 8685
+    }
    }
   ],
   "6897": [
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 44154,
-    "cycle": 44154,
-    "media": 7098,
+    "usd": 98906,
+    "cycle": 98906,
+    "media": 17051,
     "fcc": true,
     "y": {
-     "2026": 44154
+     "2026": 98906
     }
    }
   ],
@@ -62203,13 +62425,13 @@
    {
     "k": "QUESTCOMMUNICATIONS",
     "n": "QUEST COMMUNICATIONS",
-    "usd": 32018,
-    "cycle": 32018,
+    "usd": 41323,
+    "cycle": 41323,
     "media": 0,
     "fcc": true,
     "y": {
      "2025": 14948,
-     "2026": 17070
+     "2026": 26375
     }
    },
    {
@@ -62313,12 +62535,12 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 33686,
-    "cycle": 33686,
+    "usd": 40648,
+    "cycle": 40648,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 33686
+     "2026": 40648
     }
    }
   ],
@@ -62378,12 +62600,12 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 9000,
-    "cycle": 9000,
+    "usd": 41054,
+    "cycle": 41054,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 9000
+     "2026": 41054
     }
    }
   ],
@@ -62391,12 +62613,12 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 32372,
-    "cycle": 32372,
-    "media": 17372,
+    "usd": 39271,
+    "cycle": 39271,
+    "media": 24271,
     "fcc": true,
     "y": {
-     "2026": 32372
+     "2026": 39271
     }
    },
    {
@@ -62408,6 +62630,17 @@
     "fcc": true,
     "y": {
      "2026": 15000
+    }
+   },
+   {
+    "k": "WOODFORKANDASSOCIATES",
+    "n": "Woodfork & Associates",
+    "usd": 2050,
+    "cycle": 2050,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 2050
     }
    }
   ],
@@ -62467,12 +62700,12 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 24820,
-    "cycle": 24820,
+    "usd": 27146,
+    "cycle": 27146,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 24820
+     "2026": 27146
     }
    }
   ],
@@ -62480,12 +62713,12 @@
    {
     "k": "CAPITALBUSINESSSERVICES",
     "n": "Capital Business Services",
-    "usd": 24835,
-    "cycle": 24835,
+    "usd": 38574,
+    "cycle": 38574,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 24835
+     "2026": 38574
     }
    }
   ],
@@ -62622,36 +62855,36 @@
   ],
   "7263": [
    {
-    "k": "JBCOMMUNICATIONS",
-    "n": "JB Communications",
-    "usd": 18225,
-    "cycle": 18225,
-    "media": 0,
+    "k": "BUISSONCREATIVESTRATEGIES",
+    "n": "Buisson Creative Strategies",
+    "usd": 31012,
+    "cycle": 31012,
+    "media": 16112,
     "fcc": true,
     "y": {
-     "2026": 18225
+     "2026": 31012
     }
    },
    {
-    "k": "BUISSONCREATIVESTRATEGIES",
-    "n": "Buisson Creative Strategies",
-    "usd": 14400,
-    "cycle": 14400,
+    "k": "JBCOMMUNICATIONS",
+    "n": "JB Communications",
+    "usd": 24768,
+    "cycle": 24768,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 14400
+     "2026": 24768
     }
    },
    {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
-    "usd": 8500,
-    "cycle": 8500,
+    "usd": 17000,
+    "cycle": 17000,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 8500
+     "2026": 17000
     }
    },
    {
@@ -62866,12 +63099,12 @@
    {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
-    "usd": 15000,
-    "cycle": 15000,
+    "usd": 30000,
+    "cycle": 30000,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 15000
+     "2026": 30000
     }
    }
   ],
@@ -62879,12 +63112,12 @@
    {
     "k": "BUISSONCREATIVESTRATEGIES",
     "n": "Buisson Creative Strategies",
-    "usd": 35122,
-    "cycle": 35122,
+    "usd": 43722,
+    "cycle": 43722,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 35122
+     "2026": 43722
     }
    },
    {
@@ -62914,12 +63147,12 @@
    {
     "k": "JBCOMMUNICATIONS",
     "n": "JB Communications",
-    "usd": 25025,
-    "cycle": 25025,
+    "usd": 39400,
+    "cycle": 39400,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 25025
+     "2026": 39400
     }
    },
    {
@@ -62975,12 +63208,12 @@
    {
     "k": "QUESTCOMMCONSULT",
     "n": "Questcomm Consultants",
-    "usd": 15280,
-    "cycle": 15280,
-    "media": 0,
+    "usd": 45272,
+    "cycle": 45272,
+    "media": 22083,
     "fcc": false,
     "y": {
-     "2026": 15280
+     "2026": 45272
     }
    }
   ],
@@ -63001,12 +63234,12 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 4299,
-    "cycle": 4299,
+    "usd": 6582,
+    "cycle": 6582,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 4299
+     "2026": 6582
     }
    }
   ],
@@ -63014,12 +63247,12 @@
    {
     "k": "JBCOMMUNICATIONS",
     "n": "JB Communications",
-    "usd": 8750,
-    "cycle": 8750,
+    "usd": 11338,
+    "cycle": 11338,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 8750
+     "2026": 11338
     }
    }
   ],
@@ -63027,12 +63260,12 @@
    {
     "k": "QUESTCOMMCONSULT",
     "n": "Questcomm Consultants",
-    "usd": 4500,
-    "cycle": 4500,
+    "usd": 8000,
+    "cycle": 8000,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 4500
+     "2026": 8000
     }
    }
   ],
@@ -63066,12 +63299,12 @@
    {
     "k": "PEOPLEWHOTHINKDELCIELOMEDIA",
     "n": "People Who Think / Del Cielo Media",
-    "usd": 56379,
-    "cycle": 56379,
+    "usd": 270029,
+    "cycle": 270029,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 56379
+     "2026": 270029
     }
    }
   ],
@@ -63116,12 +63349,12 @@
    {
     "k": "CYBERMEDIAONE",
     "n": "Cyber Media One",
-    "usd": 18315,
-    "cycle": 18315,
+    "usd": 22105,
+    "cycle": 22105,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 18315
+     "2026": 22105
     }
    },
    {
@@ -63140,23 +63373,23 @@
    {
     "k": "CARVINCONSULT",
     "n": "Carvin Consulting",
-    "usd": 67560,
-    "cycle": 67560,
-    "media": 45000,
+    "usd": 93379,
+    "cycle": 93379,
+    "media": 55000,
     "fcc": true,
     "y": {
-     "2026": 67560
+     "2026": 93379
     }
    },
    {
     "k": "FIREONBAYOUPOL",
     "n": "Fire on the Bayou / POL",
-    "usd": 15450,
-    "cycle": 15450,
+    "usd": 20450,
+    "cycle": 20450,
     "media": 15450,
     "fcc": true,
     "y": {
-     "2026": 15450
+     "2026": 20450
     }
    },
    {
@@ -63175,12 +63408,12 @@
    {
     "k": "CAPITALBUSINESSSERVICES",
     "n": "Capital Business Services",
-    "usd": 15329,
-    "cycle": 15329,
+    "usd": 46071,
+    "cycle": 46071,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 15329
+     "2026": 46071
     }
    }
   ],
@@ -63201,12 +63434,12 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 12368,
-    "cycle": 12368,
+    "usd": 20907,
+    "cycle": 20907,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 12368
+     "2026": 20907
     }
    }
   ],
@@ -63239,12 +63472,12 @@
    {
     "k": "VELOCITYAGENCY",
     "n": "Velocity Agency",
-    "usd": 168989,
-    "cycle": 168989,
+    "usd": 175372,
+    "cycle": 175372,
     "media": 44044,
     "fcc": true,
     "y": {
-     "2026": 168989
+     "2026": 175372
     }
    }
   ],
@@ -63278,12 +63511,12 @@
    {
     "k": "BRANDONGUICHARDDIGITAL",
     "n": "Brandon Guichard Digital Group",
-    "usd": 8000,
-    "cycle": 8000,
+    "usd": 9500,
+    "cycle": 9500,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 8000
+     "2026": 9500
     }
    },
    {
@@ -63643,6 +63876,17 @@
     "y": {
      "2026": 8073
     }
+   },
+   {
+    "k": "WOODFORKANDASSOCIATES",
+    "n": "Woodfork & Associates",
+    "usd": 3600,
+    "cycle": 3600,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 3600
+    }
    }
   ],
   "8": [
@@ -63713,7 +63957,7 @@
     "n": "Angie Sanders Ad Group",
     "usd": 9245,
     "cycle": 9245,
-    "media": 0,
+    "media": 2100,
     "fcc": true,
     "y": {
      "2026": 9245
@@ -63739,12 +63983,12 @@
    {
     "k": "GAGLIANO",
     "n": "Gagliano Group, The",
-    "usd": 43800,
-    "cycle": 43800,
+    "usd": 56250,
+    "cycle": 56250,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 43800
+     "2026": 56250
     }
    }
   ],
@@ -63777,23 +64021,23 @@
    {
     "k": "EASONADVERTISING",
     "n": "Eason Advertising",
-    "usd": 17736,
-    "cycle": 17736,
+    "usd": 48272,
+    "cycle": 48272,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 17736
+     "2026": 48272
     }
    },
    {
     "k": "BURNINGSTICKCREATIVE",
     "n": "Burning Stick Creative",
-    "usd": 6240,
-    "cycle": 6240,
+    "usd": 8690,
+    "cycle": 8690,
     "media": 0,
     "fcc": false,
     "y": {
-     "2026": 6240
+     "2026": 8690
     }
    }
   ],
@@ -63840,12 +64084,12 @@
    {
     "k": "KDMDIGITALSOLUTIONS",
     "n": "KDM Digital Solutions",
-    "usd": 5836,
-    "cycle": 5836,
+    "usd": 6836,
+    "cycle": 6836,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 5836
+     "2026": 6836
     }
    }
   ],
@@ -63890,12 +64134,12 @@
    {
     "k": "ARSEMENTMEDIA",
     "n": "Arsement Media Group",
-    "usd": 105676,
-    "cycle": 105676,
+    "usd": 109901,
+    "cycle": 109901,
     "media": 71609,
     "fcc": true,
     "y": {
-     "2026": 105676
+     "2026": 109901
     }
    }
   ],
@@ -64906,8 +65150,8 @@
    {
     "k": "OURSOBEYCHOK",
     "n": "Ourso Beychok",
-    "usd": 98306,
-    "cycle": 3000,
+    "usd": 159553,
+    "cycle": 64247,
     "media": 0,
     "fcc": true,
     "y": {
@@ -64916,7 +65160,8 @@
      "2011": 17544,
      "2019": 3500,
      "2022": 49072,
-     "2024": 3000
+     "2024": 3000,
+     "2026": 61247
     }
    },
    {
@@ -65101,6 +65346,18 @@
     }
    },
    {
+    "k": "OURSOBEYCHOK",
+    "n": "Ourso Beychok",
+    "usd": 37778,
+    "cycle": 29692,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2019": 8086,
+     "2026": 29692
+    }
+   },
+   {
     "k": "TEDDLIEMEDIAPARTNERS",
     "n": "Teddlie Media Partners",
     "usd": 30591,
@@ -65110,18 +65367,6 @@
     "y": {
      "2011": 24000,
      "2012": 6591
-    }
-   },
-   {
-    "k": "OURSOBEYCHOK",
-    "n": "Ourso Beychok",
-    "usd": 27392,
-    "cycle": 19306,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2019": 8086,
-     "2026": 19306
     }
    },
    {
@@ -69284,6 +69529,10 @@
    "John Shamblin",
    "REP"
   ],
+  "3188": [
+   "James Stewart",
+   "DEM"
+  ],
   "3189": [
    "Harry Randow",
    "DEM"
@@ -71104,6 +71353,10 @@
    "William R. \"Trey\" Mustian",
    "DEM"
   ],
+  "4845": [
+   "Gail Wilking",
+   "REP"
+  ],
   "4846": [
    "Dr. John Martin",
    "OTH"
@@ -72647,6 +72900,10 @@
   "6457": [
    "Holly Friedman",
    "DEM"
+  ],
+  "6459": [
+   "Jean Paul Broussard",
+   "REP"
   ],
   "6460": [
    "Kemlyn Lomas",

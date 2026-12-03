@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1509660,
+ "rows_scanned": 1515661,
  "data_through": "2026-12-02",
  "years_covered": [
   2000,
@@ -10,8 +10,8 @@
  "years_missing": [
   2008
  ],
- "total_spend": 13239762.79,
- "gov_year_share": 0.5443,
+ "total_spend": 13290886.87,
+ "gov_year_share": 0.5422,
  "by_year": {
   "2000": 27912.25,
   "2001": 14308.0,
@@ -38,7 +38,7 @@
   "2023": 924539.54,
   "2024": 148725.88,
   "2025": 218989.49,
-  "2026": 166832.97
+  "2026": 204049.27
  },
  "stations": [
   {
@@ -52,10 +52,10 @@
     "AM",
     "FM"
    ],
-   "spend": 1520591.39,
-   "rows": 279,
-   "committees": 123,
-   "avg_buy": 5450.15,
+   "spend": 1525981.19,
+   "rows": 281,
+   "committees": 125,
+   "avg_buy": 5430.54,
    "by_year": {
     "2002": 7743.0,
     "2003": 38628.0,
@@ -78,7 +78,7 @@
     "2023": 195553.65,
     "2024": 11695.15,
     "2025": 64681.34,
-    "2026": 107774.4
+    "2026": 113164.2
    },
    "top_committees": [
     {
@@ -666,10 +666,10 @@
    "bands": [
     "FM"
    ],
-   "spend": 300896.17,
-   "rows": 81,
+   "spend": 309902.17,
+   "rows": 83,
    "committees": 38,
-   "avg_buy": 3714.77,
+   "avg_buy": 3733.76,
    "by_year": {
     "2002": 2497.0,
     "2003": 35395.0,
@@ -688,7 +688,7 @@
     "2023": 1912.5,
     "2024": 24382.65,
     "2025": 3100.0,
-    "2026": 10764.0
+    "2026": 19770.0
    },
    "top_committees": [
     {
@@ -716,10 +716,10 @@
      "amount": 16955.0
     },
     {
-     "name": "Bobby Jindal",
-     "party": "REP",
-     "filer": "631",
-     "amount": 11895.0
+     "name": "Hillar Moore",
+     "party": "DEM",
+     "filer": "1287",
+     "amount": 16530.0
     }
    ]
   },
@@ -803,10 +803,10 @@
     "AM",
     "FM"
    ],
-   "spend": 272797.86,
-   "rows": 406,
-   "committees": 160,
-   "avg_buy": 671.92,
+   "spend": 273023.36,
+   "rows": 407,
+   "committees": 161,
+   "avg_buy": 670.82,
    "by_year": {
     "2002": 813.5,
     "2003": 16212.83,
@@ -830,7 +830,7 @@
     "2023": 48771.51,
     "2024": 1175.0,
     "2025": 555.0,
-    "2026": 2545.86
+    "2026": 2771.36
    },
    "top_committees": [
     {
@@ -1005,10 +1005,10 @@
    "bands": [
     "FM"
    ],
-   "spend": 244935.31,
-   "rows": 252,
+   "spend": 248283.31,
+   "rows": 253,
    "committees": 102,
-   "avg_buy": 971.97,
+   "avg_buy": 981.36,
    "by_year": {
     "2000": 100.0,
     "2001": 50.0,
@@ -1029,7 +1029,7 @@
     "2022": 5300.0,
     "2023": 12306.8,
     "2024": 3590.0,
-    "2026": 6778.0
+    "2026": 10126.0
    },
    "top_committees": [
     {
@@ -1138,10 +1138,10 @@
    "bands": [
     "FM"
    ],
-   "spend": 219689.59,
-   "rows": 364,
-   "committees": 86,
-   "avg_buy": 603.54,
+   "spend": 220489.59,
+   "rows": 366,
+   "committees": 87,
+   "avg_buy": 602.43,
    "by_year": {
     "2000": 198.0,
     "2002": 3879.5,
@@ -1165,7 +1165,8 @@
     "2022": 6900.0,
     "2023": 26867.5,
     "2024": 1700.0,
-    "2025": 3450.0
+    "2025": 3450.0,
+    "2026": 800.0
    },
    "top_committees": [
     {
@@ -1397,6 +1398,68 @@
    ]
   },
   {
+   "call": "WEMX",
+   "city": "Baton Rouge",
+   "market": "Baton Rouge",
+   "format": "Urban contemporary \"Max 94.1\"",
+   "category": "Black-audience",
+   "owner": "Cumulus Media",
+   "bands": [
+    "FM"
+   ],
+   "spend": 154359.45,
+   "rows": 52,
+   "committees": 21,
+   "avg_buy": 2968.45,
+   "by_year": {
+    "2002": 2387.0,
+    "2003": 11630.98,
+    "2007": 3369.87,
+    "2011": 750.0,
+    "2012": 4284.0,
+    "2013": 2860.0,
+    "2015": 25227.6,
+    "2017": 2280.0,
+    "2019": 70362.0,
+    "2021": 3240.0,
+    "2023": 1530.0,
+    "2024": 11170.0,
+    "2026": 15268.0
+   },
+   "top_committees": [
+    {
+     "name": "John Bel Edwards",
+     "party": "DEM",
+     "filer": "1144",
+     "amount": 76325.0
+    },
+    {
+     "name": "Sharon Weston Broome",
+     "party": "DEM",
+     "filer": "194",
+     "amount": 11170.0
+    },
+    {
+     "name": "Kathleen Babineaux Blanco",
+     "party": "DEM",
+     "filer": "31",
+     "amount": 9880.0
+    },
+    {
+     "name": "Hillar Moore",
+     "party": "DEM",
+     "filer": "1287",
+     "amount": 9488.0
+    },
+    {
+     "name": "Geaux Forward PAC",
+     "party": "OTH",
+     "filer": "7508",
+     "amount": 5780.0
+    }
+   ]
+  },
+  {
    "call": "KQKI",
    "city": "Bayou Vista",
    "market": "(unrated)",
@@ -1460,68 +1523,6 @@
      "party": "DEM",
      "filer": "3429",
      "amount": 7250.0
-    }
-   ]
-  },
-  {
-   "call": "WEMX",
-   "city": "Baton Rouge",
-   "market": "Baton Rouge",
-   "format": "Urban contemporary \"Max 94.1\"",
-   "category": "Black-audience",
-   "owner": "Cumulus Media",
-   "bands": [
-    "FM"
-   ],
-   "spend": 148479.45,
-   "rows": 50,
-   "committees": 21,
-   "avg_buy": 2969.59,
-   "by_year": {
-    "2002": 2387.0,
-    "2003": 11630.98,
-    "2007": 3369.87,
-    "2011": 750.0,
-    "2012": 4284.0,
-    "2013": 2860.0,
-    "2015": 25227.6,
-    "2017": 2280.0,
-    "2019": 70362.0,
-    "2021": 3240.0,
-    "2023": 1530.0,
-    "2024": 11170.0,
-    "2026": 9388.0
-   },
-   "top_committees": [
-    {
-     "name": "John Bel Edwards",
-     "party": "DEM",
-     "filer": "1144",
-     "amount": 76325.0
-    },
-    {
-     "name": "Sharon Weston Broome",
-     "party": "DEM",
-     "filer": "194",
-     "amount": 11170.0
-    },
-    {
-     "name": "Kathleen Babineaux Blanco",
-     "party": "DEM",
-     "filer": "31",
-     "amount": 9880.0
-    },
-    {
-     "name": "Geaux Forward PAC",
-     "party": "OTH",
-     "filer": "7508",
-     "amount": 5780.0
-    },
-    {
-     "name": "American Leadership Committee - Louisiana (ALC - LA)",
-     "party": "OTH",
-     "filer": "5027",
-     "amount": 4862.0
     }
    ]
   },
@@ -1600,10 +1601,10 @@
     "AM",
     "FM"
    ],
-   "spend": 135667.41,
-   "rows": 77,
+   "spend": 138143.41,
+   "rows": 79,
    "committees": 26,
-   "avg_buy": 1761.91,
+   "avg_buy": 1748.65,
    "by_year": {
     "2000": 1010.0,
     "2002": 1847.0,
@@ -1618,7 +1619,7 @@
     "2019": 45696.25,
     "2024": 18528.3,
     "2025": 4600.0,
-    "2026": 1648.0
+    "2026": 4124.0
    },
    "top_committees": [
     {
@@ -1850,10 +1851,10 @@
    "bands": [
     "FM"
    ],
-   "spend": 105408.17,
-   "rows": 193,
-   "committees": 40,
-   "avg_buy": 546.16,
+   "spend": 106918.17,
+   "rows": 196,
+   "committees": 41,
+   "avg_buy": 545.5,
    "by_year": {
     "2003": 1925.0,
     "2007": 13003.8,
@@ -1873,7 +1874,7 @@
     "2023": 8301.0,
     "2024": 8825.0,
     "2025": 4625.0,
-    "2026": 3475.0
+    "2026": 4985.0
    },
    "top_committees": [
     {
@@ -2108,10 +2109,10 @@
     "AM",
     "FM"
    ],
-   "spend": 96626.03,
-   "rows": 283,
-   "committees": 41,
-   "avg_buy": 341.43,
+   "spend": 96962.03,
+   "rows": 284,
+   "committees": 42,
+   "avg_buy": 341.42,
    "by_year": {
     "2002": 249.5,
     "2003": 1468.0,
@@ -2135,7 +2136,7 @@
     "2023": 2460.0,
     "2024": 600.0,
     "2025": 2250.0,
-    "2026": 550.0
+    "2026": 886.0
    },
    "top_committees": [
     {
@@ -2535,6 +2536,75 @@
    ]
   },
   {
+   "call": "KLIL",
+   "city": "Moreauville",
+   "market": "Alexandria",
+   "format": "Classic hits",
+   "category": "Classic rock & hits",
+   "owner": "Local",
+   "bands": [
+    "AM",
+    "FM"
+   ],
+   "spend": 76961.72,
+   "rows": 213,
+   "committees": 40,
+   "avg_buy": 361.32,
+   "by_year": {
+    "2003": 2290.82,
+    "2007": 6129.03,
+    "2010": 1126.5,
+    "2011": 6746.24,
+    "2012": 255.0,
+    "2013": 340.0,
+    "2014": 15735.83,
+    "2015": 9898.75,
+    "2016": 261.8,
+    "2017": 255.0,
+    "2018": 255.0,
+    "2019": 10767.25,
+    "2020": 8205.25,
+    "2021": 605.0,
+    "2022": 605.0,
+    "2023": 2844.25,
+    "2024": 870.0,
+    "2025": 1040.0,
+    "2026": 8731.0
+   },
+   "top_committees": [
+    {
+     "name": "Barry Laiche",
+     "party": "REP",
+     "filer": "2865",
+     "amount": 19295.0
+    },
+    {
+     "name": "Douglas Andrew Anderson",
+     "party": "DEM",
+     "filer": "1555",
+     "amount": 5965.25
+    },
+    {
+     "name": "Kerry L. Spruill",
+     "party": "DEM",
+     "filer": "1322",
+     "amount": 5589.5
+    },
+    {
+     "name": "Daryl A. Deshotel",
+     "party": "REP",
+     "filer": "4449",
+     "amount": 5088.25
+    },
+    {
+     "name": "Andrea Ducote Aymond",
+     "party": "DEM",
+     "filer": "2905",
+     "amount": 3679.58
+    }
+   ]
+  },
+  {
    "call": "KRVE",
    "city": "Baton Rouge",
    "market": "Baton Rouge",
@@ -2832,75 +2902,6 @@
      "party": "OTH",
      "filer": "3461",
      "amount": 5967.0
-    }
-   ]
-  },
-  {
-   "call": "KLIL",
-   "city": "Moreauville",
-   "market": "Alexandria",
-   "format": "Classic hits",
-   "category": "Classic rock & hits",
-   "owner": "Local",
-   "bands": [
-    "AM",
-    "FM"
-   ],
-   "spend": 72016.72,
-   "rows": 206,
-   "committees": 39,
-   "avg_buy": 349.6,
-   "by_year": {
-    "2003": 2290.82,
-    "2007": 6129.03,
-    "2010": 1126.5,
-    "2011": 6746.24,
-    "2012": 255.0,
-    "2013": 340.0,
-    "2014": 15735.83,
-    "2015": 9898.75,
-    "2016": 261.8,
-    "2017": 255.0,
-    "2018": 255.0,
-    "2019": 10767.25,
-    "2020": 8205.25,
-    "2021": 605.0,
-    "2022": 605.0,
-    "2023": 2844.25,
-    "2024": 870.0,
-    "2025": 1040.0,
-    "2026": 3786.0
-   },
-   "top_committees": [
-    {
-     "name": "Barry Laiche",
-     "party": "REP",
-     "filer": "2865",
-     "amount": 15764.0
-    },
-    {
-     "name": "Douglas Andrew Anderson",
-     "party": "DEM",
-     "filer": "1555",
-     "amount": 5965.25
-    },
-    {
-     "name": "Kerry L. Spruill",
-     "party": "DEM",
-     "filer": "1322",
-     "amount": 5589.5
-    },
-    {
-     "name": "Daryl A. Deshotel",
-     "party": "REP",
-     "filer": "4449",
-     "amount": 5088.25
-    },
-    {
-     "name": "Andrea Ducote Aymond",
-     "party": "DEM",
-     "filer": "2905",
-     "amount": 3679.58
     }
    ]
   },
@@ -3224,17 +3225,17 @@
    "bands": [
     "FM"
    ],
-   "spend": 52913.73,
-   "rows": 44,
+   "spend": 56213.73,
+   "rows": 46,
    "committees": 12,
-   "avg_buy": 1202.58,
+   "avg_buy": 1222.04,
    "by_year": {
     "2014": 4918.23,
     "2015": 7323.2,
     "2019": 21714.3,
     "2020": 13113.0,
     "2022": 4945.0,
-    "2026": 900.0
+    "2026": 4200.0
    },
    "top_committees": [
     {
@@ -4267,39 +4268,39 @@
    ]
   }
  ],
- "classified_spend": 11192494.14,
+ "classified_spend": 11229710.44,
  "unclassified_tail": {
-  "amount": 2047268.65,
+  "amount": 2061176.43,
   "stations": 254,
   "note": "identifiable as radio by an explicit band marker, but not in the verified station reference — a long tail of small stations, the largest about $55K"
  },
  "categories": [
   {
    "category": "Black-audience",
-   "spend": 3831343.53,
+   "spend": 3849505.53,
    "stations": 19,
-   "rows": 2242,
-   "committees": 393,
-   "avg_buy": 1708.9,
-   "share": 0.2894
+   "rows": 2250,
+   "committees": 394,
+   "avg_buy": 1710.89,
+   "share": 0.2896
   },
   {
    "category": "News/Talk",
-   "spend": 3586774.33,
+   "spend": 3592164.13,
    "stations": 11,
-   "rows": 1358,
-   "committees": 304,
-   "avg_buy": 2641.22,
-   "share": 0.2709
+   "rows": 1360,
+   "committees": 306,
+   "avg_buy": 2641.3,
+   "share": 0.2703
   },
   {
    "category": "Country",
-   "spend": 1644418.85,
+   "spend": 1649564.85,
    "stations": 12,
-   "rows": 1312,
-   "committees": 266,
-   "avg_buy": 1253.37,
-   "share": 0.1242
+   "rows": 1318,
+   "committees": 268,
+   "avg_buy": 1251.57,
+   "share": 0.1241
   },
   {
    "category": "Pop / AC",
@@ -4308,34 +4309,34 @@
    "rows": 387,
    "committees": 122,
    "avg_buy": 1981.14,
-   "share": 0.0579
+   "share": 0.0577
   },
   {
    "category": "Classic rock & hits",
-   "spend": 498599.46,
+   "spend": 503544.46,
    "stations": 8,
-   "rows": 449,
-   "committees": 138,
-   "avg_buy": 1110.47,
-   "share": 0.0377
+   "rows": 456,
+   "committees": 139,
+   "avg_buy": 1104.26,
+   "share": 0.0379
   },
   {
    "category": "Cajun / Americana",
-   "spend": 378041.34,
+   "spend": 381389.34,
    "stations": 3,
-   "rows": 767,
+   "rows": 768,
    "committees": 147,
-   "avg_buy": 492.88,
-   "share": 0.0286
+   "avg_buy": 496.6,
+   "share": 0.0287
   },
   {
    "category": "Christian",
-   "spend": 272797.86,
+   "spend": 273023.36,
    "stations": 1,
-   "rows": 406,
-   "committees": 160,
-   "avg_buy": 671.92,
-   "share": 0.0206
+   "rows": 407,
+   "committees": 161,
+   "avg_buy": 670.82,
+   "share": 0.0205
   },
   {
    "category": "Sports",
@@ -4357,12 +4358,12 @@
   },
   {
    "category": "Unclassified (long tail)",
-   "spend": 2047268.65,
+   "spend": 2061176.43,
    "stations": 254,
    "rows": 0,
    "committees": 0,
    "avg_buy": 0,
-   "share": 0.1546
+   "share": 0.1551
   }
  ],
  "owners": [
@@ -4370,49 +4371,49 @@
    "owner": "iHeartMedia",
    "spend": 3140439.71,
    "stations": 11,
-   "share": 0.2372
+   "share": 0.2363
   },
   {
    "owner": "Local",
-   "spend": 2252095.92,
+   "spend": 2266334.92,
    "stations": 23,
-   "share": 0.1701
+   "share": 0.1705
   },
   {
    "owner": "Audacy",
-   "spend": 1942340.49,
+   "spend": 1947730.29,
    "stations": 4,
-   "share": 0.1467
+   "share": 0.1465
   },
   {
    "owner": "Townsquare Media",
    "spend": 1941637.69,
    "stations": 13,
-   "share": 0.1467
+   "share": 0.1461
   },
   {
    "owner": "Cumulus Media",
-   "spend": 1051248.99,
+   "spend": 1068610.99,
    "stations": 6,
-   "share": 0.0794
+   "share": 0.0804
   },
   {
    "owner": "Agape Broadcasters",
-   "spend": 272797.86,
+   "spend": 273023.36,
    "stations": 1,
-   "share": 0.0206
+   "share": 0.0205
   },
   {
    "owner": "Delta Media",
    "spend": 227450.02,
    "stations": 2,
-   "share": 0.0172
+   "share": 0.0171
   },
   {
    "owner": "Holladay / The Radio People",
    "spend": 219281.79,
    "stations": 4,
-   "share": 0.0166
+   "share": 0.0165
   },
   {
    "owner": "Guaranty Broadcasting",
@@ -7336,57 +7337,57 @@
     2024,
     2026
    ],
-   "total": 646252.44,
+   "total": 697376.52,
    "categories": [
     {
      "category": "News/Talk",
-     "spend": 244088.34,
-     "share": 0.3777
+     "spend": 249478.14,
+     "share": 0.3577
     },
     {
      "category": "Black-audience",
-     "spend": 183020.65,
-     "share": 0.2832
+     "spend": 201182.65,
+     "share": 0.2885
     },
     {
      "category": "Unclassified (long tail)",
-     "spend": 111704.1,
-     "share": 0.1728
+     "spend": 125611.88,
+     "share": 0.1801
     },
     {
      "category": "Country",
-     "spend": 43942.16,
-     "share": 0.068
+     "spend": 49088.16,
+     "share": 0.0704
     },
     {
      "category": "Classic rock & hits",
-     "spend": 19642.67,
-     "share": 0.0304
+     "spend": 24587.67,
+     "share": 0.0353
     },
     {
      "category": "Cajun / Americana",
-     "spend": 18559.44,
-     "share": 0.0287
+     "spend": 21907.44,
+     "share": 0.0314
     },
     {
      "category": "Pop / AC",
      "spend": 12581.55,
-     "share": 0.0195
+     "share": 0.018
     },
     {
      "category": "Sports",
      "spend": 7387.67,
-     "share": 0.0114
+     "share": 0.0106
     },
     {
      "category": "Christian",
-     "spend": 4275.86,
-     "share": 0.0066
+     "spend": 4501.36,
+     "share": 0.0065
     },
     {
      "category": "Spanish",
      "spend": 1050.0,
-     "share": 0.0016
+     "share": 0.0015
     }
    ],
    "top_buyers": [
@@ -7451,6 +7452,19 @@
       {
        "category": "Black-audience",
        "amount": 37490.0
+      }
+     ]
+    },
+    {
+     "name": "Hillar Moore",
+     "party": "DEM",
+     "filer": "1287",
+     "amount": 30142.0,
+     "stations": 3,
+     "mix": [
+      {
+       "category": "Black-audience",
+       "amount": 30142.0
       }
      ]
     },
@@ -7591,19 +7605,6 @@
      ]
     },
     {
-     "name": "Hillar Moore",
-     "party": "DEM",
-     "filer": "1287",
-     "amount": 12780.0,
-     "stations": 3,
-     "mix": [
-      {
-       "category": "Black-audience",
-       "amount": 12780.0
-      }
-     ]
-    },
-    {
      "name": "Foundation PAC",
      "party": "OTH",
      "filer": "6399",
@@ -7620,14 +7621,14 @@
   }
  ],
  "caveats": {
-  "classified_share": 0.8454,
+  "classified_share": 0.8449,
   "unclassified_station_shaped": {
-   "amount": 2047268.65,
+   "amount": 2061176.43,
    "calls": 254,
    "note": "in the total and shown as its own bucket, but absent from the format breakdown"
   },
   "name_collisions_rejected": {
-   "amount": 9220913.26,
+   "amount": 9262033.48,
    "examples": [
     "WORD",
     "WEST",
@@ -7644,7 +7645,7 @@
   },
   "tv_sister_radio_rows": {
    "KTAL": 22235.6,
-   "WWL": 1520591.39
+   "WWL": 1525981.19
   },
   "party_corrections": {
    "applied": {

@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1509660,
+ "rows_scanned": 1515661,
  "data_through": "2026-12-02",
  "years_covered": [
   2000,
@@ -10,7 +10,7 @@
  "years_missing": [
   2008
  ],
- "total_spend": 121690215.18,
+ "total_spend": 122402933.86,
  "pace": {
   "weeks": [
    -104,
@@ -788,14 +788,14 @@
      1320490.25,
      1512696.75,
      1602235.87,
-     1762999.87,
-     1817453.87,
-     1881335.07,
-     1881335.07,
-     1885614.82,
-     1885614.82,
-     1885614.82,
-     1885614.82
+     1984168.1,
+     2233030.55,
+     2582608.5,
+     2590219.75,
+     2598333.5,
+     2598333.5,
+     2598333.5,
+     2598333.5
     ]
    }
   ],
@@ -804,8 +804,8 @@
  "recent_buyers": {
   "since": "2025-12-03",
   "through": "2026-12-02",
-  "total": 1764372.82,
-  "committees": 35,
+  "total": 2477091.5,
+  "committees": 38,
   "top": [
    {
     "name": "FIRST PRINCIPLES PAC",
@@ -822,6 +822,13 @@
     "last_buy": "2026-05-15"
    },
    {
+    "name": "Hillar Moore",
+    "party": "DEM",
+    "filer": "1287",
+    "amount": 265258.0,
+    "last_buy": "2026-10-22"
+   },
+   {
     "name": "JUSTICE PAC",
     "party": "OTH",
     "filer": "6596",
@@ -829,11 +836,11 @@
     "last_buy": "2026-10-22"
    },
    {
-    "name": "Hillar Moore",
-    "party": "DEM",
-    "filer": "1287",
-    "amount": 119888.0,
-    "last_buy": "2026-10-08"
+    "name": "Michael Jay Marsiglia",
+    "party": "OTH",
+    "filer": "6897",
+    "amount": 122175.6,
+    "last_buy": "2026-10-29"
    },
    {
     "name": "John F. Young, Jr.",
@@ -843,53 +850,46 @@
     "last_buy": "2026-06-26"
    },
    {
-    "name": "M. Thomas (\"Tom\") Arceneaux",
-    "party": "REP",
-    "filer": "5573",
-    "amount": 68728.75,
-    "last_buy": "2026-09-16"
-   },
-   {
-    "name": "Anh Joseph Cao",
-    "party": "OTH",
-    "filer": "2081",
-    "amount": 51175.0,
-    "last_buy": "2026-06-15"
-   },
-   {
-    "name": "SHERYL HOWARD",
-    "party": "DEM",
-    "filer": "6712",
-    "amount": 46733.0,
-    "last_buy": "2026-05-08"
-   },
-   {
-    "name": "William H. Burris",
-    "party": "REP",
-    "filer": "4096",
-    "amount": 40338.0,
-    "last_buy": "2026-05-08"
-   },
-   {
     "name": "Michele Moore Echols",
     "party": "OTH",
     "filer": "6878",
-    "amount": 35655.0,
-    "last_buy": "2026-10-02"
+    "amount": 106840.0,
+    "last_buy": "2026-10-16"
    },
    {
-    "name": "Protect St. Tammany's Future",
-    "party": "OTH",
-    "filer": "7607",
-    "amount": 34100.0,
-    "last_buy": "2026-10-13"
+    "name": "M. Thomas (\"Tom\") Arceneaux",
+    "party": "REP",
+    "filer": "5573",
+    "amount": 100175.45,
+    "last_buy": "2026-11-02"
    },
    {
-    "name": "Michael Jay Marsiglia",
+    "name": "SAL BROCATO",
     "party": "OTH",
-    "filer": "6897",
-    "amount": 33668.5,
-    "last_buy": "2026-10-01"
+    "filer": "7263",
+    "amount": 97360.25,
+    "last_buy": "2026-11-03"
+   },
+   {
+    "name": "Marko Marjanovic",
+    "party": "OTH",
+    "filer": "7515",
+    "amount": 84545.0,
+    "last_buy": "2026-10-26"
+   },
+   {
+    "name": "Three Rivers PAC",
+    "party": "OTH",
+    "filer": "4565",
+    "amount": 79054.25,
+    "last_buy": "2026-10-30"
+   },
+   {
+    "name": "Cameron M. Mary",
+    "party": "OTH",
+    "filer": "7532",
+    "amount": 64462.5,
+    "last_buy": "2026-10-30"
    }
   ]
  },
@@ -901,9 +901,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Tegna · Nexstar",
    "owner_group": "nexstar",
-   "spend": 15422072.63,
-   "rows": 1281,
-   "committees": 292,
+   "spend": 15596606.98,
+   "rows": 1303,
+   "committees": 294,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -932,7 +932,7 @@
     "2023": 1477098.58,
     "2024": 119047.85,
     "2025": 378989.52,
-    "2026": 292086.59
+    "2026": 466620.94
    },
    "top_committees": [
     {
@@ -1016,8 +1016,8 @@
    "dma_rank_2024_25": 95,
    "owner": "Gray Media",
    "owner_group": "gray",
-   "spend": 13178491.15,
-   "rows": 662,
+   "spend": 13247996.15,
+   "rows": 664,
    "committees": 164,
    "first_year": 2000,
    "last_year": 2026,
@@ -1044,7 +1044,7 @@
     "2023": 1638820.93,
     "2024": 330848.26,
     "2025": 91904.0,
-    "2026": 216058.25
+    "2026": 285563.25
    },
    "top_committees": [
     {
@@ -1128,9 +1128,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Gray Media",
    "owner_group": "gray",
-   "spend": 11816235.14,
-   "rows": 995,
-   "committees": 247,
+   "spend": 11974633.14,
+   "rows": 1015,
+   "committees": 249,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -1158,7 +1158,7 @@
     "2023": 2179550.41,
     "2024": 169350.59,
     "2025": 316818.43,
-    "2026": 441716.58
+    "2026": 600114.58
    },
    "top_committees": [
     {
@@ -1242,9 +1242,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Hearst Television",
    "owner_group": "hearst",
-   "spend": 10217274.82,
-   "rows": 1108,
-   "committees": 282,
+   "spend": 10368595.7,
+   "rows": 1126,
+   "committees": 284,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -1272,7 +1272,7 @@
     "2023": 1652153.79,
     "2024": 144480.25,
     "2025": 313772.47,
-    "2026": 330573.87
+    "2026": 481894.75
    },
    "top_committees": [
     {
@@ -1356,9 +1356,9 @@
    "dma_rank_2024_25": 124,
    "owner": "Nexstar Media",
    "owner_group": "nexstar",
-   "spend": 9614847.93,
-   "rows": 665,
-   "committees": 136,
+   "spend": 9623180.43,
+   "rows": 668,
+   "committees": 137,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -1384,7 +1384,7 @@
     "2023": 1274819.05,
     "2024": 82700.0,
     "2025": 70125.0,
-    "2026": 18232.5
+    "2026": 26565.0
    },
    "top_committees": [
     {
@@ -1468,8 +1468,8 @@
    "dma_rank_2024_25": 95,
    "owner": "Louisiana Television Broadcasting",
    "owner_group": "local",
-   "spend": 8856993.82,
-   "rows": 683,
+   "spend": 8904768.82,
+   "rows": 685,
    "committees": 167,
    "first_year": 2000,
    "last_year": 2026,
@@ -1497,7 +1497,7 @@
     "2023": 1250550.55,
     "2024": 262906.05,
     "2025": 88678.75,
-    "2026": 140977.25
+    "2026": 188752.25
    },
    "top_committees": [
     {
@@ -1693,9 +1693,9 @@
    "dma_rank_2024_25": 91,
    "owner": "KTBS, LLC",
    "owner_group": "local",
-   "spend": 6613773.6,
-   "rows": 586,
-   "committees": 138,
+   "spend": 6621818.6,
+   "rows": 589,
+   "committees": 139,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -1720,7 +1720,7 @@
     "2023": 895446.51,
     "2024": 9578.0,
     "2025": 5687.1,
-    "2026": 87594.45
+    "2026": 95639.45
    },
    "top_committees": [
     {
@@ -1804,9 +1804,9 @@
    "dma_rank_2024_25": 91,
    "owner": "Gray Media",
    "owner_group": "gray",
-   "spend": 6058604.82,
-   "rows": 452,
-   "committees": 113,
+   "spend": 6083832.02,
+   "rows": 455,
+   "committees": 114,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -1831,7 +1831,7 @@
     "2023": 520070.76,
     "2024": 2760.0,
     "2025": 13000.0,
-    "2026": 22250.0
+    "2026": 47477.2
    },
    "top_committees": [
     {
@@ -2140,8 +2140,8 @@
    "dma_rank_2024_25": 142,
    "owner": "Gray Media",
    "owner_group": "gray",
-   "spend": 5265450.65,
-   "rows": 508,
+   "spend": 5274970.65,
+   "rows": 511,
    "committees": 97,
    "first_year": 2000,
    "last_year": 2026,
@@ -2166,7 +2166,7 @@
     "2021": 5882.0,
     "2023": 874548.25,
     "2024": 6630.0,
-    "2026": 16769.0
+    "2026": 26289.0
    },
    "top_committees": [
     {
@@ -2250,9 +2250,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Nexstar Media",
    "owner_group": "nexstar",
-   "spend": 2649144.6,
-   "rows": 850,
-   "committees": 204,
+   "spend": 2662068.85,
+   "rows": 852,
+   "committees": 205,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -2280,7 +2280,7 @@
     "2023": 301683.13,
     "2024": 55282.49,
     "2025": 14878.0,
-    "2026": 53795.08
+    "2026": 66719.33
    },
    "top_committees": [
     {
@@ -2364,8 +2364,8 @@
    "dma_rank_2024_25": 91,
    "owner": "Nexstar Media",
    "owner_group": "nexstar",
-   "spend": 2615236.06,
-   "rows": 332,
+   "spend": 2622688.06,
+   "rows": 335,
    "committees": 64,
    "first_year": 2000,
    "last_year": 2026,
@@ -2388,7 +2388,7 @@
     "2023": 291110.5,
     "2024": 1999.71,
     "2025": 1700.0,
-    "2026": 29707.25
+    "2026": 37159.25
    },
    "top_committees": [
     {
@@ -2472,8 +2472,8 @@
    "dma_rank_2024_25": 142,
    "owner": "Mission Bcstg · op. Nexstar",
    "owner_group": "nexstar",
-   "spend": 1691120.43,
-   "rows": 378,
+   "spend": 1695258.43,
+   "rows": 381,
    "committees": 72,
    "first_year": 2000,
    "last_year": 2026,
@@ -2495,7 +2495,7 @@
     "2019": 353717.86,
     "2020": 34334.25,
     "2023": 157382.21,
-    "2026": 8912.5
+    "2026": 13050.5
    },
    "top_committees": [
     {
@@ -2579,8 +2579,8 @@
    "dma_rank_2024_25": 95,
    "owner": "White Knight Bcstg · op. Nexstar",
    "owner_group": "nexstar",
-   "spend": 1602947.07,
-   "rows": 357,
+   "spend": 1613697.07,
+   "rows": 359,
    "committees": 76,
    "first_year": 2000,
    "last_year": 2026,
@@ -2604,7 +2604,7 @@
     "2023": 169300.0,
     "2024": 49357.3,
     "2025": 7125.0,
-    "2026": 18786.0
+    "2026": 29536.0
    },
    "top_committees": [
     {
@@ -2688,8 +2688,8 @@
    "dma_rank_2024_25": 95,
    "owner": "Nexstar Media",
    "owner_group": "nexstar",
-   "spend": 1170170.65,
-   "rows": 296,
+   "spend": 1184340.65,
+   "rows": 298,
    "committees": 63,
    "first_year": 2000,
    "last_year": 2026,
@@ -2711,7 +2711,7 @@
     "2023": 173200.0,
     "2024": 30300.5,
     "2025": 8075.0,
-    "2026": 30032.0
+    "2026": 44202.0
    },
    "top_committees": [
     {
@@ -3016,8 +3016,8 @@
    "dma_rank_2024_25": 91,
    "owner": "Mission Bcstg · op. Nexstar",
    "owner_group": "nexstar",
-   "spend": 748797.14,
-   "rows": 206,
+   "spend": 752239.64,
+   "rows": 207,
    "committees": 48,
    "first_year": 2003,
    "last_year": 2026,
@@ -3035,7 +3035,7 @@
     "2019": 163962.39,
     "2020": 17087.5,
     "2023": 62363.5,
-    "2026": 5431.5
+    "2026": 8874.0
    },
    "top_committees": [
     {
@@ -3119,8 +3119,8 @@
    "dma_rank_2024_25": 142,
    "owner": "Nexstar Media",
    "owner_group": "nexstar",
-   "spend": 601423.66,
-   "rows": 272,
+   "spend": 605233.66,
+   "rows": 275,
    "committees": 52,
    "first_year": 2002,
    "last_year": 2026,
@@ -3142,7 +3142,7 @@
     "2020": 32160.0,
     "2023": 98540.75,
     "2025": 500.0,
-    "2026": 2280.0
+    "2026": 6090.0
    },
    "top_committees": [
     {
@@ -3644,9 +3644,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Tegna · Nexstar",
    "owner_group": "nexstar",
-   "spend": 258363.93,
-   "rows": 208,
-   "committees": 78,
+   "spend": 258567.93,
+   "rows": 209,
+   "committees": 79,
    "first_year": 2003,
    "last_year": 2026,
    "by_year": {
@@ -3668,7 +3668,7 @@
     "2022": 3987.75,
     "2023": 45745.0,
     "2025": 2499.0,
-    "2026": 2359.25
+    "2026": 2563.25
    },
    "top_committees": [
     {
@@ -4052,8 +4052,8 @@
    "dma_rank_2024_25": 95,
    "owner": "Nexstar Media",
    "owner_group": "nexstar",
-   "spend": 27486.6,
-   "rows": 21,
+   "spend": 30656.6,
+   "rows": 23,
    "committees": 7,
    "first_year": 2012,
    "last_year": 2026,
@@ -4063,7 +4063,7 @@
     "2019": 896.75,
     "2020": 1490.0,
     "2022": 314.5,
-    "2026": 5245.0
+    "2026": 8415.0
    },
    "top_committees": [
     {
@@ -4079,16 +4079,16 @@
      "amount": 4292.0
     },
     {
+     "name": "Hillar Moore",
+     "party": "DEM",
+     "filer": "1287",
+     "amount": 4123.0
+    },
+    {
      "name": "Louisiana for Personal Freedoms, Inc.",
      "party": "OTH",
      "filer": "5415",
      "amount": 1490.0
-    },
-    {
-     "name": "Hillar Moore",
-     "party": "DEM",
-     "filer": "1287",
-     "amount": 953.0
     },
     {
      "name": "John Bel Edwards",
@@ -4115,83 +4115,83 @@
   {
    "name": "New Orleans",
    "rank": 50,
-   "spend": 40796573.2,
+   "spend": 41293954.68,
    "stations": 7,
-   "share": 0.3352
+   "share": 0.3374
   },
   {
    "name": "Baton Rouge",
    "rank": 95,
-   "spend": 24836089.29,
+   "spend": 24981459.29,
    "stations": 5,
    "share": 0.2041
   },
   {
    "name": "Lafayette",
    "rank": 124,
-   "spend": 18887810.23,
+   "spend": 18896142.73,
    "stations": 4,
-   "share": 0.1552
+   "share": 0.1544
   },
   {
    "name": "Shreveport",
    "rank": 91,
-   "spend": 16197291.04,
+   "spend": 16241457.74,
    "stations": 5,
-   "share": 0.1331
+   "share": 0.1327
   },
   {
    "name": "Monroe–El Dorado",
    "rank": 142,
-   "spend": 7557994.74,
+   "spend": 7575462.74,
    "stations": 3,
-   "share": 0.0621
+   "share": 0.0619
   },
   {
    "name": "Lake Charles",
    "rank": 177,
    "spend": 6766348.84,
    "stations": 3,
-   "share": 0.0556
+   "share": 0.0553
   },
   {
    "name": "Alexandria",
    "rank": 183,
    "spend": 6648107.84,
    "stations": 3,
-   "share": 0.0546
+   "share": 0.0543
   }
  ],
  "owners": [
   {
    "group": "gray",
-   "spend": 57880973.37,
+   "spend": 58143623.57,
    "stations": 10,
-   "share": 0.4756
+   "share": 0.475
   },
   {
    "group": "nexstar",
-   "spend": 37037764.81,
+   "spend": 37280692.41,
    "stations": 13,
-   "share": 0.3044
+   "share": 0.3046
   },
   {
    "group": "local",
-   "spend": 15631646.84,
+   "spend": 15687466.84,
    "stations": 3,
-   "share": 0.1285
+   "share": 0.1282
   },
   {
    "group": "hearst",
-   "spend": 10217274.82,
+   "spend": 10368595.7,
    "stations": 1,
-   "share": 0.084
+   "share": 0.0847
   },
   {
    "group": "other",
    "spend": 922555.34,
    "stations": 3,
-   "share": 0.0076
+   "share": 0.0075
   }
  ],
  "top_buyers": [
@@ -4372,11 +4372,11 @@
    "KTAL": 22765.6,
    "WBRZ": 500.0,
    "WGNO": 2000.0,
-   "WWL-TV": 1546029.74
+   "WWL-TV": 1551419.54
   },
   "ambiguous_bare_call": {
    "KTAL": 868480.93,
-   "WWL-TV": 4417799.81
+   "WWL-TV": 4470088.41
   },
   "combined_buys": {
    "amount": 318379.57,
