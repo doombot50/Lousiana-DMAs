@@ -2,7 +2,7 @@
  "generated": "2026-12-04",
  "data_through": "2026-12-02",
  "cycle_from": 2023,
- "documents_read": 7811,
+ "documents_read": 7836,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -6595,6 +6595,95 @@
    }
   },
   {
+   "key": "FLEXPOINTMEDIA",
+   "name": "FlexPoint Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 60,
+    "priced": 28,
+    "usd": 78080,
+    "stations": [
+     "003478",
+     "KALB",
+     "KARD",
+     "KLAX",
+     "KLFY",
+     "KMSS",
+     "KNOE",
+     "KPLC",
+     "KPXJ",
+     "KSLA",
+     "KTAL",
+     "KTBS",
+     "KTVE",
+     "KXKS",
+     "WNOL",
+     "WNTZ"
+    ],
+    "clients": [
+     "Firment for Congress",
+     "Michael Gabriel Firment/Congress/LA/Rep",
+     "Americans for Open Government",
+     "Strong ND Fund",
+     "Order Brand",
+     "AFC Victory Fund",
+     "Fimentfor Congress"
+    ],
+    "first": "2026-02-24",
+    "last": "2026-12-04",
+    "away": {
+     "docs": 55,
+     "usd": 3322946,
+     "clients": [
+      "Texas PAC",
+      "Californians For Voter",
+      "FRAPS gos ae Site Mandel by dave taller",
+      "SOriginal Date 7 Revision",
+      "Firaiteds Sy fNameSure handel by doyeetille",
+      "FlowPont Meds Lae Sure hounded byd Joyeetillerr"
+     ]
+    }
+   },
+   "paid": {
+    "total": 7756209,
+    "media": 3388477,
+    "rows": 39,
+    "media_cycle": 0,
+    "cycle": 0,
+    "years": {
+     "2019": 7756209
+    },
+    "committees": 3,
+    "top": [
+     {
+      "f": "4383",
+      "n": "Edward L. Rispone",
+      "p": "REP",
+      "usd": 7640459,
+      "cycle": 0
+     },
+     {
+      "f": "4927",
+      "n": "Republican State Leadership Committee - Louisiana",
+      "p": "OTH",
+      "usd": 97012,
+      "cycle": 0
+     },
+     {
+      "f": "993",
+      "n": "Republican Party of Louisiana",
+      "p": "REP",
+      "usd": 18739,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "FLEXPOINT MEDIA INC",
+     "FLEXPOINT MEDIA INC."
+    ]
+   }
+  },
+  {
    "key": "GAGLIANO",
    "name": "Gagliano Group, The",
    "found_by": "political file",
@@ -7183,94 +7272,6 @@
    }
   },
   {
-   "key": "FLEXPOINTMEDIA",
-   "name": "FlexPoint Media",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 52,
-    "priced": 22,
-    "usd": 57430,
-    "stations": [
-     "003478",
-     "KALB",
-     "KARD",
-     "KLAX",
-     "KLFY",
-     "KMSS",
-     "KNOE",
-     "KPLC",
-     "KPXJ",
-     "KSLA",
-     "KTAL",
-     "KTBS",
-     "KTVE",
-     "KXKS",
-     "WNOL",
-     "WNTZ"
-    ],
-    "clients": [
-     "Firment for Congress",
-     "Michael Gabriel Firment/Congress/LA/Rep",
-     "Americans for Open Government",
-     "Strong ND Fund",
-     "AFC Victory Fund",
-     "Fimentfor Congress"
-    ],
-    "first": "2026-02-24",
-    "last": "2026-11-25",
-    "away": {
-     "docs": 55,
-     "usd": 3322946,
-     "clients": [
-      "Texas PAC",
-      "Californians For Voter",
-      "FRAPS gos ae Site Mandel by dave taller",
-      "SOriginal Date 7 Revision",
-      "Firaiteds Sy fNameSure handel by doyeetille",
-      "FlowPont Meds Lae Sure hounded byd Joyeetillerr"
-     ]
-    }
-   },
-   "paid": {
-    "total": 7756209,
-    "media": 3388477,
-    "rows": 39,
-    "media_cycle": 0,
-    "cycle": 0,
-    "years": {
-     "2019": 7756209
-    },
-    "committees": 3,
-    "top": [
-     {
-      "f": "4383",
-      "n": "Edward L. Rispone",
-      "p": "REP",
-      "usd": 7640459,
-      "cycle": 0
-     },
-     {
-      "f": "4927",
-      "n": "Republican State Leadership Committee - Louisiana",
-      "p": "OTH",
-      "usd": 97012,
-      "cycle": 0
-     },
-     {
-      "f": "993",
-      "n": "Republican Party of Louisiana",
-      "p": "REP",
-      "usd": 18739,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "FLEXPOINT MEDIA INC",
-     "FLEXPOINT MEDIA INC."
-    ]
-   }
-  },
-  {
    "key": "SALESREGION",
    "name": "Sales Region",
    "found_by": "political file",
@@ -7454,11 +7455,11 @@
     }
    },
    "paid": {
-    "total": 11190255,
+    "total": 11200857,
     "media": 520984,
-    "rows": 1426,
+    "rows": 1427,
     "media_cycle": 0,
-    "cycle": 1594016,
+    "cycle": 1604618,
     "years": {
      "2002": 18826,
      "2003": 305589,
@@ -7483,9 +7484,9 @@
      "2023": 737526,
      "2024": 235935,
      "2025": 60290,
-     "2026": 560266
+     "2026": 570867
     },
-    "committees": 154,
+    "committees": 155,
     "top": [
      {
       "f": "3700",
@@ -63957,6 +63958,19 @@
     }
    }
   ],
+  "8043": [
+   {
+    "k": "OURSOBEYCHOK",
+    "n": "Ourso Beychok",
+    "usd": 10601,
+    "cycle": 10601,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 10601
+    }
+   }
+  ],
   "8053": [
    {
     "k": "ANGIESANDERSAD",
@@ -73557,6 +73571,10 @@
   ],
   "8036": [
    "Tucker Sharer",
+   "OTH"
+  ],
+  "8043": [
+   "TRENEISHA JACKSON HILL",
    "OTH"
   ],
   "8053": [

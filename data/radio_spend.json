@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-04",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1515661,
+ "rows_scanned": 1515914,
  "data_through": "2026-12-02",
  "years_covered": [
   2000,
@@ -10,7 +10,7 @@
  "years_missing": [
   2008
  ],
- "total_spend": 13290886.87,
+ "total_spend": 13291386.87,
  "gov_year_share": 0.5422,
  "by_year": {
   "2000": 27912.25,
@@ -38,7 +38,7 @@
   "2023": 924539.54,
   "2024": 148725.88,
   "2025": 218989.49,
-  "2026": 204049.27
+  "2026": 204549.27
  },
  "stations": [
   {
@@ -2037,10 +2037,10 @@
     "AM",
     "FM"
    ],
-   "spend": 98463.29,
-   "rows": 401,
+   "spend": 98963.29,
+   "rows": 402,
    "committees": 62,
-   "avg_buy": 245.54,
+   "avg_buy": 246.18,
    "by_year": {
     "2003": 2558.15,
     "2004": 432.5,
@@ -2063,7 +2063,7 @@
     "2023": 4672.7,
     "2024": 1642.25,
     "2025": 1510.0,
-    "2026": 2178.0
+    "2026": 2678.0
    },
    "top_committees": [
     {
@@ -4268,7 +4268,7 @@
    ]
   }
  ],
- "classified_spend": 11229710.44,
+ "classified_spend": 11230210.44,
  "unclassified_tail": {
   "amount": 2061176.43,
   "stations": 254,
@@ -4322,11 +4322,11 @@
   },
   {
    "category": "Cajun / Americana",
-   "spend": 381389.34,
+   "spend": 381889.34,
    "stations": 3,
-   "rows": 768,
+   "rows": 769,
    "committees": 147,
-   "avg_buy": 496.6,
+   "avg_buy": 496.61,
    "share": 0.0287
   },
   {
@@ -4375,7 +4375,7 @@
   },
   {
    "owner": "Local",
-   "spend": 2266334.92,
+   "spend": 2266834.92,
    "stations": 23,
    "share": 0.1705
   },
@@ -7337,37 +7337,37 @@
     2024,
     2026
    ],
-   "total": 697376.52,
+   "total": 697876.52,
    "categories": [
     {
      "category": "News/Talk",
      "spend": 249478.14,
-     "share": 0.3577
+     "share": 0.3575
     },
     {
      "category": "Black-audience",
      "spend": 201182.65,
-     "share": 0.2885
+     "share": 0.2883
     },
     {
      "category": "Unclassified (long tail)",
      "spend": 125611.88,
-     "share": 0.1801
+     "share": 0.18
     },
     {
      "category": "Country",
      "spend": 49088.16,
-     "share": 0.0704
+     "share": 0.0703
     },
     {
      "category": "Classic rock & hits",
      "spend": 24587.67,
-     "share": 0.0353
+     "share": 0.0352
     },
     {
      "category": "Cajun / Americana",
-     "spend": 21907.44,
-     "share": 0.0314
+     "spend": 22407.44,
+     "share": 0.0321
     },
     {
      "category": "Pop / AC",
