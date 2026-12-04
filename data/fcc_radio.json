@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "radio",
- "scraped": "2026-12-03T22:22:00Z",
+ "scraped": "2026-12-04T11:46:06Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "34377",
    "root_folder": "f0ae9f95-558c-277a-75dd-b2e28ffe51cb",
    "profile": "am-profile/wwl",
-   "scraped_at": "2026-12-03T22:18:15Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2017": "38eb5549-6323-1e6d-bd47-90c80751145c",
     "2018": "73751ad0-9e0e-9d04-16a4-de57a6bc586f",
@@ -984,7 +984,7 @@
    "facility_id": "60707",
    "root_folder": "49864aa4-4269-2f4d-cc27-6bb284bcc2cf",
    "profile": "am-profile/wyld",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "a465475b-29e4-fdd5-d1fc-706f085f0b17",
     "2015": "f67a1ebc-567e-38cb-d239-d19973103ed6",
@@ -1234,7 +1234,7 @@
    "facility_id": "54890",
    "root_folder": "2c634176-7d25-f7b9-6f93-1df6083e7736",
    "profile": "fm-profile/wrno-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "cbf5076c-a386-a661-007f-04219e8a41df",
     "2015": "0b768790-1e57-e958-6b83-ff3eed4ee6c7",
@@ -2799,7 +2799,7 @@
    "facility_id": "11915",
    "root_folder": "593affec-3748-8fab-612a-c0f829ef734c",
    "profile": "fm-profile/wque-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "098af428-b143-6a5d-9c60-c113cd91f997",
     "2015": "5db0f113-dec9-2dcc-b051-38b24f52574e",
@@ -3075,7 +3075,7 @@
    "facility_id": "12682",
    "root_folder": "5f817903-4735-2b57-e988-4aac3edae047",
    "profile": "am-profile/kpel",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "d022ecb2-8215-4bf2-e3c8-fbc7b8d42d2a",
     "2015": "dbed64b7-5bca-073d-7315-b6c9685b394c",
@@ -3177,7 +3177,7 @@
    "facility_id": "4054",
    "root_folder": "7a26cfff-38dd-e41c-8521-21d394e9d42a",
    "profile": "am-profile/wjbo",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "372007e5-244c-e8d6-662f-3d768451f313",
     "2015": "c51a627d-df94-e1b0-d6ad-49b9aa6edb5c",
@@ -6694,7 +6694,7 @@
    "facility_id": "46983",
    "root_folder": "f5c9ed49-1e9e-0987-42e8-1a5f5ac5a2bb",
    "profile": "am-profile/keel",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "30b2b76d-7e1a-c097-c846-5fefcdecfbe8",
     "2015": "c5764378-5b4e-ecae-effc-22ebef86b221",
@@ -6728,6 +6728,7 @@
     "Political Files/2026/Local/James Stewart for Caddo DA": "a375eebd-644f-700c-4eec-6bf93315c2c0",
     "Political Files/2026/Local/Jim Colvin for DA": "6ce53700-f3f6-5364-0079-83683624b4f6",
     "Political Files/2026/Local/John-Paul Young for Mayor": "9d1f4a8a-1cae-d29c-f45d-ba0776d14bb3",
+    "Political Files/2026/Local/Kenneth Coutee Campaign": "ab5fca66-2665-c28b-568e-3e28ed25b050",
     "Political Files/2026/Local/Tammy Phelps Campaign For Mayor": "f0aa035f-673b-8da5-256b-cb3df3a13eb1",
     "Political Files/2026/Local/Tom Arceneaux For Shreveport": "405ade24-e1ab-5a9a-9c96-ffc20d70fb1c",
     "Political Files/2026/Non-Candidate Issue Ads": "89b02614-00a0-0522-2e25-fc22fd2c19da",
@@ -6751,6 +6752,60 @@
     "Political Files/2026/State/JohnAtkinsLA PublicServiceCommissioner": "9a2045f4-13a7-d855-a38a-74324c394088"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "KCouteeCampaign.IOEmail",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:17:57-05:00",
+     "folder_id": "ab5fca66-2665-c28b-568e-3e28ed25b050",
+     "file_id": "76a64ee7-b24c-6bd2-84ff-71d7c7b8eb11",
+     "file_manager_id": "337aa1dd-1724-431d-adb9-bd6a1c9eac4a"
+    },
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "Kenneth Coutee NAB - Candidate Advertisement Agreement Form",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:17:55-05:00",
+     "folder_id": "ab5fca66-2665-c28b-568e-3e28ed25b050",
+     "file_id": "aa57a72f-59a1-89d5-613d-78314d20bab8",
+     "file_manager_id": "927ea660-3476-4569-9ad3-16d584e836d4"
+    },
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "7118765-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:17:54-05:00",
+     "folder_id": "ab5fca66-2665-c28b-568e-3e28ed25b050",
+     "file_id": "aff69a05-17da-3a53-5e7b-f2483634c7fe",
+     "file_manager_id": "5c7dd9f1-2c57-410c-bac2-70de75e2210c"
+    },
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "Kenneth Coutee Campaign Contract #7118765",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:17:54-05:00",
+     "folder_id": "ab5fca66-2665-c28b-568e-3e28ed25b050",
+     "file_id": "c0a2d8e8-4b30-3ba2-4d94-058e410863d2",
+     "file_manager_id": "77be2ee2-f0f9-4ec2-9a8d-6ec9a03d58fd"
+    },
+    {
+     "path": "Political Files/2026/Local/Tom Arceneaux For Shreveport",
+     "name": "6874471-3",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:15:29-05:00",
+     "folder_id": "405ade24-e1ab-5a9a-9c96-ffc20d70fb1c",
+     "file_id": "5d078ce9-616a-b537-4113-dbbf29f9055b",
+     "file_manager_id": "2b079304-711f-427f-8802-771b0f101da2"
+    },
+    {
+     "path": "Political Files/2026/Local/Tom Arceneaux For Shreveport",
+     "name": "7064179-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:14:25-05:00",
+     "folder_id": "405ade24-e1ab-5a9a-9c96-ffc20d70fb1c",
+     "file_id": "ccd04f3b-3cbe-7efe-b9a0-c50b1b472b33",
+     "file_manager_id": "a39e9910-3b6a-4276-b77f-a0887a4a406d"
+    },
     {
      "path": "Political Files/2026/Non-Candidate Issue Ads/Red River United",
      "name": "6940114-2",
@@ -10206,7 +10261,7 @@
    "facility_id": "59289",
    "root_folder": "1e6fcc3d-ed9a-bf5e-91b2-3f32dd2ae950",
    "profile": "fm-profile/kmdl",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "5e1570fe-fd2e-f295-5509-0b88b8bc70ad",
     "2015": "ed2ac383-e7dd-09ac-4cd6-35186fc24118",
@@ -10473,7 +10528,7 @@
    "facility_id": "60867",
    "root_folder": "5e3f76f3-ebf0-46c9-3174-493d08581d07",
    "profile": "fm-profile/kbon",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "196a7c0d-499e-0a54-5268-f676673fe844",
     "2015": "3c348312-8be1-efa7-84a4-425cf95a06c0",
@@ -10548,7 +10603,7 @@
    "facility_id": "15801",
    "root_folder": "b0bb9061-bd56-e7a3-98ee-095d25cd0682",
    "profile": "am-profile/knek",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2018": "e33ba627-70b5-9954-a6b5-d8e600a7ce3e",
     "2019": "7a9e3275-1a3c-1b8a-ed83-0886bc22bba7",
@@ -10669,7 +10724,7 @@
    "facility_id": "40580",
    "root_folder": "ecd6a63b-011f-5420-8b31-735e83a3b188",
    "profile": "fm-profile/kbze",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "54b179fa-b954-65a6-dfd5-aeb779649aa4",
     "2015": "8a94f2f3-fd7f-52dc-0ac1-2ea438eacc2b",
@@ -10697,7 +10752,7 @@
    "facility_id": "12674",
    "root_folder": "ee006e3e-9b24-964f-b807-d0bea6065bf5",
    "profile": "fm-profile/ktdy",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "5fbdf594-6a34-7034-2589-ffa1693107f1",
     "2015": "00641e98-842e-7d89-1e40-9e308dd96432",
@@ -10955,7 +11010,7 @@
    "facility_id": "47402",
    "root_folder": "14503b97-f8d4-f991-37c0-efc8375f3c24",
    "profile": "fm-profile/wynk-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "69afb846-ded3-3464-aadf-49a6cc871703",
     "2015": "979a71b5-fa23-35d3-ad50-cc79cd695969",
@@ -11601,7 +11656,7 @@
    "facility_id": "3422",
    "root_folder": "347f4fbb-08fe-edd2-c560-db492d687aa5",
    "profile": "fm-profile/kzwa",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "1b7370ce-c0ef-9fcf-dc65-69717d1eccb4",
     "2015": "6dc29083-6efd-efa2-365b-913b10db8821",
@@ -11885,7 +11940,7 @@
    "facility_id": "58931",
    "root_folder": "9d092d1f-0b73-92bd-32e4-5f5fbacd7484",
    "profile": "fm-profile/wemx",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2018": "cebd8cbb-fd04-cb0a-2551-c3af18a1e413",
     "2019": "6a09cf47-d5f4-fcaf-e572-dbcbc66087b1",
@@ -12429,7 +12484,7 @@
    "facility_id": "64675",
    "root_folder": "450a2c3e-dfbc-bd60-faf5-7d0a1f67149b",
    "profile": "fm-profile/kqki-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "54919287-f678-6396-3d65-c3da2d0d955d",
     "2015": "26b0b43a-5dfd-77e4-b0fd-7f623b6374a3",
@@ -12654,7 +12709,7 @@
    "facility_id": "1305",
    "root_folder": "6fa5cfa2-ab40-e381-3538-b98d39c742a6",
    "profile": "am-profile/krmd",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "4fee8c9e-bf34-d82c-d632-74a16093889b",
     "2015": "248604ff-473f-425b-7229-629fa64de283",
@@ -12682,7 +12737,7 @@
    "facility_id": "11606",
    "root_folder": "8142b74b-c409-13dc-f779-76f97e6caf31",
    "profile": "am-profile/wxok",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2018": "5d29202a-4fbc-96f5-a0fc-696999dc5d4f",
     "2019": "59326ab7-45e3-0c7c-d9da-d56d0333bd02",
@@ -13172,7 +13227,7 @@
    "facility_id": "52434",
    "root_folder": "8afd8730-3401-83dd-991a-ce99b40a7af4",
    "profile": "fm-profile/wkbu",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2017": "3a78327f-4f94-3ce9-fc58-d582bd8f2219",
     "2018": "59d233af-5873-a280-63d8-eb1cf7f39499",
@@ -13302,7 +13357,7 @@
    "facility_id": "41054",
    "root_folder": "ad29251b-2867-d10e-29d3-94256bcee35a",
    "profile": "am-profile/kfxz",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "a3533337-4ff7-d863-260a-a3ecf945e2b9",
     "2015": "84ec7675-db87-99bc-da8c-9d0114ca0692",
@@ -17016,7 +17071,7 @@
    "facility_id": "8164",
    "root_folder": "8e664d80-3785-0cd4-8b68-b98e1135be50",
    "profile": "fm-profile/klil",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "f48f82ef-91b9-9e87-9581-48a7b1c012df",
     "2015": "6e813e8c-5db2-5844-b484-7ea242f9b801",
@@ -17959,7 +18014,7 @@
    "facility_id": "9750",
    "root_folder": "13657063-875e-7c49-e9d4-d776143fa881",
    "profile": "am-profile/ksyl",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "76107b99-876d-1883-148d-c8acfd1ba8ac",
     "2015": "be8692f0-7fa9-5fd7-aafb-06b07736f70d",
@@ -17993,9 +18048,19 @@
     "Political Files/2026/Non-Candidate Issue Ads/Accountability Project": "d96e9678-f05e-d18f-6969-8f78ec336b85",
     "Political Files/2026/Non-Candidate Issue Ads/Cajun Pac II": "da53225f-9c46-52e8-c2d8-dc9215db6f31",
     "Political Files/2026/Non-Candidate Issue Ads/Louisiana Freedom Fund": "b4636876-c2d2-b606-bf36-349d5c9ea10c",
+    "Political Files/2026/Non-Candidate Issue Ads/Louisiana Republican Party": "da2cf8d1-769b-c8ff-30f8-27bad02b5d40",
     "Political Files/2026/Non-Candidate Issue Ads/Moon Griffon Show": "e1f92147-c106-a3ed-00be-1380da77f738"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Louisiana Republican Party",
+     "name": "Republican party of Louisiana KSYL120326",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T13:55:49-05:00",
+     "folder_id": "da2cf8d1-769b-c8ff-30f8-27bad02b5d40",
+     "file_id": "78103d34-4c8f-b5c3-aceb-c5a9ad72c792",
+     "file_manager_id": "cf5c4733-08d0-4eac-81cd-2307a1de28bc"
+    },
     {
      "path": "Political Files/2026/Federal/US Senate/Jimmie Davis",
      "name": "Jimmie Davis US Senate KSYL",
@@ -18329,7 +18394,7 @@
    "facility_id": "48632",
    "root_folder": "21540095-3d95-735e-2bf9-0ca6b395e375",
    "profile": "fm-profile/kjlo-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "c6ad5ac8-914b-bad7-f990-0fc6196d58bd",
     "2015": "44af8572-964d-2d76-218a-236e6597e13d",
@@ -18516,7 +18581,7 @@
    "facility_id": "36227",
    "root_folder": "a5929b9a-b261-7510-5c54-4412c6fad212",
    "profile": "fm-profile/krrq",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2018": "55e2c0d9-dc72-6da1-df56-0ef6f065014d",
     "2019": "4316a936-f15d-eed3-2168-50708257d0d3",
@@ -18635,7 +18700,7 @@
    "facility_id": "19560",
    "root_folder": "d784ddba-85b6-42f7-7822-8e73af021a9f",
    "profile": "fm-profile/kvki-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "c8570be8-d34b-ba64-2671-bcbd458b723d",
     "2015": "57043981-bd25-68f5-68fd-b4c6ce435acb",
@@ -18662,6 +18727,7 @@
     "Political Files/2026/Local/ArceneauxForShreveport": "135b5bc0-d84e-adf9-1235-f081b86da044",
     "Political Files/2026/Local/Hugo Holland For District Judge": "086ae88c-92bb-6e90-d262-d5fd18b37d78",
     "Political Files/2026/Local/James Stewart for Caddo DA": "5c8e4bc7-8164-ead2-fff9-10d79e27426e",
+    "Political Files/2026/Local/Kenneth Coutee Campaign": "9ec13524-ea42-c704-ce88-590916440517",
     "Political Files/2026/Non-Candidate Issue Ads": "601abc8c-c1d4-d5ea-4b58-f0baec0fedc3",
     "Political Files/2026/Non-Candidate Issue Ads/AMRadioInCars": "f4488c27-834b-658b-f653-c41c00029fb0",
     "Political Files/2026/Non-Candidate Issue Ads/FriendsOfCaddoVoteYes": "a158474b-2ec1-ef4d-fa59-38f4b598f534",
@@ -18669,6 +18735,51 @@
     "Political Files/2026/Non-Candidate Issue Ads/Say Yes to DSDC": "cc271ccd-f5b1-0c7c-f64a-43c32b7224e4"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "KCouteeCampaign.IOEmail",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:19:40-05:00",
+     "folder_id": "9ec13524-ea42-c704-ce88-590916440517",
+     "file_id": "f58fd6a4-87fd-8861-6f82-7730ccf21d19",
+     "file_manager_id": "6483edc9-0780-4dcf-901e-c9f3c63720f2"
+    },
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "Kenneth Coutee Campaign Contract #7118765",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:19:38-05:00",
+     "folder_id": "9ec13524-ea42-c704-ce88-590916440517",
+     "file_id": "700653b8-2248-d002-5eef-fe17b6ce1d0e",
+     "file_manager_id": "ca0dd4bb-348b-40e4-8fb8-693e1c435913"
+    },
+    {
+     "path": "Political Files/2026/Local/Kenneth Coutee Campaign",
+     "name": "Kenneth Coutee NAB - Candidate Advertisement Agreement Form",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:19:38-05:00",
+     "folder_id": "9ec13524-ea42-c704-ce88-590916440517",
+     "file_id": "f6db13b5-b214-ec48-6501-418f39c852f6",
+     "file_manager_id": "867d1a4e-169e-46eb-8712-efff7ca83c80"
+    },
+    {
+     "path": "Political Files/2026/Local/ArceneauxForShreveport",
+     "name": "6874471-3",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:19:05-05:00",
+     "folder_id": "135b5bc0-d84e-adf9-1235-f081b86da044",
+     "file_id": "974e669e-8bbd-2191-a3ca-51805579abbc",
+     "file_manager_id": "7a822dca-7931-48c7-aa48-b86b200d70b2"
+    },
+    {
+     "path": "Political Files/2026/Local/ArceneauxForShreveport",
+     "name": "7064179-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T10:19:05-05:00",
+     "folder_id": "135b5bc0-d84e-adf9-1235-f081b86da044",
+     "file_id": "f39aa1fd-1a8b-b660-f470-5a3cf79668a2",
+     "file_manager_id": "3d95f4a1-c3b7-4f7c-a0a1-a310fece4dbb"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Committee To Elect Conrad Cable",
      "name": "7033841-1",
@@ -19074,7 +19185,7 @@
    "facility_id": "8382",
    "root_folder": "4ed270ce-7a07-679b-ab20-4e007c902633",
    "profile": "fm-profile/wtix-fm",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2018": "d5861ddd-577e-942c-a664-a4e6ed738d22",
     "2019": "0ae3859b-86cd-a01a-759f-234a90fee559",
@@ -19427,7 +19538,7 @@
    "facility_id": "67330",
    "root_folder": "1fffd821-c414-b4a1-7993-129cf680685b",
    "profile": "am-profile/kaok",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "58db9ee7-7ebc-a6c1-d594-cec74964688f",
     "2015": "9521ad92-708e-25a3-1129-ff5be4479609",
@@ -19795,7 +19906,7 @@
    "facility_id": "27468",
    "root_folder": "79367ac0-862e-77c5-d4dd-76cdd5bf44b6",
    "profile": "fm-profile/krvv",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "46bdd06e-b451-9f0a-a7fd-abb0bf600f00",
     "2015": "665ce676-0a5d-3b1f-15c7-3f2941e81500",
@@ -19965,7 +20076,7 @@
    "facility_id": "9222",
    "root_folder": "180488e9-a4c8-f887-df4d-b0213a7a4ad7",
    "profile": "am-profile/koka",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "c44c87f2-9426-526d-cc3a-bce32c6f972f",
     "2015": "4037f555-b961-fa0d-2882-778fa9dad729",
@@ -19990,6 +20101,33 @@
     "Political Files/2026/State": "4956d5a0-c2f8-8442-f771-d282b1ba7291"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026KOKA TOM ARCENEAUX FOR SHREVEPORT MAYOR 11-12 REVISION",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T12:41:28-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "70b51c54-5c07-4378-3388-1668f0215bd7",
+     "file_manager_id": "56cb9296-902e-4aac-b189-1ba160da742d"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026KOKA KENNETH COUTEE FOR CADDO SCHOOL BOARD DIST 2 12-2",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T11:01:27-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "45fd5eb4-1d10-022d-9ada-c9c48a9564f8",
+     "file_manager_id": "815cc666-9f4a-4300-a692-156835b6b917"
+    },
+    {
+     "path": "Political Files/2026/Local",
+     "name": "2026KOKA STORMY GAGE-WATTS FOR SHREVEPORT MAYOR 12-2",
+     "ext": "pdf",
+     "uploaded": "2026-12-03T11:01:27-05:00",
+     "folder_id": "51be6105-2392-2597-732b-892bdeb8f23f",
+     "file_id": "95e62c6c-1971-f41b-6157-e8467b1ecbdf",
+     "file_manager_id": "58ed17f1-5ef8-4f4a-be4f-6c7882cde634"
+    },
     {
      "path": "Political Files/2026/Local",
      "name": "2026KOKA TOM ARCENEAUX FOR SHREVEPORT MAYOR 11-12 INVOICE ",
@@ -20827,7 +20965,7 @@
    "facility_id": "4490",
    "root_folder": "5f954d0c-abfc-476f-3ad7-2748bcb63303",
    "profile": "fm-profile/wbrp",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2018": "3463514c-ede0-9b82-43c8-91611aad1cfe",
     "2019": "dfe9c804-9d72-3e0e-0252-680a62f9130c",
@@ -23229,7 +23367,7 @@
    "facility_id": "20346",
    "root_folder": "838364ab-b32a-c5d5-423d-579856247ed4",
    "profile": "fm-profile/wezb",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2017": "2df8d4ed-2c77-e750-2352-d63de578af9a",
     "2018": "41a45330-e77f-9814-55ae-5edf6f969477",
@@ -23333,7 +23471,7 @@
    "facility_id": "15095",
    "root_folder": "e142023f-6a78-c3d0-f067-49a6e1fac52e",
    "profile": "fm-profile/kjmg",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "b5af1f13-40d2-f199-27f2-730a432ac4d5",
     "2015": "aa8c57c4-65a6-f60b-f547-065fc7a1ebcb",
@@ -23361,7 +23499,7 @@
    "facility_id": "9221",
    "root_folder": "7b0b4e4d-92e4-3803-b7ab-2db050e8f68d",
    "profile": "fm-profile/kbtt",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "5bc16c51-dcee-c88e-3c73-592287a1bc96",
     "2015": "4075ece4-dc0b-93e8-d9e6-07ac6aea596c",
@@ -23665,7 +23803,7 @@
    "facility_id": "49016",
    "root_folder": "aa1207a6-72cf-48cc-75a7-cb530291dcb0",
    "profile": "am-profile/ksyb",
-   "scraped_at": "2026-12-03T13:28:04Z",
+   "scraped_at": "2026-12-04T11:41:37Z",
    "year_folders": {
     "2014": "0cf7ea7c-2907-079f-77ba-d295fb854dec",
     "2015": "e4edc85a-c565-47d1-c506-2848f2083ef7",
@@ -24182,71 +24320,71 @@
  "blocked": null,
  "attempted": {
   "KAJN": "2026-12-03T22:18:15Z",
-  "KAOK": "2026-12-03T13:28:04Z",
-  "KBON": "2026-12-03T13:28:04Z",
-  "KBTT": "2026-12-03T13:28:04Z",
-  "KBZE": "2026-12-03T13:28:04Z",
+  "KAOK": "2026-12-04T11:41:37Z",
+  "KBON": "2026-12-04T11:41:37Z",
+  "KBTT": "2026-12-04T11:41:37Z",
+  "KBZE": "2026-12-04T11:41:37Z",
   "KDKS": "2026-12-03T22:18:15Z",
-  "KEEL": "2026-12-03T13:28:04Z",
+  "KEEL": "2026-12-04T11:41:37Z",
   "KEUN": "2026-12-03T22:18:15Z",
-  "KFXZ": "2026-12-03T13:28:04Z",
+  "KFXZ": "2026-12-04T11:41:37Z",
   "KGLA": "2026-12-03T22:18:15Z",
   "KHLA": "2026-12-03T22:18:15Z",
   "KJAE": "2026-12-03T22:18:15Z",
-  "KJLO": "2026-12-03T13:28:04Z",
-  "KJMG": "2026-12-03T13:28:04Z",
+  "KJLO": "2026-12-04T11:41:37Z",
+  "KJMG": "2026-12-04T11:41:37Z",
   "KKND": "2026-12-03T22:18:15Z",
-  "KLIL": "2026-12-03T13:28:04Z",
+  "KLIL": "2026-12-04T11:41:37Z",
   "KLKL": "2026-12-03T22:18:15Z",
   "KLWB": "2026-12-03T22:18:15Z",
-  "KMDL": "2026-12-03T13:28:04Z",
+  "KMDL": "2026-12-04T11:41:37Z",
   "KMEZ": "2026-12-03T22:18:15Z",
   "KMJJ": "2026-12-03T22:18:15Z",
   "KMLB": "2026-12-03T22:18:15Z",
   "KMXH": "2026-12-03T22:18:15Z",
-  "KNEK": "2026-12-03T13:28:04Z",
-  "KOKA": "2026-12-03T13:28:04Z",
-  "KPEL": "2026-12-03T13:28:04Z",
-  "KQKI": "2026-12-03T13:28:04Z",
+  "KNEK": "2026-12-04T11:41:37Z",
+  "KOKA": "2026-12-04T11:41:37Z",
+  "KPEL": "2026-12-04T11:41:37Z",
+  "KQKI": "2026-12-04T11:41:37Z",
   "KQXL": "2026-12-03T22:18:15Z",
-  "KRMD": "2026-12-03T13:28:04Z",
+  "KRMD": "2026-12-04T11:41:37Z",
   "KROF": "2026-12-03T22:18:15Z",
-  "KRRQ": "2026-12-03T13:28:04Z",
+  "KRRQ": "2026-12-04T11:41:37Z",
   "KRVE": "2026-12-03T22:18:15Z",
-  "KRVV": "2026-12-03T13:28:04Z",
+  "KRVV": "2026-12-04T11:41:37Z",
   "KSIG": "2026-12-03T22:18:15Z",
   "KSMB": "2026-12-03T22:18:15Z",
-  "KSYB": "2026-12-03T13:28:04Z",
-  "KSYL": "2026-12-03T13:28:04Z",
-  "KTDY": "2026-12-03T13:28:04Z",
-  "KVKI": "2026-12-03T13:28:04Z",
+  "KSYB": "2026-12-04T11:41:37Z",
+  "KSYL": "2026-12-04T11:41:37Z",
+  "KTDY": "2026-12-04T11:41:37Z",
+  "KVKI": "2026-12-04T11:41:37Z",
   "KVPI": "2026-12-03T22:18:15Z",
   "KXKS": "2026-12-03T22:18:15Z",
   "KYKZ": "2026-12-03T22:18:15Z",
   "KZMZ": "2026-12-03T22:18:15Z",
   "KZRZ": "2026-12-03T22:18:15Z",
-  "KZWA": "2026-12-03T13:28:04Z",
+  "KZWA": "2026-12-04T11:41:37Z",
   "WBOK": "2026-12-03T22:18:15Z",
-  "WBRP": "2026-12-03T13:28:04Z",
+  "WBRP": "2026-12-04T11:41:37Z",
   "WDGL": "2026-12-03T22:18:15Z",
-  "WEMX": "2026-12-03T13:28:04Z",
-  "WEZB": "2026-12-03T13:28:04Z",
+  "WEMX": "2026-12-04T11:41:37Z",
+  "WEZB": "2026-12-04T11:41:37Z",
   "WFMF": "2026-12-03T22:18:15Z",
   "WGSO": "2026-12-03T22:18:15Z",
   "WGUO": "2026-12-03T22:18:15Z",
-  "WJBO": "2026-12-03T13:28:04Z",
-  "WKBU": "2026-12-03T13:28:04Z",
+  "WJBO": "2026-12-04T11:41:37Z",
+  "WKBU": "2026-12-04T11:41:37Z",
   "WLMG": "2026-12-03T22:18:15Z",
   "WNOE": "2026-12-03T22:18:15Z",
   "WNXX": "2026-12-03T22:18:15Z",
-  "WQUE": "2026-12-03T13:28:04Z",
-  "WRNO": "2026-12-03T13:28:04Z",
+  "WQUE": "2026-12-04T11:41:37Z",
+  "WRNO": "2026-12-04T11:41:37Z",
   "WRQQ": "2026-12-03T22:18:15Z",
   "WTGE": "2026-12-03T22:18:15Z",
-  "WTIX": "2026-12-03T13:28:04Z",
-  "WWL": "2026-12-03T22:18:15Z",
-  "WXOK": "2026-12-03T13:28:04Z",
-  "WYLD": "2026-12-03T13:28:04Z",
-  "WYNK": "2026-12-03T13:28:04Z"
+  "WTIX": "2026-12-04T11:41:37Z",
+  "WWL": "2026-12-04T11:41:37Z",
+  "WXOK": "2026-12-04T11:41:37Z",
+  "WYLD": "2026-12-04T11:41:37Z",
+  "WYNK": "2026-12-04T11:41:37Z"
  }
 }
