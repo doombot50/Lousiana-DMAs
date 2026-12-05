@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "data_through": "2026-12-02",
  "cycle_from": 2023,
- "documents_read": 7836,
+ "documents_read": 7840,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -1892,7 +1892,7 @@
    "name": "Electric Symphony Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 112,
+    "docs": 114,
     "priced": 52,
     "usd": 505561,
     "stations": [
@@ -1913,8 +1913,8 @@
     ],
     "clients": [
      "Blake Miguez for Congress",
-     "Blake Miguez/US House/LA/Rep",
      "Blake Miguez for Louisiana",
+     "Blake Miguez/US House/LA/Rep",
      "Louisiana Housing Corporation",
      "Blake Miguez US Congress",
      "Alan Seabaugh for Caddo Parish District Attorney",
@@ -1923,7 +1923,7 @@
      "Blake Miguez for U.S. Congress"
     ],
     "first": "2026-01-23",
-    "last": "2026-12-02",
+    "last": "2026-12-04",
     "away": {
      "docs": 126,
      "usd": 615078,
@@ -6599,7 +6599,7 @@
    "name": "FlexPoint Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 60,
+    "docs": 61,
     "priced": 28,
     "usd": 78080,
     "stations": [
@@ -9566,7 +9566,7 @@
    "name": "Brave New Television",
    "found_by": "political file",
    "fcc": {
-    "docs": 5,
+    "docs": 6,
     "priced": 2,
     "usd": 900,
     "stations": [
@@ -9574,16 +9574,17 @@
      "KMLB",
      "KQKI",
      "KSYL",
-     "WBRP"
+     "WBRP",
+     "WJBO"
     ],
     "clients": [
      "ECHOLS FOR CONGRESS",
-     "Captain TINS FOr COng",
      "Republican Party of Louisiana",
+     "Captain TINS FOr COng",
      "Captain Higgins for Congress"
     ],
     "first": "2026-10-12",
-    "last": "2026-12-03",
+    "last": "2026-12-04",
     "away": {
      "docs": 0,
      "usd": 0,

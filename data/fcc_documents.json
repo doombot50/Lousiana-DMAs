@@ -39622,6 +39622,27 @@
    "name_kind": "invoice",
    "read_at": "2026-11-13T18:46:12Z"
   },
+  "3c069031-97d8-44f2-8c67-6145a3ce0506": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Brave New Television",
+   "advertiser": "Republican Party of Louisiana",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "republican_party_of_louisiana_nab_a3gps00000epi8biab_1100699665",
+   "uploaded": "2026-12-04T17:06:59-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-05T04:41:46Z"
+  },
   "3c188088-8f9e-4848-b1df-4a54e4bc5130": {
    "kind": "invoice",
    "layout": "invoice",
@@ -66506,6 +66527,30 @@
    "uploaded": "2026-06-15T15:43:09-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T03:25:32Z"
+  },
+  "65c1411b-f4a5-4379-afe0-b9f5ca6629de": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Electric Symphony Media",
+   "advertiser": "Blake Miguez for Louisiana",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": [
+    "12/07/26",
+    "12/07/26"
+   ],
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "WBRZ",
+   "path": "Political Files/2026/Federal/US House/Blake Miguez- US Representative 6th Congressional Dist",
+   "name": "Blake Miguez- US Representative, 6th Congressional Dist 12.7 Only",
+   "uploaded": "2026-12-04T14:51:55-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-05T04:41:05Z"
   },
   "65cafe3b-c092-4a40-838a-72540211f0b2": {
    "kind": "invoice",
@@ -99330,6 +99375,30 @@
    "uploaded": "2026-11-06T10:49:43-05:00",
    "name_kind": "invoice",
    "read_at": "2026-11-08T17:07:59Z"
+  },
+  "95a94831-bd6a-4b61-82ca-7632dbaa36f5": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Electric Symphony Media",
+   "advertiser": "Blake Miguez for Louisiana",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": [
+    "12/06/26",
+    "12/06/26"
+   ],
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "WBRZ",
+   "path": "Political Files/2026/Federal/US House/Blake Miguez- US Representative 6th Congressional Dist",
+   "name": "Blake Miguez- US Representative, 6th Congressional Dist 12.6 Only",
+   "uploaded": "2026-12-04T14:51:55-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-05T04:41:05Z"
   },
   "95b2d148-a538-46ed-a58b-c28ecb945f51": {
    "kind": "invoice",
@@ -167217,6 +167286,27 @@
    "name_kind": "order",
    "read_at": "2026-10-21T01:53:10Z"
   },
+  "f9df944f-74f7-4bad-9f7d-0b99cecb6fae": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "FlexPoint Campaigns",
+   "advertiser": "NRCC/Firment for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "KALB",
+   "path": "Political Files/2026/Federal/US House/Gabe Firment for Congress",
+   "name": "Firment for Congress and NRCC Firment for Congress",
+   "uploaded": "2026-12-04T16:53:12-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-05T04:41:05Z"
+  },
   "fa020b3f-40fa-4e53-a41d-a1004facadcc": {
    "kind": "order",
    "layout": "contract",
@@ -170846,6 +170936,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-04T19:59:41Z",
+ "updated": "2026-12-05T04:42:04Z",
  "blocked": null
 }
