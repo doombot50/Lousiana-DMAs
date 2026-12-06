@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "data_through": "2026-12-04",
  "cycle_from": 2023,
- "documents_read": 7840,
+ "documents_read": 7841,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -9139,6 +9139,172 @@
    }
   },
   {
+   "key": "BRAVENEWTELEVISION",
+   "name": "Brave New Television",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 7,
+    "priced": 3,
+    "usd": 5400,
+    "stations": [
+     "KJLO",
+     "KMLB",
+     "KQKI",
+     "KSYL",
+     "WBRP",
+     "WJBO"
+    ],
+    "clients": [
+     "Republican Party of Louisiana",
+     "ECHOLS FOR CONGRESS",
+     "Captain TINS FOr COng",
+     "Captain Higgins for Congress"
+    ],
+    "first": "2026-10-12",
+    "last": "2026-12-05",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 1389818,
+    "media": 487777,
+    "rows": 335,
+    "media_cycle": 17500,
+    "cycle": 407431,
+    "years": {
+     "2014": 4400,
+     "2015": 427022,
+     "2016": 3000,
+     "2017": 61974,
+     "2018": 64348,
+     "2019": 123146,
+     "2020": 286472,
+     "2021": 7275,
+     "2022": 4749,
+     "2023": 144781,
+     "2024": 44666,
+     "2025": 144015,
+     "2026": 73969
+    },
+    "committees": 61,
+    "top": [
+     {
+      "f": "6399",
+      "n": "Foundation PAC",
+      "p": "OTH",
+      "usd": 108477,
+      "cycle": 108477
+     },
+     {
+      "f": "4593",
+      "n": "Randall Delatte",
+      "p": "REP",
+      "usd": 38633,
+      "cycle": 38633
+     },
+     {
+      "f": "992",
+      "n": "LA Conservative Majority PAC (formerly LA Committee for a Republican Majority)",
+      "p": "OTH",
+      "usd": 87488,
+      "cycle": 33786
+     },
+     {
+      "f": "837",
+      "n": "LA Hospital Association PAC (HOSPPAC)",
+      "p": "OTH",
+      "usd": 25312,
+      "cycle": 25312
+     },
+     {
+      "f": "7199",
+      "n": "Protect Louisiana Values",
+      "p": "OTH",
+      "usd": 24600,
+      "cycle": 24600
+     },
+     {
+      "f": "5959",
+      "n": "Roger Wilder",
+      "p": "REP",
+      "usd": 21350,
+      "cycle": 21350
+     },
+     {
+      "f": "5976",
+      "n": "LIVINGSTON RISING PAC",
+      "p": "OTH",
+      "usd": 21152,
+      "cycle": 21152
+     },
+     {
+      "f": "5913",
+      "n": "Kellee Hennessy Dickerson",
+      "p": "REP",
+      "usd": 16531,
+      "cycle": 16531
+     },
+     {
+      "f": "2018",
+      "n": "Michael Echols",
+      "p": "REP",
+      "usd": 15651,
+      "cycle": 15651
+     },
+     {
+      "f": "4538",
+      "n": "Cajun PAC II",
+      "p": "OTH",
+      "usd": 11106,
+      "cycle": 11106
+     },
+     {
+      "f": "608",
+      "n": "Brett Geymann",
+      "p": "REP",
+      "usd": 9091,
+      "cycle": 9091
+     },
+     {
+      "f": "6540",
+      "n": "REBECCA DAVIS LEE",
+      "p": "REP",
+      "usd": 9015,
+      "cycle": 9015
+     },
+     {
+      "f": "1706",
+      "n": "Jeffrey F. Wiley",
+      "p": "REP",
+      "usd": 8175,
+      "cycle": 8175
+     },
+     {
+      "f": "6495",
+      "n": "MATTHEW BELSER",
+      "p": "REP",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "1077",
+      "n": "Nancy Landry",
+      "p": "REP",
+      "usd": 7500,
+      "cycle": 7500
+     }
+    ],
+    "spellings": [
+     "BRAVE NEW TELEVISION",
+     "BRAVE NEW TELEVISION LLC",
+     "BRAVENEW TELEVISION"
+    ]
+   }
+  },
+  {
    "key": "BROWNPUBLICRELATIONSPOL",
    "name": "Brown Public Relations LLC / POL",
    "found_by": "political file",
@@ -9558,172 +9724,6 @@
     ],
     "spellings": [
      "HOLBROOK MEDIA"
-    ]
-   }
-  },
-  {
-   "key": "BRAVENEWTELEVISION",
-   "name": "Brave New Television",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 6,
-    "priced": 2,
-    "usd": 900,
-    "stations": [
-     "KJLO",
-     "KMLB",
-     "KQKI",
-     "KSYL",
-     "WBRP",
-     "WJBO"
-    ],
-    "clients": [
-     "ECHOLS FOR CONGRESS",
-     "Republican Party of Louisiana",
-     "Captain TINS FOr COng",
-     "Captain Higgins for Congress"
-    ],
-    "first": "2026-10-12",
-    "last": "2026-12-04",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 1389818,
-    "media": 487777,
-    "rows": 335,
-    "media_cycle": 17500,
-    "cycle": 407431,
-    "years": {
-     "2014": 4400,
-     "2015": 427022,
-     "2016": 3000,
-     "2017": 61974,
-     "2018": 64348,
-     "2019": 123146,
-     "2020": 286472,
-     "2021": 7275,
-     "2022": 4749,
-     "2023": 144781,
-     "2024": 44666,
-     "2025": 144015,
-     "2026": 73969
-    },
-    "committees": 61,
-    "top": [
-     {
-      "f": "6399",
-      "n": "Foundation PAC",
-      "p": "OTH",
-      "usd": 108477,
-      "cycle": 108477
-     },
-     {
-      "f": "4593",
-      "n": "Randall Delatte",
-      "p": "REP",
-      "usd": 38633,
-      "cycle": 38633
-     },
-     {
-      "f": "992",
-      "n": "LA Conservative Majority PAC (formerly LA Committee for a Republican Majority)",
-      "p": "OTH",
-      "usd": 87488,
-      "cycle": 33786
-     },
-     {
-      "f": "837",
-      "n": "LA Hospital Association PAC (HOSPPAC)",
-      "p": "OTH",
-      "usd": 25312,
-      "cycle": 25312
-     },
-     {
-      "f": "7199",
-      "n": "Protect Louisiana Values",
-      "p": "OTH",
-      "usd": 24600,
-      "cycle": 24600
-     },
-     {
-      "f": "5959",
-      "n": "Roger Wilder",
-      "p": "REP",
-      "usd": 21350,
-      "cycle": 21350
-     },
-     {
-      "f": "5976",
-      "n": "LIVINGSTON RISING PAC",
-      "p": "OTH",
-      "usd": 21152,
-      "cycle": 21152
-     },
-     {
-      "f": "5913",
-      "n": "Kellee Hennessy Dickerson",
-      "p": "REP",
-      "usd": 16531,
-      "cycle": 16531
-     },
-     {
-      "f": "2018",
-      "n": "Michael Echols",
-      "p": "REP",
-      "usd": 15651,
-      "cycle": 15651
-     },
-     {
-      "f": "4538",
-      "n": "Cajun PAC II",
-      "p": "OTH",
-      "usd": 11106,
-      "cycle": 11106
-     },
-     {
-      "f": "608",
-      "n": "Brett Geymann",
-      "p": "REP",
-      "usd": 9091,
-      "cycle": 9091
-     },
-     {
-      "f": "6540",
-      "n": "REBECCA DAVIS LEE",
-      "p": "REP",
-      "usd": 9015,
-      "cycle": 9015
-     },
-     {
-      "f": "1706",
-      "n": "Jeffrey F. Wiley",
-      "p": "REP",
-      "usd": 8175,
-      "cycle": 8175
-     },
-     {
-      "f": "6495",
-      "n": "MATTHEW BELSER",
-      "p": "REP",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "1077",
-      "n": "Nancy Landry",
-      "p": "REP",
-      "usd": 7500,
-      "cycle": 7500
-     }
-    ],
-    "spellings": [
-     "BRAVE NEW TELEVISION",
-     "BRAVE NEW TELEVISION LLC",
-     "BRAVENEW TELEVISION"
     ]
    }
   },

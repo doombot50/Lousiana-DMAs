@@ -162987,6 +162987,27 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "f34bb710-7083-4119-be5b-d03b1e7bc789": {
+   "kind": "order",
+   "layout": "iheart",
+   "gross": 4500.0,
+   "net": 3825.0,
+   "agency": "Brave New Television",
+   "advertiser": "Republican Party of Louisiana",
+   "order_no": "1100699665",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "republican_party_of_louisiana_order_confirmation_1100699665",
+   "uploaded": "2026-12-05T04:11:02-05:00",
+   "name_kind": "order",
+   "read_at": "2026-12-06T04:13:53Z"
+  },
   "f35392e6-2f96-4785-a635-c33c52d6fbdf": {
    "kind": "other",
    "layout": "other",
@@ -170936,6 +170957,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-05T19:27:08Z",
+ "updated": "2026-12-06T04:14:10Z",
  "blocked": null
 }
