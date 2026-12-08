@@ -1,8 +1,8 @@
 {
  "generated": "2026-12-08",
- "data_through": "2026-12-04",
+ "data_through": "2026-12-07",
  "cycle_from": 2023,
- "documents_read": 7874,
+ "documents_read": 7950,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -1813,13 +1813,13 @@
     }
    },
    "paid": {
-    "total": 625390,
+    "total": 690390,
     "media": 525000,
-    "rows": 6,
+    "rows": 10,
     "media_cycle": 525000,
-    "cycle": 625390,
+    "cycle": 690390,
     "years": {
-     "2026": 625390
+     "2026": 690390
     },
     "committees": 4,
     "top": [
@@ -1827,8 +1827,8 @@
       "f": "8174",
       "n": "Consumers First PAC",
       "p": "OTH",
-      "usd": 575000,
-      "cycle": 575000
+      "usd": 640000,
+      "cycle": 640000
      },
      {
       "f": "6764",
@@ -2021,7 +2021,7 @@
    "name": "Buisson Creative Strategies",
    "found_by": "political file",
    "fcc": {
-    "docs": 51,
+    "docs": 52,
     "priced": 33,
     "usd": 265537,
     "stations": [
@@ -2051,7 +2051,7 @@
      "Mark Weiser"
     ],
     "first": "2026-04-29",
-    "last": "2026-11-04",
+    "last": "2026-12-08",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -5917,6 +5917,72 @@
    }
   },
   {
+   "key": "WILLIAMSCREATIVE",
+   "name": "Williams Creative Group",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 35,
+    "priced": 15,
+    "usd": 91489,
+    "stations": [
+     "KDKS",
+     "KEEL",
+     "KLKL",
+     "KMJJ",
+     "KMSS",
+     "KOKA",
+     "KPXJ",
+     "KSLA",
+     "KTAL",
+     "KTBS",
+     "KVKI",
+     "KXKS"
+    ],
+    "clients": [
+     "Tom Arceneaux/Mayor of Shreveport/LA/Rep",
+     "Tom Arceneaux for Shreveport Mayor",
+     "Pol26/Tom Arceneux for Mayor",
+     "Deven haters Shp ev lpr? Myvelopyu tae Corpora P10K",
+     "Arceneaux/R/Mayor",
+     "m Downtown Shreveport Development Corporation",
+     "m Tom Arceneaux for Mayor",
+     "Deven tote Shrevlpert weveloprwems Corporatio C O86",
+     "Deven tote, Speen t Mrveleppenp Coryota Hon"
+    ],
+    "first": "2026-09-30",
+    "last": "2026-12-08",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 97722,
+    "media": 0,
+    "rows": 10,
+    "media_cycle": 0,
+    "cycle": 97722,
+    "years": {
+     "2025": 6235,
+     "2026": 91487
+    },
+    "committees": 1,
+    "top": [
+     {
+      "f": "5573",
+      "n": "M. Thomas (\"Tom\") Arceneaux",
+      "p": "REP",
+      "usd": 97722,
+      "cycle": 97722
+     }
+    ],
+    "spellings": [
+     "WILLIAMS CREATIVE GROUP"
+    ]
+   }
+  },
+  {
    "key": "KATZMEDIA",
    "name": "KATZ MEDIA GROUP",
    "found_by": "political file",
@@ -5952,72 +6018,6 @@
      "usd": 0,
      "clients": []
     }
-   }
-  },
-  {
-   "key": "WILLIAMSCREATIVE",
-   "name": "Williams Creative Group",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 33,
-    "priced": 13,
-    "usd": 90634,
-    "stations": [
-     "KDKS",
-     "KEEL",
-     "KLKL",
-     "KMJJ",
-     "KMSS",
-     "KOKA",
-     "KPXJ",
-     "KSLA",
-     "KTAL",
-     "KTBS",
-     "KVKI",
-     "KXKS"
-    ],
-    "clients": [
-     "Tom Arceneaux/Mayor of Shreveport/LA/Rep",
-     "Tom Arceneaux for Shreveport Mayor",
-     "Pol26/Tom Arceneux for Mayor",
-     "Deven haters Shp ev lpr? Myvelopyu tae Corpora P10K",
-     "Arceneaux/R/Mayor",
-     "m Downtown Shreveport Development Corporation",
-     "m Tom Arceneaux for Mayor",
-     "Deven tote Shrevlpert weveloprwems Corporatio C O86",
-     "Deven tote, Speen t Mrveleppenp Coryota Hon"
-    ],
-    "first": "2026-09-30",
-    "last": "2026-12-03",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 97722,
-    "media": 0,
-    "rows": 10,
-    "media_cycle": 0,
-    "cycle": 97722,
-    "years": {
-     "2025": 6235,
-     "2026": 91487
-    },
-    "committees": 1,
-    "top": [
-     {
-      "f": "5573",
-      "n": "M. Thomas (\"Tom\") Arceneaux",
-      "p": "REP",
-      "usd": 97722,
-      "cycle": 97722
-     }
-    ],
-    "spellings": [
-     "WILLIAMS CREATIVE GROUP"
-    ]
    }
   },
   {
@@ -6833,6 +6833,148 @@
    }
   },
   {
+   "key": "ROUGAROUCONSULT",
+   "name": "Rougarou Consulting",
+   "found_by": "filings",
+   "paid": {
+    "total": 2419845,
+    "media": 412587,
+    "rows": 413,
+    "media_cycle": 73186,
+    "cycle": 792438,
+    "years": {
+     "2015": 4750,
+     "2016": 2500,
+     "2017": 285997,
+     "2018": 135370,
+     "2019": 551277,
+     "2020": 316712,
+     "2021": 142633,
+     "2022": 188168,
+     "2023": 600582,
+     "2024": 14953,
+     "2025": 25280,
+     "2026": 151624
+    },
+    "committees": 64,
+    "top": [
+     {
+      "f": "1770",
+      "n": "Neil H. Riser",
+      "p": "REP",
+      "usd": 432837,
+      "cycle": 218140
+     },
+     {
+      "f": "6316",
+      "n": "Dirk Guidry",
+      "p": "DEM",
+      "usd": 100602,
+      "cycle": 100602
+     },
+     {
+      "f": "4372",
+      "n": "Kim Segura Landry",
+      "p": "REP",
+      "usd": 65555,
+      "cycle": 65555
+     },
+     {
+      "f": "6054",
+      "n": "Haus Cordray",
+      "p": "IND",
+      "usd": 61417,
+      "cycle": 61417
+     },
+     {
+      "f": "6720",
+      "n": "Cindy Poston Lavespere",
+      "p": "OTH",
+      "usd": 52561,
+      "cycle": 52561
+     },
+     {
+      "f": "5852",
+      "n": "Gary Lane Driskell",
+      "p": "IND",
+      "usd": 42213,
+      "cycle": 42213
+     },
+     {
+      "f": "3394",
+      "n": "John Milkovich",
+      "p": "DEM",
+      "usd": 77433,
+      "cycle": 37091
+     },
+     {
+      "f": "6271",
+      "n": "Kenneth Gingles",
+      "p": "REP",
+      "usd": 33680,
+      "cycle": 33680
+     },
+     {
+      "f": "2019",
+      "n": "Jeremy M. Evans",
+      "p": "REP",
+      "usd": 62582,
+      "cycle": 30915
+     },
+     {
+      "f": "4637",
+      "n": "Rhonda Butler",
+      "p": "REP",
+      "usd": 24256,
+      "cycle": 24256
+     },
+     {
+      "f": "6254",
+      "n": "Sylvia Taylor",
+      "p": "DEM",
+      "usd": 24083,
+      "cycle": 24083
+     },
+     {
+      "f": "3040",
+      "n": "Steve Gunnell",
+      "p": "OTH",
+      "usd": 22534,
+      "cycle": 22534
+     },
+     {
+      "f": "6284",
+      "n": "James Davis Jr",
+      "p": "OTH",
+      "usd": 17250,
+      "cycle": 17250
+     },
+     {
+      "f": "5866",
+      "n": "Parry Matt Thomas",
+      "p": "IND",
+      "usd": 13496,
+      "cycle": 13496
+     },
+     {
+      "f": "6588",
+      "n": "Tyrell Thomas Morris",
+      "p": "OTH",
+      "usd": 11336,
+      "cycle": 11336
+     }
+    ],
+    "spellings": [
+     "ROUGAROU CONSULTING",
+     "ROUGAROU CONSULTING, LLC",
+     "ROUGAROU CONSULTING LLC",
+     "ROUGAROU CONSULTING L.L.C.",
+     "ROUGAROU CONSULTANTS,LLC",
+     "ROUGAROU CONSULTANTS"
+    ]
+   }
+  },
+  {
    "key": "POLITICALCOMMUNICATIONSADVERTISING",
    "name": "Political Communications Advertising",
    "found_by": "filings",
@@ -7582,148 +7724,6 @@
    }
   },
   {
-   "key": "ROUGAROUCONSULT",
-   "name": "Rougarou Consulting",
-   "found_by": "filings",
-   "paid": {
-    "total": 2417721,
-    "media": 388327,
-    "rows": 405,
-    "media_cycle": 48926,
-    "cycle": 790314,
-    "years": {
-     "2015": 4750,
-     "2016": 2500,
-     "2017": 285997,
-     "2018": 135370,
-     "2019": 551277,
-     "2020": 316712,
-     "2021": 142633,
-     "2022": 188168,
-     "2023": 600582,
-     "2024": 14953,
-     "2025": 25280,
-     "2026": 149500
-    },
-    "committees": 63,
-    "top": [
-     {
-      "f": "1770",
-      "n": "Neil H. Riser",
-      "p": "REP",
-      "usd": 432837,
-      "cycle": 218140
-     },
-     {
-      "f": "6316",
-      "n": "Dirk Guidry",
-      "p": "DEM",
-      "usd": 100602,
-      "cycle": 100602
-     },
-     {
-      "f": "4372",
-      "n": "Kim Segura Landry",
-      "p": "REP",
-      "usd": 65555,
-      "cycle": 65555
-     },
-     {
-      "f": "6054",
-      "n": "Haus Cordray",
-      "p": "IND",
-      "usd": 61417,
-      "cycle": 61417
-     },
-     {
-      "f": "6720",
-      "n": "Cindy Poston Lavespere",
-      "p": "OTH",
-      "usd": 52561,
-      "cycle": 52561
-     },
-     {
-      "f": "5852",
-      "n": "Gary Lane Driskell",
-      "p": "IND",
-      "usd": 42213,
-      "cycle": 42213
-     },
-     {
-      "f": "3394",
-      "n": "John Milkovich",
-      "p": "DEM",
-      "usd": 77433,
-      "cycle": 37091
-     },
-     {
-      "f": "6271",
-      "n": "Kenneth Gingles",
-      "p": "REP",
-      "usd": 33680,
-      "cycle": 33680
-     },
-     {
-      "f": "2019",
-      "n": "Jeremy M. Evans",
-      "p": "REP",
-      "usd": 62582,
-      "cycle": 30915
-     },
-     {
-      "f": "4637",
-      "n": "Rhonda Butler",
-      "p": "REP",
-      "usd": 24256,
-      "cycle": 24256
-     },
-     {
-      "f": "6254",
-      "n": "Sylvia Taylor",
-      "p": "DEM",
-      "usd": 24083,
-      "cycle": 24083
-     },
-     {
-      "f": "3040",
-      "n": "Steve Gunnell",
-      "p": "OTH",
-      "usd": 22534,
-      "cycle": 22534
-     },
-     {
-      "f": "6284",
-      "n": "James Davis Jr",
-      "p": "OTH",
-      "usd": 17250,
-      "cycle": 17250
-     },
-     {
-      "f": "5866",
-      "n": "Parry Matt Thomas",
-      "p": "IND",
-      "usd": 13496,
-      "cycle": 13496
-     },
-     {
-      "f": "6588",
-      "n": "Tyrell Thomas Morris",
-      "p": "OTH",
-      "usd": 11336,
-      "cycle": 11336
-     }
-    ],
-    "spellings": [
-     "ROUGAROU CONSULTING",
-     "ROUGAROU CONSULTING, LLC",
-     "ROUGAROU CONSULTING LLC",
-     "ROUGAROU CONSULTING L.L.C.",
-     "ROUGAROU CONSULTANTS,LLC",
-     "ROUGAROU CONSULTANTS"
-    ]
-   }
-  },
-  {
    "key": "AXMEDIAPOL",
    "name": "AxMedia / POL",
    "found_by": "political file",
@@ -8295,9 +8295,9 @@
    "name": "Quest Communication Consultants",
    "found_by": "political file",
    "fcc": {
-    "docs": 31,
-    "priced": 31,
-    "usd": 34939,
+    "docs": 33,
+    "priced": 33,
+    "usd": 36290,
     "stations": [
      "KARD",
      "KNOE",
@@ -8315,7 +8315,7 @@
      "Jim Clovin/District Attorney/LA/Independent"
     ],
     "first": "2026-07-29",
-    "last": "2026-11-25",
+    "last": "2026-12-08",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -8696,6 +8696,162 @@
      "KDM DIGITAL SOLUTIONS LLC",
      "KDM DIGITAL",
      "KDM DIGITAL SOLUTIONS, LLC"
+    ]
+   }
+  },
+  {
+   "key": "BRANDONGUICHARDADVERTISING",
+   "name": "Brandon Guichard Advertising",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 4,
+    "priced": 4,
+    "usd": 29520,
+    "stations": [
+     "KARD",
+     "KTVE",
+     "WGNO",
+     "WNTZ"
+    ],
+    "clients": [
+     "Patricia Moore/Congress/LA/Dem",
+     "Lauren Jewett/US Congress/LA/Dem Invoice"
+    ],
+    "first": "2026-11-04",
+    "last": "2026-12-08",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 495251,
+    "media": 2500,
+    "rows": 97,
+    "media_cycle": 2500,
+    "cycle": 312038,
+    "years": {
+     "2020": 31762,
+     "2021": 89051,
+     "2022": 62400,
+     "2023": 124838,
+     "2024": 7000,
+     "2025": 38000,
+     "2026": 142200
+    },
+    "committees": 37,
+    "top": [
+     {
+      "f": "4623",
+      "n": "Scott Walker",
+      "p": "REP",
+      "usd": 48500,
+      "cycle": 48500
+     },
+     {
+      "f": "1190",
+      "n": "Shawn Wilson",
+      "p": "DEM",
+      "usd": 36714,
+      "cycle": 36714
+     },
+     {
+      "f": "5854",
+      "n": "Leon Roche",
+      "p": "DEM",
+      "usd": 34000,
+      "cycle": 34000
+     },
+     {
+      "f": "6596",
+      "n": "JUSTICE PAC",
+      "p": "OTH",
+      "usd": 28500,
+      "cycle": 28500
+     },
+     {
+      "f": "7263",
+      "n": "SAL BROCATO",
+      "p": "OTH",
+      "usd": 24500,
+      "cycle": 24500
+     },
+     {
+      "f": "3442",
+      "n": "Scott P. Illing",
+      "p": "REP",
+      "usd": 22750,
+      "cycle": 22750
+     },
+     {
+      "f": "2620",
+      "n": "Edwin M. Shorty, Jr.",
+      "p": "DEM",
+      "usd": 16500,
+      "cycle": 16500
+     },
+     {
+      "f": "5471",
+      "n": "Delisha Boyd",
+      "p": "DEM",
+      "usd": 13500,
+      "cycle": 13500
+     },
+     {
+      "f": "3760",
+      "n": "Wendell Jay Luneau",
+      "p": "DEM",
+      "usd": 12373,
+      "cycle": 12373
+     },
+     {
+      "f": "5219",
+      "n": "Elroy James",
+      "p": "DEM",
+      "usd": 10700,
+      "cycle": 10700
+     },
+     {
+      "f": "5599",
+      "n": "W. Keith Hinkley",
+      "p": "REP",
+      "usd": 8500,
+      "cycle": 8500
+     },
+     {
+      "f": "6569",
+      "n": "Brett Joseph Lawson",
+      "p": "OTH",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "2631",
+      "n": "Dana Henry",
+      "p": "DEM",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "957",
+      "n": "Byron Lee",
+      "p": "DEM",
+      "usd": 7250,
+      "cycle": 7250
+     },
+     {
+      "f": "7517",
+      "n": "Jessica Raines",
+      "p": "OTH",
+      "usd": 6750,
+      "cycle": 6750
+     }
+    ],
+    "spellings": [
+     "BRANDON GUICHARD ADVERTISING",
+     "BRANDON GUICHARD",
+     "BRANDON GUICHARD ADVERTISING, LLC"
     ]
    }
   },
@@ -10258,68 +10414,31 @@
    }
   },
   {
-   "key": "ROMPHANDPOUAGENCY",
-   "name": "Romph & Pou Agency",
+   "key": "ROMPHPOUAGENCY",
+   "name": "Romph Pou Agency",
    "found_by": "political file",
    "fcc": {
-    "docs": 2,
-    "priced": 1,
-    "usd": 13500,
+    "docs": 5,
+    "priced": 2,
+    "usd": 13840,
     "stations": [
+     "KTAL",
      "KTBS"
     ],
     "clients": [
      "Marianna Walker",
+     "SHV-BOS Hotel Tax Renewal Issue",
+     "Shreveport-Bossier Convention & Tourist Bureau",
+     "Shreveport-Bossler Convention & Tourisl Bureau",
      "SHV BOS Tax Renewal"
     ],
     "first": "2026-11-25",
-    "last": "2026-11-25",
+    "last": "2026-12-08",
     "away": {
      "docs": 0,
      "usd": 0,
      "clients": []
     }
-   },
-   "paid": {
-    "total": 52358,
-    "media": 0,
-    "rows": 10,
-    "media_cycle": 0,
-    "cycle": 27683,
-    "years": {
-     "2018": 9834,
-     "2020": 14841,
-     "2023": 17262,
-     "2024": 10421
-    },
-    "committees": 3,
-    "top": [
-     {
-      "f": "6285",
-      "n": "Tim Pruitt",
-      "p": "REP",
-      "usd": 17262,
-      "cycle": 17262
-     },
-     {
-      "f": "179",
-      "n": "Foster L. Campbell, Jr.",
-      "p": "DEM",
-      "usd": 30925,
-      "cycle": 6250
-     },
-     {
-      "f": "4286",
-      "n": "John Nickelson",
-      "p": "REP",
-      "usd": 4171,
-      "cycle": 4171
-     }
-    ],
-    "spellings": [
-     "ROMPH & POU AGENCY, INC.",
-     "ROMPH & POU AGENCY"
-    ]
    }
   },
   {
@@ -11707,160 +11826,6 @@
      "usd": 0,
      "clients": []
     }
-   }
-  },
-  {
-   "key": "BRANDONGUICHARDADVERTISING",
-   "name": "Brandon Guichard Advertising",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 2,
-    "priced": 2,
-    "usd": 1400,
-    "stations": [
-     "WGNO",
-     "WNTZ"
-    ],
-    "clients": [
-     "Patricia Moore/Congress/LA/Dem",
-     "Lauren Jewett/US Congress/LA/Dem Invoice"
-    ],
-    "first": "2026-11-04",
-    "last": "2026-12-07",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 495251,
-    "media": 2500,
-    "rows": 97,
-    "media_cycle": 2500,
-    "cycle": 312038,
-    "years": {
-     "2020": 31762,
-     "2021": 89051,
-     "2022": 62400,
-     "2023": 124838,
-     "2024": 7000,
-     "2025": 38000,
-     "2026": 142200
-    },
-    "committees": 37,
-    "top": [
-     {
-      "f": "4623",
-      "n": "Scott Walker",
-      "p": "REP",
-      "usd": 48500,
-      "cycle": 48500
-     },
-     {
-      "f": "1190",
-      "n": "Shawn Wilson",
-      "p": "DEM",
-      "usd": 36714,
-      "cycle": 36714
-     },
-     {
-      "f": "5854",
-      "n": "Leon Roche",
-      "p": "DEM",
-      "usd": 34000,
-      "cycle": 34000
-     },
-     {
-      "f": "6596",
-      "n": "JUSTICE PAC",
-      "p": "OTH",
-      "usd": 28500,
-      "cycle": 28500
-     },
-     {
-      "f": "7263",
-      "n": "SAL BROCATO",
-      "p": "OTH",
-      "usd": 24500,
-      "cycle": 24500
-     },
-     {
-      "f": "3442",
-      "n": "Scott P. Illing",
-      "p": "REP",
-      "usd": 22750,
-      "cycle": 22750
-     },
-     {
-      "f": "2620",
-      "n": "Edwin M. Shorty, Jr.",
-      "p": "DEM",
-      "usd": 16500,
-      "cycle": 16500
-     },
-     {
-      "f": "5471",
-      "n": "Delisha Boyd",
-      "p": "DEM",
-      "usd": 13500,
-      "cycle": 13500
-     },
-     {
-      "f": "3760",
-      "n": "Wendell Jay Luneau",
-      "p": "DEM",
-      "usd": 12373,
-      "cycle": 12373
-     },
-     {
-      "f": "5219",
-      "n": "Elroy James",
-      "p": "DEM",
-      "usd": 10700,
-      "cycle": 10700
-     },
-     {
-      "f": "5599",
-      "n": "W. Keith Hinkley",
-      "p": "REP",
-      "usd": 8500,
-      "cycle": 8500
-     },
-     {
-      "f": "6569",
-      "n": "Brett Joseph Lawson",
-      "p": "OTH",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "2631",
-      "n": "Dana Henry",
-      "p": "DEM",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "957",
-      "n": "Byron Lee",
-      "p": "DEM",
-      "usd": 7250,
-      "cycle": 7250
-     },
-     {
-      "f": "7517",
-      "n": "Jessica Raines",
-      "p": "OTH",
-      "usd": 6750,
-      "cycle": 6750
-     }
-    ],
-    "spellings": [
-     "BRANDON GUICHARD ADVERTISING",
-     "BRANDON GUICHARD",
-     "BRANDON GUICHARD ADVERTISING, LLC"
-    ]
    }
   },
   {
@@ -31243,19 +31208,6 @@
     }
    },
    {
-    "k": "ROMPHANDPOUAGENCY",
-    "n": "Romph & Pou Agency",
-    "usd": 30925,
-    "cycle": 6250,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2018": 9834,
-     "2020": 14841,
-     "2024": 6250
-    }
-   },
-   {
     "k": "OURSOBEYCHOK",
     "n": "Ourso Beychok",
     "usd": 22026,
@@ -49062,17 +49014,6 @@
      "2023": 17046,
      "2024": 15847
     }
-   },
-   {
-    "k": "ROMPHANDPOUAGENCY",
-    "n": "Romph & Pou Agency",
-    "usd": 4171,
-    "cycle": 4171,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2024": 4171
-    }
    }
   ],
   "4288": [
@@ -49425,7 +49366,7 @@
     "n": "Rougarou Consulting",
     "usd": 65555,
     "cycle": 65555,
-    "media": 0,
+    "media": 24260,
     "fcc": false,
     "y": {
      "2026": 65555
@@ -60011,19 +59952,6 @@
     }
    }
   ],
-  "6285": [
-   {
-    "k": "ROMPHANDPOUAGENCY",
-    "n": "Romph & Pou Agency",
-    "usd": 17262,
-    "cycle": 17262,
-    "media": 0,
-    "fcc": true,
-    "y": {
-     "2023": 17262
-    }
-   }
-  ],
   "6295": [
    {
     "k": "PEOPLEWHOTHINKDELCIELOMEDIA",
@@ -62313,6 +62241,17 @@
     "fcc": true,
     "y": {
      "2025": 5000
+    }
+   },
+   {
+    "k": "ROUGAROUCONSULT",
+    "n": "Rougarou Consulting",
+    "usd": 2124,
+    "cycle": 2124,
+    "media": 0,
+    "fcc": false,
+    "y": {
+     "2026": 2124
     }
    }
   ],
@@ -64611,12 +64550,12 @@
    {
     "k": "HYRIZON",
     "n": "Hyrizon Group",
-    "usd": 575000,
-    "cycle": 575000,
+    "usd": 640000,
+    "cycle": 640000,
     "media": 525000,
     "fcc": true,
     "y": {
-     "2026": 575000
+     "2026": 640000
     }
    }
   ],
@@ -73322,10 +73261,6 @@
   "6284": [
    "James Davis Jr",
    "OTH"
-  ],
-  "6285": [
-   "Tim Pruitt",
-   "REP"
   ],
   "6295": [
    "Louisiana Kids Matter Action Fund",

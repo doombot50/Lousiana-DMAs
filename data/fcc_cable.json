@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "cable",
- "scraped": "2026-12-08T08:25:34Z",
+ "scraped": "2026-12-08T22:32:00Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "002460",
    "root_folder": "e43fee8a-9587-869b-6edc-bec863c2b6ef",
    "profile": "cable-profile/002460",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "10433ceb-5f84-a99a-44ae-8f4e1f02aae9",
     "2018": "658c28e5-fc96-5fc4-9d2a-564e825c7f6e",
@@ -70,6 +70,15 @@
     "Political Files/2026/State/Blair Downing": "8e29b69f-2097-3ec0-3f7b-4541361e65cc"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Blake Miguez for Louisiana",
+     "name": "Blake Miguez NAB SYS 3996_120726_1702",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T11:10:54-05:00",
+     "folder_id": "ab04927d-edaa-90ee-573f-bf84807711dd",
+     "file_id": "f27f8bf6-8518-be23-e812-2a7a6218ae7e",
+     "file_manager_id": "a0851a67-f098-4cad-a960-5f83528d0887"
+    },
     {
      "path": "Political Files/2026/Local/Hillar Moore for DA",
      "name": "HILLAR MOORE FOR LA_OCT_AFF1312918_SYS 0021",
@@ -3382,7 +3391,7 @@
    "facility_id": "008048",
    "root_folder": "070232e0-eb0c-5fb0-905b-356aa978456d",
    "profile": "cable-profile/008048",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "c4e820f1-9952-a419-229d-6075c7a5f061",
     "2018": "b8e0f719-2de7-aa4a-cebf-8fe6190be554",
@@ -49101,7 +49110,7 @@
    "facility_id": "020573",
    "root_folder": "ef6fb4f8-27df-2f5d-dde6-9ec3b0c9062e",
    "profile": "cable-profile/020573",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "97f05444-2aa2-1796-bc8e-348121a97fb1",
     "2018": "c7a3b903-9e3d-84cc-e5ad-002fac56f10a",
@@ -51472,7 +51481,7 @@
    "facility_id": "004321",
    "root_folder": "6861b239-143b-c62a-9a4f-d2a9817b1d35",
    "profile": "cable-profile/004321",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "2b1ea77a-0c2f-12c7-a943-292ac538d70f",
     "2018": "f162b827-48d3-bd70-e90c-3f7e2bdf8914",
@@ -53568,7 +53577,7 @@
    "facility_id": "008564",
    "root_folder": "de7dbdb8-a97c-4250-61ab-b23c987a2ded",
    "profile": "cable-profile/008564",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "abc6bb37-a0d3-0290-f89d-5002f5772cc7",
     "2015": "86c0ea8e-656f-ceb4-1b4c-ecc069c37e75",
@@ -53597,6 +53606,7 @@
     "Political Files/2026/Federal/US Senate/Cotton For Senate": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
     "Political Files/2026/Federal/US Senate/James Talarico": "7ef26ec7-d8bd-607a-6a40-99442a9eed8b",
     "Political Files/2026/Federal/US Senate/Julia Letlow": "83fbb509-585b-0ff1-935b-3cc465987bce",
+    "Political Files/2026/Federal/US Senate/Ken Paxton Victory": "74cfcdcc-c66d-fa0c-b5ad-98888131be0a",
     "Political Files/2026/Local": "ee1b5f1f-59e8-6ae1-4413-59c816dc52ac",
     "Political Files/2026/Local/City Marshal": "5c4dce23-d49b-8692-bbd7-1086d31d2b2f",
     "Political Files/2026/Local/City Marshal/Jim Whitman": "6f1ec9dd-4ced-db28-c50f-5c5ebc4fbbb4",
@@ -53606,6 +53616,7 @@
     "Political Files/2026/Non-Candidate Issue Ads": "8cee5d41-8b84-b18b-4357-daed21ee4dd9",
     "Political Files/2026/Non-Candidate Issue Ads/Arkansas 4 Strng Communites": "22884681-8f65-e164-dc27-3bb3224a681e",
     "Political Files/2026/Non-Candidate Issue Ads/CONSERVATIVES FOR BETTER TOMORROW": "7bd5ed8b-ba8e-76e0-da57-d83dde0a9aa1",
+    "Political Files/2026/Non-Candidate Issue Ads/NRSC and Cotton for Senate": "49e0b5da-361b-443e-b544-c79b3f56b6b7",
     "Political Files/2026/Non-Candidate Issue Ads/Texas PAC": "ff847178-4419-62b0-207a-e1fce82a7780",
     "Political Files/2026/State": "ef76d58f-4779-4f58-9336-c02e7b346dce",
     "Political Files/2026/State/County District Attorney": "eb4480e8-05c3-1725-a501-f89f1d1d500e",
@@ -53616,6 +53627,1131 @@
     "Political Files/2026/State/Texans for Greg Abbott": "cc6fd003-e879-44d3-2e4e-11699641ae31"
    },
    "files": [
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3384256-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:48-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "b1d23b0e-d29f-d9c5-dde6-8c677f120e25",
+     "file_manager_id": "60960788-8f6b-4848-8e2b-d3fe8904a3ff"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3361912-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "ff64c18b-f4b4-1e38-3547-4d317b59fcdf",
+     "file_manager_id": "8d6d953f-5668-46bf-a41b-cfdcf2f320b1"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3376464-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "3fc3703a-9d3f-e49e-c829-9f2f1841c3eb",
+     "file_manager_id": "4615edb6-2b20-4bfe-b36b-2378e6235172"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3380602-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "3773940e-ec98-b37f-3b0d-e360cd725871",
+     "file_manager_id": "50e6040f-a65f-42e6-a594-7c948cb00fcb"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3380804-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "608900f5-d77a-44c4-0025-092f9a33f71d",
+     "file_manager_id": "53d9007d-24ff-4578-b20f-54868654e21a"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3380805-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "bf1e6a50-0ba6-f40a-9c3b-11608bcf3449",
+     "file_manager_id": "b6e77949-e5ed-4b04-9bb7-b6aa5f3a7a8f"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3384258-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "55ba00ce-3500-02d0-2279-19f91a845145",
+     "file_manager_id": "2f4b559b-f22d-4174-ac17-dd786fb7e2d2"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3385150-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "7d8f7229-1efd-84fc-9b6d-d1860c78e388",
+     "file_manager_id": "87546802-d971-4d8a-bb5f-93c122d88f03"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3391674-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "a6b5091e-6963-8225-9fb9-e63af6c95e93",
+     "file_manager_id": "feb004b6-3b37-4579-b8cb-4daf5576e7bc"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3392841-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "dc6f6ff1-94ab-ed1b-caf6-e2dbc8d68f10",
+     "file_manager_id": "3aca9cde-e6bc-4b6a-8a81-81508a4c7766"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3392847-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "2a2d5fd7-dad9-d81d-b037-98be40580bb8",
+     "file_manager_id": "3e39f50f-e77b-4425-97f2-895aba5f6931"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Ord_3393181-67656-Dan_Patrick_for_TX_lt__Governor_2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:47:47-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "2461c6e0-4b57-0158-d485-75bf3c218380",
+     "file_manager_id": "f873ae0d-967c-4fca-a9f2-29feaa69c538"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Ken Paxton Victory",
+     "name": "Ord_3380809-69477-Ken_Paxton_Victory__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:46:49-05:00",
+     "folder_id": "74cfcdcc-c66d-fa0c-b5ad-98888131be0a",
+     "file_id": "5ce9e64c-fcb9-a16d-8a0e-2f55cc9db396",
+     "file_manager_id": "3fa60297-e98e-4c1e-8cd5-afdd68855e71"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3368807-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "6e73e0b0-e573-6e84-ea65-5ab1150dc38a",
+     "file_manager_id": "4194dc8a-e90a-41a5-86af-41c097ebb93d"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3368837-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "280ec984-fad0-5136-a525-4ea26da6dbfb",
+     "file_manager_id": "27c9ecf5-a62c-4b6c-ad85-076f259ef2c5"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3371378-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "796bd1dc-1639-117f-a619-e565717ee761",
+     "file_manager_id": "5918c98e-780b-4e36-88ba-234a1416a4aa"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3375963-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "e4443145-0c5d-e286-e5e9-def6caeb60c9",
+     "file_manager_id": "0285ea1d-d3c6-4411-9ff9-373e12b8d3dc"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3375980-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "c4958304-bda0-35b7-dadf-0f63e84ebff2",
+     "file_manager_id": "3306afed-bd5c-461e-a4ab-48e2d45004a6"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3376617-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "1c3a70f2-931a-b613-f6f5-0b5cbc1ed475",
+     "file_manager_id": "ce1b862d-d4de-4dad-931e-d89978a92ea5"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3376621-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "b131bfb4-aa70-5d5f-b379-b870151c2ee6",
+     "file_manager_id": "c30305d8-63d1-477c-9b6d-c7818465fd33"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Ord_3386172-69110-Cotton_For_Senate__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:45:43-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "596a005b-2b7d-e606-d507-1da1253f987d",
+     "file_manager_id": "5c4fc59c-bda4-445a-b38f-28175e315cc9"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3345545-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:51-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "6caeed13-5a8c-9468-5f7f-fea03f8077e4",
+     "file_manager_id": "7d3c1548-4531-4229-8442-1e91065ffe06"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3376024-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:51-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "03c501f8-0477-a099-4171-629db106f8a4",
+     "file_manager_id": "bbae8f15-da49-42a6-a621-d406d48a50fe"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3376029-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:51-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "e9eff96e-15ab-dbad-8126-183fb4bcca3b",
+     "file_manager_id": "20c96f47-552e-4e8a-b62b-98c18220c9f6"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3345519-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "1422bd98-11ee-8b89-e2ce-06185f4d2d9e",
+     "file_manager_id": "aa636a87-dce9-4842-8adb-a3fed739202c"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3345538-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "7a758caf-5cf9-0008-166c-73081cdea4ac",
+     "file_manager_id": "58e756cd-8bbb-44b6-973b-30097ae82ec0"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3345540-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "0a454f2b-68ed-48ce-c3ae-33f6293fc2b9",
+     "file_manager_id": "ca59ab7f-5e1c-4021-8a13-5b155d726d40"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3380496-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "e533d1f5-987f-3754-b352-0161806c7d50",
+     "file_manager_id": "82c398f9-c2d9-448b-a162-055cf436fca0"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3384746-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "026dc58b-add4-4bd9-90f3-1c1622d9c3ce",
+     "file_manager_id": "300272fe-3a58-4c13-bd6f-d8abd264babb"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3392143-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "ef22c082-9fd3-6c61-51ab-b237a734c607",
+     "file_manager_id": "35dab8e9-2c10-4a17-8c9b-1634374f8954"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Ord_3395907-61738-Sarah_for_Governor_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:50-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "7ac2473c-e12c-b5bf-4442-39feb7a488d3",
+     "file_manager_id": "ee7cee42-8156-438c-9f47-698ea2295a44"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Ord_3375535-69074-Gina_Hinojosa_Campaign__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:05-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "05ce7673-a754-717a-f60f-ca4856aad3fc",
+     "file_manager_id": "cc92e725-e6f0-4896-b87b-c786fd04bcb4"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Ord_3375977-69074-Gina_Hinojosa_Campaign__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:05-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "a2a629a4-2c8b-15bf-daaa-e714b2d611c8",
+     "file_manager_id": "b7705016-c2c4-4e5d-a241-9b9439d6f58d"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Ord_3380311-69074-Gina_Hinojosa_Campaign__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:05-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "498a4e6e-f9fd-8cc2-5adb-4254baf96a35",
+     "file_manager_id": "2ca68dec-c024-43ee-937b-41f23f156509"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Ord_3384323-69074-Gina_Hinojosa_Campaign__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:05-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "0071d0c2-38cc-0201-ad34-b055d82e882f",
+     "file_manager_id": "89ddc1b6-08ea-4dbb-abe5-18e44da9cc0c"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Ord_3391054-69074-Gina_Hinojosa_Campaign__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:43:05-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "c57cbe42-9d88-ee56-2367-d0ec498d3cff",
+     "file_manager_id": "e4a90df0-46d2-47cf-b13a-86715e0de95f"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3362673-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "67342563-8a0a-d73b-2c98-aebeb61a672f",
+     "file_manager_id": "ee0a33ea-5184-4d5a-9fe9-7b00870e48a0"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3371813-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "42bf55fb-a2d6-3992-e9d0-25be2a89cad5",
+     "file_manager_id": "245e178f-6f7d-47e7-908f-3c80444ed79d"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3371907-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "77601b86-8421-8504-7382-17d30a8b54cc",
+     "file_manager_id": "1cb5f935-8743-47a1-9ddc-1b48691f7155"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3376423-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "6c329bc4-2378-d480-8f1f-1ee9396b6038",
+     "file_manager_id": "8fbb90ba-9099-42ea-a965-029479855d9f"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3380941-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "27592956-d230-c099-7e10-3c0a0b3e81aa",
+     "file_manager_id": "ec5e5dad-a65f-465e-9c35-8f4f03083525"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3380987-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "eb5c806e-8a06-4859-c7a6-32c2ef26926b",
+     "file_manager_id": "fc166ca6-1881-456d-8540-8012c09ee28b"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3381966-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "88f19abf-00fa-d25d-187d-9ff10588c42b",
+     "file_manager_id": "0cfcea9f-4932-48df-aac9-91c37a1f44ac"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3396156-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:13-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "31ed286d-9a86-1821-2b75-bf90e2bf5348",
+     "file_manager_id": "ff4a6d26-edf1-4456-80e8-4c6d1b4ccea0"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3375696-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:12-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "1dbcbcc6-2790-7ee3-f347-463bc43f0c21",
+     "file_manager_id": "a6c0af53-44d8-4a8d-92e8-5ed02f1fe081"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3380955-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:12-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "ca324591-e290-4b04-3a28-dc9f993eb388",
+     "file_manager_id": "510e4001-66fd-4f51-b55f-d4d51ac9b798"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3384890-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:12-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "b46429f0-08c1-0af8-c05d-fa4a4e0858b7",
+     "file_manager_id": "a98261b4-f996-4009-bd45-84d8f8334ed0"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3385327-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:12-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "c5ebcb3f-d29e-ce46-89ba-27184a01643c",
+     "file_manager_id": "3bebd6ba-82db-42c1-8b45-df1497e4bc82"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Ord_3391633-20937-Texans_for_Greg_Abbott__VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:42:12-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "98c5a6a1-227d-82fd-4af8-8f3a44a4b084",
+     "file_manager_id": "e7358df9-89b0-4d96-b469-e9d2be87df47"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/NRSC and Cotton for Senate",
+     "name": "Ord_3384698-69523-NRSC_and_Cotton_for_Senate_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:40:26-05:00",
+     "folder_id": "49e0b5da-361b-443e-b544-c79b3f56b6b7",
+     "file_id": "d8f96f83-ab0b-cf6a-9c07-67d2765466bc",
+     "file_manager_id": "cc8d9702-55ce-42d4-b2b2-70b1520995de"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/NRSC and Cotton for Senate",
+     "name": "Ord_3384815-69523-NRSC_and_Cotton_for_Senate_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:40:26-05:00",
+     "folder_id": "49e0b5da-361b-443e-b544-c79b3f56b6b7",
+     "file_id": "6d40209c-65e1-d224-6a47-81786ba63e7f",
+     "file_manager_id": "d7acfb00-919f-4295-adec-e23bdb3ebbc9"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Arkansas 4 Strng Communites",
+     "name": "Ord_3353084-69126-Arkansas_4_Strng_Communites_VNS__2026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:40:00-05:00",
+     "folder_id": "22884681-8f65-e164-dc27-3bb3224a681e",
+     "file_id": "b559385d-3a10-73b9-ed20-083221bbf818",
+     "file_manager_id": "4aa1b575-5131-4450-a649-ea67e0bfc4b2"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3362679-67656-Dan_Patrick_for_TX_lt__Governor_926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:16-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "6cdbce77-bcd7-9d4a-e8ed-1b23fabf0bdd",
+     "file_manager_id": "7bee6673-7996-47ee-8163-203a7efae9e9"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3376464-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:16-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "49eb6889-ebf2-61f2-5ec6-78bfe4f68aae",
+     "file_manager_id": "1500f705-3bb4-4d1b-afa2-a9612c4d518c"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3361878-67656-Dan_Patrick_for_TX_lt__Governor_926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:15-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "68e59c06-3245-8c70-48fb-00119fbe5997",
+     "file_manager_id": "6c12a271-fabc-4c40-8fe4-5629e13d2067"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3361912-67656-Dan_Patrick_for_TX_lt__Governor_926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:15-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "f6b7d89e-ec52-b40d-7fd0-ea21abb228c8",
+     "file_manager_id": "54abcb6e-d0ef-4ba6-bc94-0a1e1bb2d2b6"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3384258-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:15-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "d10c0c5a-34f3-ba0c-476c-74f4ba1b605e",
+     "file_manager_id": "74559d4f-52ca-4ff2-95c3-848aba9631fc"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3362679-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:14-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "196579ad-6bba-51a4-c412-70de1b51cc1e",
+     "file_manager_id": "108df0aa-3537-4b04-a254-5c2fdfa9767a"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3384256-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:14-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "04633ec2-9e4e-6732-6094-03ba0dd241c3",
+     "file_manager_id": "4bb42fcd-7dbc-4ef4-87e6-db128e5ec353"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3361878-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:13-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "c777bd39-e926-e24d-1725-75d72eba47d1",
+     "file_manager_id": "7f9d6e6c-99bb-4e4d-bf47-aea01fe3394e"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3380804-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:13-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "1d963a6d-1518-c473-f6a4-20fee8a04388",
+     "file_manager_id": "fba2491e-2187-4fa6-8a00-de63f4f53e43"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3380805-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:13-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "430b50e0-49db-4749-3554-583f6e0bdaf3",
+     "file_manager_id": "4e2c3d44-92c7-4126-9406-d163542f7235"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3385150-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:13-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "a36e65d0-ed80-866b-54a6-d9d925bb59bb",
+     "file_manager_id": "9e1c3560-7d4e-4fdf-996b-188c2e089be0"
+    },
+    {
+     "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
+     "name": "Inv_3361912-67656-Dan_Patrick_for_TX_lt__Governor_1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:38:12-05:00",
+     "folder_id": "3c82f67a-0582-c264-d8ea-3c029f8f4c47",
+     "file_id": "e5c7d9f7-eb27-08bd-506a-c7455c6fb2a9",
+     "file_manager_id": "2ccee633-d34c-4c04-bb64-3438bdd2dd67"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3359010-69110-Cotton_For_Senate__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:13-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "d59a258b-ccc4-3cf3-6727-9c43481973c3",
+     "file_manager_id": "38aab893-fcb3-4517-8c9b-6d0762abed89"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3359005-69110-Cotton_For_Senate__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:12-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "5fb68942-1f8e-5837-ea35-78f7f451899d",
+     "file_manager_id": "11aa01a8-a955-440d-b294-54cfc0d4911a"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3362260-69110-Cotton_For_Senate__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:12-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "37c76be1-e6f5-d408-3de3-147669bd007c",
+     "file_manager_id": "988f617a-2759-42d2-a4f6-e01919dfb4d1"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3368807-69110-Cotton_For_Senate__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:12-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "515e2ded-b06d-ed0e-5b67-3350299d7aee",
+     "file_manager_id": "ae1b6ff0-7cf0-415f-8955-c1feae26de72"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3375963-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:12-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "0978f4d3-83f6-5f6a-17ab-1da7e00c94ea",
+     "file_manager_id": "18ff788b-9ff8-4aa5-a18d-c5e2d26ecd1a"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3362264-69110-Cotton_For_Senate__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:11-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "d5d0eeca-44c9-f743-2c49-ec67577dcae3",
+     "file_manager_id": "9518fc0a-59d6-4e93-befe-b96ebbf92325"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3371378-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:11-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "b86d6472-9214-7ee2-26e3-3303186a74de",
+     "file_manager_id": "d9ac0183-ea30-4270-b9fc-8e4bd5601c15"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3368807-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:10-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "a1bb1aac-27a7-3574-92b3-11690f532a21",
+     "file_manager_id": "ceab6b03-e4ae-4257-96a6-1fceeb7e4bb2"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3368837-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:10-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "7901cd46-de1d-b354-c5c8-1fe6f4dcbc85",
+     "file_manager_id": "346f40cf-86cc-4b38-8e61-8a09c3fc5e66"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3375980-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:10-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "846b2c11-85d5-d482-dbd5-0e8826a3e719",
+     "file_manager_id": "f09bf5e1-20a7-4e2c-acee-8c837a83e53c"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3376617-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:10-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "2305f048-10e6-7f7a-dc27-6f416db94609",
+     "file_manager_id": "99a7de9f-246a-4653-8daa-3ec7091aad1d"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Cotton For Senate",
+     "name": "Inv_3376621-69110-Cotton_For_Senate__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:37:10-05:00",
+     "folder_id": "26fe3ec4-99bd-c7f0-3895-a61e94d9cab8",
+     "file_id": "31e4f137-9b1a-3baf-f69c-cac712121a32",
+     "file_manager_id": "4f824c78-d7df-4596-873e-baf9fecf3ef1"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345510-61738-Sarah_for_Governor_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:27-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "cea33873-858f-5be5-4843-e1c3e857436a",
+     "file_manager_id": "a6d6a7cd-3e9c-47be-84b8-a1537e4db1f4"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345516-61738-Sarah_for_Governor_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:27-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "775d69d8-1b75-e9c6-02d5-a935fef3a570",
+     "file_manager_id": "26f527ce-7ca3-4ffb-94ac-db755b5c9928"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345529-61738-Sarah_for_Governor_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:26-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "5d3d2554-2173-441e-2764-f24ddc1d1ac5",
+     "file_manager_id": "754307ae-f2db-4ee8-aff4-a5c7cb2c22ee"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345516-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:25-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "7393f589-aeee-76d4-b07a-31a831add244",
+     "file_manager_id": "7ce07062-4460-4689-8ef9-32d6b86329d6"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345524-61738-Sarah_for_Governor_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:25-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "9ade3b0b-2ea7-efb7-8e9a-db8e3af54cb5",
+     "file_manager_id": "50f2be42-d88a-4484-9a07-3095fd7df49f"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3370117-61738-Sarah_for_Governor_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:25-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "08a9243f-43a1-a5ed-7a2d-1503c7383fd0",
+     "file_manager_id": "7bd50875-bb5f-493a-ab12-e7728092fab8"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3371318-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:25-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "b5c481f7-2c98-9246-e2b4-df013935b3d9",
+     "file_manager_id": "35ad3019-0816-43b5-8cba-19cdfee7392e"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3376024-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:25-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "4c782efd-dd64-e2d3-ff1e-15b205089674",
+     "file_manager_id": "f6d54a4a-6f41-4716-aea6-e8dfdd9c7758"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345540-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:24-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "71bcaed2-703a-3ece-adaa-2b6cca2ad574",
+     "file_manager_id": "4dd2a065-3154-45a9-a54d-b14734faa572"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345545-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:24-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "0f466ac1-59a9-0eb0-f618-054edc6eaded",
+     "file_manager_id": "c70d1413-576e-4054-b73d-5a7b5f2bda7d"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3376029-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:23-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "c1421ba9-3f29-22f3-6cd1-c4e940220a6b",
+     "file_manager_id": "61816f08-68bd-4e11-864e-13b44a398441"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345551-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:22-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "3eeacc4b-4217-81bd-95a6-debc07b35872",
+     "file_manager_id": "d87ce52f-1b06-4355-bb55-0c6f1f9fd8e8"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3380496-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:22-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "152d0b57-b766-4edc-2b57-82f287e58133",
+     "file_manager_id": "8aed7c8d-b5ea-49ee-9022-37e203b65141"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3384746-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:22-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "7fbe2b3f-5fb7-7f7f-f11b-c79d330c8cbc",
+     "file_manager_id": "6501304c-189e-43d1-a271-449e5a21e4f2"
+    },
+    {
+     "path": "Political Files/2026/State/Sarah for Governor",
+     "name": "Inv_3345538-61738-Sarah_for_Governor_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:35:21-05:00",
+     "folder_id": "f68c5648-169d-4459-1e8c-22990e708482",
+     "file_id": "9facccbb-be1b-b8b5-a498-9de272351e3e",
+     "file_manager_id": "7259e3b4-a6ec-4963-a587-8ca643d340a7"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3351930-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:21-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "65445709-4221-e01d-242a-a1fcf1d05b42",
+     "file_manager_id": "960bed94-8763-4399-ace7-f259f0c3dc30"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3351933-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:21-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "d11d2ed2-a253-4665-3ada-2d53f3dc4770",
+     "file_manager_id": "3efa4fbd-f288-42d6-abf4-86deb45470d3"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3365086-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:20-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "afabdea2-7a51-1f74-dc02-9b5f62886c04",
+     "file_manager_id": "97ca90eb-aaa8-4c71-a040-d4dbf5c52513"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3365089-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:20-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "26284580-7f8c-b35d-e8de-4fc7f7d0f245",
+     "file_manager_id": "4178138e-d2fe-444a-a082-985511ce8599"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3354988-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:19-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "9b0c7e05-8a80-d417-6262-3bdd8aaf97d5",
+     "file_manager_id": "a11f0134-dad4-4506-88d3-5b93f449dc2b"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3355330-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:19-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "2e63a11a-b974-be05-675a-d387f0df2300",
+     "file_manager_id": "2dcf5b72-e872-449d-8542-f61d221f29be"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3380311-69074-Gina_Hinojosa_Campaign__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:19-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "1a3725a7-4f0c-ab6d-d1b3-e799bc594e59",
+     "file_manager_id": "31e5343e-fb2c-43f3-81fe-d6d0eb5b3530"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3361981-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:18-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "e46fe671-4c3e-d864-3866-9b824b106d8e",
+     "file_manager_id": "d9b74f45-726d-4e74-ae7b-c15bbd51a984"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3370838-69074-Gina_Hinojosa_Campaign__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:18-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "5573d9e9-7363-8791-e71c-f64d81ce5fdf",
+     "file_manager_id": "f91116d3-809f-4e8d-8345-70059b3e70c1"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3375535-69074-Gina_Hinojosa_Campaign__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:18-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "8032707f-734a-6568-cad0-9e1ac6cb9abf",
+     "file_manager_id": "2e0caa9d-6dcb-4565-a1b6-59cc065e0489"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3384323-69074-Gina_Hinojosa_Campaign__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:18-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "a93f9764-4c80-95fc-a0fd-3402d35d374a",
+     "file_manager_id": "58f16a30-b028-4d46-b10b-5d517620a52b"
+    },
+    {
+     "path": "Political Files/2026/State/Gina Hinojosa Campaign",
+     "name": "Inv_3361970-69074-Gina_Hinojosa_Campaign__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:34:17-05:00",
+     "folder_id": "09cb1642-3568-c873-6dcc-9401d58283e4",
+     "file_id": "b0b9a0e0-7435-9818-7833-ceb1f2f829bf",
+     "file_manager_id": "37a135b0-be51-4f94-817c-795ad88bb12e"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3363104-20937-Texans_for_Greg_Abbott__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:52-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "d6f78170-b10c-2b9c-4827-881ccf36df92",
+     "file_manager_id": "fe3d8297-199e-48c0-86c8-79c3fc6f30d5"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3345895-20937-Texans_for_Greg_Abbott__VNS__826",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:51-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "74166384-0149-a455-ccb7-dbadba56aa63",
+     "file_manager_id": "769efb85-71d4-4dd7-85d4-b3702089a434"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3362673-20937-Texans_for_Greg_Abbott__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:51-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "d593bd92-ae4b-ac21-f6e1-ca640a3951f6",
+     "file_manager_id": "824262b0-26b0-4158-a023-ae6edb867ae2"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3353992-20937-Texans_for_Greg_Abbott__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:24-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "871d4c00-4bb0-3231-bc94-879b44dd98ca",
+     "file_manager_id": "a35bc564-5a02-4057-9d45-01ec3621a70f"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3359036-20937-Texans_for_Greg_Abbott__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:24-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "ad4a64a3-7eda-691b-d5b7-0f687e91f8a9",
+     "file_manager_id": "69496e7e-ab80-4a8c-9894-e280a206a939"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3346184-20937-Texans_for_Greg_Abbott__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:23-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "706cde4b-16d2-3a67-c022-ac92f19e4b61",
+     "file_manager_id": "0af3cccc-1fc7-43e9-af55-124210de6ce2"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3346569-20937-Texans_for_Greg_Abbott__VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:23-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "2ff3c291-e2f1-4637-a327-b20f0ecbdc7a",
+     "file_manager_id": "d1701e89-d000-4bf1-a0d1-b5fbcd1dea61"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3381966-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:23-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "e4b7b2fe-0b12-4435-9e78-c697299f381a",
+     "file_manager_id": "a58fccaa-68b4-4353-aa46-4f901bc721ae"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3371813-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:22-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "876db4fa-45a9-ce7b-baf6-ed66dfb3dbb6",
+     "file_manager_id": "ac3842c5-a470-4964-afcb-1d025d4ea835"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3371907-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:22-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "eeb2386f-514f-6215-c0e2-bca6aa3be188",
+     "file_manager_id": "a04bc768-8b08-43cb-8c6c-83dc650db038"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3384890-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:22-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "3304dac5-906e-b761-33a4-1cb99b78f91c",
+     "file_manager_id": "561bfaa9-653b-4fcc-9b91-6002a3f02bd2"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3376423-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:21-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "ce54d140-abd8-4160-dca4-df64a73a9051",
+     "file_manager_id": "f769cb29-69de-4304-a5c7-e7eba2ea4600"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3385327-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:21-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "2dea56f7-f4f1-eef6-d194-b10ea5a52910",
+     "file_manager_id": "681fdad7-e74a-4b21-bc75-d4570714291e"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3362673-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:20-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "a89e4058-2296-69b5-cdf9-1ff8a88e150a",
+     "file_manager_id": "87b26bb8-a678-4b0b-bd28-2edccee0e53a"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3375696-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:19-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "8571fe97-cd06-a719-fcbe-f43f8475d330",
+     "file_manager_id": "30cc5def-1c16-41aa-86a6-6e51d313563d"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3380941-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:19-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "be7466c2-d18a-a253-f5d4-72ec7949aebc",
+     "file_manager_id": "13cb26f5-4951-46e7-8485-1b1936f2e7fd"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3380987-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:18-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "f87c66af-84a2-b9eb-26d1-b5a3b10d2400",
+     "file_manager_id": "951df237-2938-48d2-bff4-0a6ad2ad03d1"
+    },
+    {
+     "path": "Political Files/2026/State/Texans for Greg Abbott",
+     "name": "Inv_3380955-20937-Texans_for_Greg_Abbott__VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:32:17-05:00",
+     "folder_id": "cc6fd003-e879-44d3-2e4e-11699641ae31",
+     "file_id": "ca2023a3-ed42-d6de-202f-2e2dac85275a",
+     "file_manager_id": "4809acf7-a6e5-4f4e-8639-ffe7d1af2eb9"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/NRSC and Cotton for Senate",
+     "name": "Inv_3384698-69523-NRSC_and_Cotton_for_Senate_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:30:08-05:00",
+     "folder_id": "49e0b5da-361b-443e-b544-c79b3f56b6b7",
+     "file_id": "c86eed5b-1803-1993-0493-5be9f7708834",
+     "file_manager_id": "fcd56adc-77b8-459e-8beb-dfa214659dd4"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Arkansas 4 Strng Communites",
+     "name": "Inv_3353084-69126-Arkansas_4_Strng_Communites_VNS__1026",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:28:46-05:00",
+     "folder_id": "22884681-8f65-e164-dc27-3bb3224a681e",
+     "file_id": "80abf061-4f2d-eaab-6c77-056d4194d09e",
+     "file_manager_id": "03c15a45-f8d2-4682-9d1f-d2afbfaefe0b"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Arkansas 4 Strng Communites",
+     "name": "Inv_3341398-69126-Arkansas_4_Strng_Communites_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:28:45-05:00",
+     "folder_id": "22884681-8f65-e164-dc27-3bb3224a681e",
+     "file_id": "3a04cb44-4b0b-bab3-f341-24e10869734d",
+     "file_manager_id": "80c32bc6-c0d1-400a-8bb5-e73b5ad6b0f0"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Arkansas 4 Strng Communites",
+     "name": "Inv_3353084-69126-Arkansas_4_Strng_Communites_VNS__926",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T09:28:45-05:00",
+     "folder_id": "22884681-8f65-e164-dc27-3bb3224a681e",
+     "file_id": "b80dec9f-48ae-f443-df5b-5b89e94c020e",
+     "file_manager_id": "4eca76d0-8e05-4eb5-b147-26417f33a7e0"
+    },
     {
      "path": "Political Files/2026/State/Dan Patrick for TX LT Governor",
      "name": "10005367_OrderContract_10005367_Dan Patrick (DPatrick for TX Lt Gov) (GE)",
@@ -56208,7 +57344,7 @@
    "facility_id": "005142",
    "root_folder": "066fe9ff-af34-9967-baf6-e79082325510",
    "profile": "cable-profile/005142",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "8ba413bc-e9a1-67ba-500a-949a0d453202",
     "2018": "c2f2cefb-cb81-0828-1a98-37038ab70142",
@@ -106346,7 +107482,7 @@
    "facility_id": "005341",
    "root_folder": "c27d2446-3db1-98e5-c8da-c15eb4017972",
    "profile": "cable-profile/005341",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "a8a75959-fe97-b6f8-f4ba-83d3c63e4fc1",
     "2018": "7a7f048d-03a1-4928-fd73-b35b2435168b",
@@ -108439,7 +109575,7 @@
    "facility_id": "007052",
    "root_folder": "865f6655-ac09-9c6f-4ec0-15bd1f90d136",
    "profile": "cable-profile/007052",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "f5fa9f0b-accf-2891-1a9d-acbac527649f",
     "2015": "dbf28427-8974-d119-6ef9-504ff1cbe815",
@@ -108467,7 +109603,7 @@
    "facility_id": "003680",
    "root_folder": "0282e43a-654c-839c-e944-85178e64cc0f",
    "profile": "cable-profile/003680",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "ffc084b2-ca7e-0ca0-40b0-a9ab89ae7d4d",
     "2015": "7255369b-44eb-66b0-ebdb-93c4342b4d31",
@@ -108589,7 +109725,7 @@
    "facility_id": "006379",
    "root_folder": "6c2e64ea-5aac-7d52-1ef0-91623a95b225",
    "profile": "cable-profile/006379",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "7948de73-05d9-2ca6-944f-985bb33452f1",
     "2015": "29341970-f20c-07b7-96b8-ff8356a9c90c",
@@ -108617,7 +109753,7 @@
    "facility_id": "016728",
    "root_folder": "e5b9c943-10a3-225d-cdc4-b9f1b4411a0a",
    "profile": "cable-profile/016728",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "1116d608-3dbb-3731-dff2-e6aa38b93b7e",
     "2015": "e1155b07-b9cd-a790-8658-715fbe79379b",
@@ -108759,7 +109895,7 @@
    "facility_id": "007033",
    "root_folder": "9e4c7d95-34fd-5570-9a5c-1e9ab4e66ddc",
    "profile": "cable-profile/007033",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "15ebaafd-742c-3bfd-8d12-0f7603f04259",
     "2015": "6ec8bf30-c78b-32a7-a5c6-886e35ce2144",
@@ -108787,7 +109923,7 @@
    "facility_id": "010036",
    "root_folder": "1569c0cf-22e8-5bfe-35c8-aa1751a93e93",
    "profile": "cable-profile/010036",
-   "scraped_at": "2026-12-08T08:22:48Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "37a24c7e-e732-7ebf-e445-782fc93ad929",
     "2015": "f30b4203-8b55-941b-24f0-e7e10eee6ce9",
@@ -108815,7 +109951,7 @@
    "facility_id": "005143",
    "root_folder": "0aadd1d9-9176-4a37-67a8-0b457f583cf8",
    "profile": "cable-profile/005143",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2017": "91a92350-cbba-d47a-c21b-b72f0306ab77",
     "2018": "25db26c6-f423-128b-b09a-57ed4a1f00a8",
@@ -159799,7 +160935,7 @@
    "facility_id": "008277",
    "root_folder": "2832ec99-417b-76ad-1b9f-edc21774de0b",
    "profile": "cable-profile/008277",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "a18e838a-ec38-ea1c-d1b1-2171ce991250",
     "2015": "17bc185a-3e10-a22b-0b78-875ac38be47c",
@@ -159827,7 +160963,7 @@
    "facility_id": "010740",
    "root_folder": "78db5cfe-9e84-bc0d-ffbc-f183d3a456b0",
    "profile": "cable-profile/010740",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "e732cc2c-b053-61bf-d77b-c8c4327e41c7",
     "2015": "b8096ae6-6ef2-25d2-6e19-fd35ddc07e56",
@@ -160077,7 +161213,7 @@
    "facility_id": "007036",
    "root_folder": "497d7643-b970-0bbd-34f2-22ef01c30307",
    "profile": "cable-profile/007036",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "83005020-6e3b-ea2f-ab4d-9259a57550cf",
     "2015": "abbbdefb-fdb2-8043-116a-056e2471ae22",
@@ -160261,7 +161397,7 @@
    "facility_id": "003478",
    "root_folder": "f10c386d-50e2-15da-742b-eec67690a8c2",
    "profile": "cable-profile/003478",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "631b6243-963c-7c7d-9074-5e56b6223b42",
     "2015": "34ffdece-676f-c151-602b-def93572037d",
@@ -160286,6 +161422,7 @@
     "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - ECHOLS FOR CONGRESS - LA CD-5": "78fbcfab-b5aa-a187-c8f6-db5c49431f8b",
     "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - FIRMENT FOR CONGRESS": "ad6eda2e-2821-f808-26ec-1b1e8f47455f",
     "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - MIKE JOHNSON FOR LA - CD-4": "d7dfc517-8bc3-0de8-4947-dfe3ca1ca4db",
+    "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - PAT MOORE LA CD5": "1bd5d15e-1f60-2476-d9de-42c265dbf614",
     "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - RICK EDMONDS FOR LOUISIANA": "df0959e6-4b14-601e-5137-4c3c4b70169a",
     "Political Files/2026/Federal/US House/Monroe-El Dorado/PCA - BLAKE MIGUEZ FOR LOUISIANA": "7c308a81-d988-cffa-ace9-c8a8b5c0e2dd",
     "Political Files/2026/Federal/US Senate": "438b1f90-2ba3-e69d-b197-b71c0ad3f7fa",
@@ -160327,6 +161464,24 @@
     "Political Files/2026/State/Monroe-El Dorado/State House/AMP - FIRMENT FOR CONGRESS": "287fa63b-e69b-5a75-cb0b-5077090d60e7"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - PAT MOORE LA CD5",
+     "name": "732542_NAB_Form_20261208112437",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T16:53:54-05:00",
+     "folder_id": "1bd5d15e-1f60-2476-d9de-42c265dbf614",
+     "file_id": "44a634eb-bb98-ecf7-1ae1-2fefa3242c24",
+     "file_manager_id": "71c3ab3b-d287-4ec9-a63a-04f8cde9ab14"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - PAT MOORE LA CD5",
+     "name": "732542_Order_Contract_20261208112431",
+     "ext": "pdf",
+     "uploaded": "2026-12-08T16:53:51-05:00",
+     "folder_id": "1bd5d15e-1f60-2476-d9de-42c265dbf614",
+     "file_id": "e716841c-e90c-d2ab-a157-c882be8475b0",
+     "file_manager_id": "10d523ff-2a95-4d7b-bef9-d4b6ab6d68c1"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Monroe-El Dorado/AMP - FIRMENT FOR CONGRESS",
      "name": "732497_NAB_Form_20261207110531",
@@ -163855,7 +165010,7 @@
    "facility_id": "004289",
    "root_folder": "cdee00c3-64fb-d199-4d4c-b71dd549a187",
    "profile": "cable-profile/004289",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "7afb2700-6530-4729-cae5-f74e96799b7c",
     "2015": "bbb92733-60e2-8e21-a6d2-e86039043540",
@@ -166157,7 +167312,7 @@
    "facility_id": "008858",
    "root_folder": "d510e6a7-4f45-a0d3-a76c-5a1f573d52d5",
    "profile": "cable-profile/008858",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "997d5c72-4c87-f06a-8178-94aeac54846f",
     "2015": "2f687d40-8d29-ebb3-6ef7-e46b2248fad6",
@@ -166185,7 +167340,7 @@
    "facility_id": "022095",
    "root_folder": "19aabc03-6246-dd44-3b54-c7e3fa0318e4",
    "profile": "cable-profile/022095",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "8f10b9f9-1f5e-4161-11f9-8e2faee2c017",
     "2015": "bbd41ad1-06c8-15be-a0f0-89c62f3cf1fb",
@@ -166213,7 +167368,7 @@
    "facility_id": "008273",
    "root_folder": "b0dbee07-8242-11d0-1d0c-3704b85765ef",
    "profile": "cable-profile/008273",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "d0be6a3e-3a52-b2aa-fa90-cc0bdf31b7ca",
     "2015": "f1905e9a-6684-17ce-1409-70701d415730",
@@ -166241,7 +167396,7 @@
    "facility_id": "015650",
    "root_folder": "ea41c606-547e-a802-a0d8-c11fa743eef0",
    "profile": "cable-profile/015650",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "b6c925cf-f344-5015-992d-19d7dbac98a7",
     "2015": "a6ead5f3-cfc2-4959-2c20-47282575a66a",
@@ -166269,7 +167424,7 @@
    "facility_id": "003084",
    "root_folder": "5bd9755d-b4bc-f5f5-1e8b-9defd8ac2ade",
    "profile": "cable-profile/003084",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "fa79c064-f3b3-63a1-ea2a-ab9e972cc57a",
     "2015": "7e8133cc-d8c2-0331-f552-f9ed6d3f88db",
@@ -168681,7 +169836,7 @@
    "facility_id": "022352",
    "root_folder": "e690a879-3fcc-1cfc-0fff-d8487d6bb612",
    "profile": "cable-profile/022352",
-   "scraped_at": "2026-12-08T00:36:55Z",
+   "scraped_at": "2026-12-08T22:28:20Z",
    "year_folders": {
     "2014": "926e4127-94ee-dea9-3a6e-0c503c9c31f8",
     "2015": "6a44a346-37c7-9c0d-a7fd-f6df8d97724b",
@@ -168710,41 +169865,41 @@
  "blocked": null,
  "attempted": {
   "002247": "2026-12-08T08:22:48Z",
-  "002460": "2026-12-08T08:22:48Z",
+  "002460": "2026-12-08T22:28:20Z",
   "003002": "2026-12-08T08:22:48Z",
-  "003084": "2026-12-08T00:36:55Z",
+  "003084": "2026-12-08T22:28:20Z",
   "003376": "2026-12-08T08:22:48Z",
-  "003478": "2026-12-08T00:36:55Z",
-  "003680": "2026-12-08T08:22:48Z",
-  "004289": "2026-12-08T00:36:55Z",
-  "004321": "2026-12-08T08:22:48Z",
+  "003478": "2026-12-08T22:28:20Z",
+  "003680": "2026-12-08T22:28:20Z",
+  "004289": "2026-12-08T22:28:20Z",
+  "004321": "2026-12-08T22:28:20Z",
   "004383": "2026-12-08T08:22:48Z",
-  "005142": "2026-12-08T08:22:48Z",
-  "005143": "2026-12-08T00:36:55Z",
-  "005341": "2026-12-08T08:22:48Z",
-  "006379": "2026-12-08T08:22:48Z",
-  "007033": "2026-12-08T08:22:48Z",
-  "007036": "2026-12-08T00:36:55Z",
-  "007052": "2026-12-08T08:22:48Z",
-  "008048": "2026-12-08T08:22:48Z",
-  "008273": "2026-12-08T00:36:55Z",
-  "008277": "2026-12-08T00:36:55Z",
-  "008564": "2026-12-08T08:22:48Z",
+  "005142": "2026-12-08T22:28:20Z",
+  "005143": "2026-12-08T22:28:20Z",
+  "005341": "2026-12-08T22:28:20Z",
+  "006379": "2026-12-08T22:28:20Z",
+  "007033": "2026-12-08T22:28:20Z",
+  "007036": "2026-12-08T22:28:20Z",
+  "007052": "2026-12-08T22:28:20Z",
+  "008048": "2026-12-08T22:28:20Z",
+  "008273": "2026-12-08T22:28:20Z",
+  "008277": "2026-12-08T22:28:20Z",
+  "008564": "2026-12-08T22:28:20Z",
   "008567": "2026-12-08T08:22:48Z",
   "008691": "2026-12-08T08:22:48Z",
-  "008858": "2026-12-08T00:36:55Z",
+  "008858": "2026-12-08T22:28:20Z",
   "008859": "2026-12-08T08:22:48Z",
-  "010036": "2026-12-08T08:22:48Z",
-  "010740": "2026-12-08T00:36:55Z",
+  "010036": "2026-12-08T22:28:20Z",
+  "010740": "2026-12-08T22:28:20Z",
   "011859": "2026-12-08T08:22:48Z",
   "013331": "2026-12-08T08:22:48Z",
   "014241": "2026-12-08T08:22:48Z",
-  "015650": "2026-12-08T00:36:55Z",
-  "016728": "2026-12-08T08:22:48Z",
-  "020573": "2026-12-08T08:22:48Z",
+  "015650": "2026-12-08T22:28:20Z",
+  "016728": "2026-12-08T22:28:20Z",
+  "020573": "2026-12-08T22:28:20Z",
   "021784": "2026-12-08T08:22:48Z",
-  "022095": "2026-12-08T00:36:55Z",
-  "022352": "2026-12-08T00:36:55Z",
+  "022095": "2026-12-08T22:28:20Z",
+  "022352": "2026-12-08T22:28:20Z",
   "022377": "2026-12-08T08:22:48Z"
  }
 }
