@@ -2,7 +2,7 @@
  "generated": "2026-12-08",
  "data_through": "2026-12-04",
  "cycle_from": 2023,
- "documents_read": 7866,
+ "documents_read": 7874,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -8118,6 +8118,179 @@
    }
   },
   {
+   "key": "ALPHAMEDIAANDPUBLICRELATIONS",
+   "name": "Alpha Media & Public Relations",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 11,
+    "priced": 8,
+    "usd": 36839,
+    "stations": [
+     "KMJJ",
+     "KQXL",
+     "KRRQ",
+     "KRVV",
+     "WEMX",
+     "WQUE"
+    ],
+    "clients": [
+     "Louisiana Coalition for Fair Schools",
+     "Patricia Moore for Congress"
+    ],
+    "first": "2026-05-13",
+    "last": "2026-12-08",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 715537,
+    "media": 138551,
+    "rows": 307,
+    "media_cycle": 0,
+    "cycle": 136254,
+    "years": {
+     "2003": 38544,
+     "2007": 41265,
+     "2009": 1800,
+     "2010": 20685,
+     "2011": 74845,
+     "2012": 1500,
+     "2014": 23410,
+     "2015": 93500,
+     "2016": 41391,
+     "2017": 26719,
+     "2018": 30258,
+     "2019": 105994,
+     "2020": 35309,
+     "2021": 16119,
+     "2022": 27942,
+     "2023": 131974,
+     "2024": 1500,
+     "2025": 1780,
+     "2026": 1000
+    },
+    "committees": 92,
+    "top": [
+     {
+      "f": "1190",
+      "n": "Shawn Wilson",
+      "p": "DEM",
+      "usd": 81786,
+      "cycle": 76456
+     },
+     {
+      "f": "4454",
+      "n": "Larvadain, III Edward",
+      "p": "OTH",
+      "usd": 28123,
+      "cycle": 28123
+     },
+     {
+      "f": "5640",
+      "n": "James U. Jefferson",
+      "p": "DEM",
+      "usd": 10400,
+      "cycle": 10400
+     },
+     {
+      "f": "5603",
+      "n": "Hunter W. Lundy",
+      "p": "DEM",
+      "usd": 9879,
+      "cycle": 9879
+     },
+     {
+      "f": "4933",
+      "n": "Daryl Joy Walters",
+      "p": "DEM",
+      "usd": 6459,
+      "cycle": 1659
+     },
+     {
+      "f": "5759",
+      "n": "Alan Jackson",
+      "p": "DEM",
+      "usd": 1590,
+      "cycle": 1590
+     },
+     {
+      "f": "6431",
+      "n": "RENEW SHREVEPORT PAC, LLC",
+      "p": "OTH",
+      "usd": 1500,
+      "cycle": 1500
+     },
+     {
+      "f": "6298",
+      "n": "Jasmine Green",
+      "p": "DEM",
+      "usd": 1200,
+      "cycle": 1200
+     },
+     {
+      "f": "7316",
+      "n": "Louisiana Coalition for Fair Schools",
+      "p": "OTH",
+      "usd": 1000,
+      "cycle": 1000
+     },
+     {
+      "f": "2638",
+      "n": "Lyndon B. Johnson",
+      "p": "DEM",
+      "usd": 900,
+      "cycle": 900
+     },
+     {
+      "f": "4360",
+      "n": "Grayson Boucher",
+      "p": "REP",
+      "usd": 884,
+      "cycle": 884
+     },
+     {
+      "f": "2884",
+      "n": "Sam L. Jenkins, Jr.",
+      "p": "DEM",
+      "usd": 2343,
+      "cycle": 600
+     },
+     {
+      "f": "4441",
+      "n": "Thomas Alexander Pressly IV",
+      "p": "REP",
+      "usd": 600,
+      "cycle": 600
+     },
+     {
+      "f": "5436",
+      "n": "Lee Arthur Jeter, Sr",
+      "p": "DEM",
+      "usd": 580,
+      "cycle": 580
+     },
+     {
+      "f": "4905",
+      "n": "Hersy Jones",
+      "p": "DEM",
+      "usd": 1330,
+      "cycle": 278
+     }
+    ],
+    "spellings": [
+     "ALPHA MEDIA",
+     "ALPHA MEDIA & PUBLIC RELATIONS",
+     "ALPHA MEDIA AND PUBLIC RELATIONS",
+     "ALPHA MEDIA LLC",
+     "ALPHA MEDIA, LLC",
+     "ALPHAMEDIA"
+    ]
+   }
+  },
+  {
    "key": "QUESTCOMMUNICATIONCONSULT",
    "name": "Quest Communication Consultants",
    "found_by": "political file",
@@ -8920,179 +9093,6 @@
    }
   },
   {
-   "key": "ALPHAMEDIAANDPUBLICRELATIONS",
-   "name": "Alpha Media & Public Relations",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 10,
-    "priced": 7,
-    "usd": 24839,
-    "stations": [
-     "KMJJ",
-     "KQXL",
-     "KRRQ",
-     "KRVV",
-     "WEMX",
-     "WQUE"
-    ],
-    "clients": [
-     "Louisiana Coalition for Fair Schools",
-     "Patricia Moore for Congress"
-    ],
-    "first": "2026-05-13",
-    "last": "2026-12-02",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 715537,
-    "media": 138551,
-    "rows": 307,
-    "media_cycle": 0,
-    "cycle": 136254,
-    "years": {
-     "2003": 38544,
-     "2007": 41265,
-     "2009": 1800,
-     "2010": 20685,
-     "2011": 74845,
-     "2012": 1500,
-     "2014": 23410,
-     "2015": 93500,
-     "2016": 41391,
-     "2017": 26719,
-     "2018": 30258,
-     "2019": 105994,
-     "2020": 35309,
-     "2021": 16119,
-     "2022": 27942,
-     "2023": 131974,
-     "2024": 1500,
-     "2025": 1780,
-     "2026": 1000
-    },
-    "committees": 92,
-    "top": [
-     {
-      "f": "1190",
-      "n": "Shawn Wilson",
-      "p": "DEM",
-      "usd": 81786,
-      "cycle": 76456
-     },
-     {
-      "f": "4454",
-      "n": "Larvadain, III Edward",
-      "p": "OTH",
-      "usd": 28123,
-      "cycle": 28123
-     },
-     {
-      "f": "5640",
-      "n": "James U. Jefferson",
-      "p": "DEM",
-      "usd": 10400,
-      "cycle": 10400
-     },
-     {
-      "f": "5603",
-      "n": "Hunter W. Lundy",
-      "p": "DEM",
-      "usd": 9879,
-      "cycle": 9879
-     },
-     {
-      "f": "4933",
-      "n": "Daryl Joy Walters",
-      "p": "DEM",
-      "usd": 6459,
-      "cycle": 1659
-     },
-     {
-      "f": "5759",
-      "n": "Alan Jackson",
-      "p": "DEM",
-      "usd": 1590,
-      "cycle": 1590
-     },
-     {
-      "f": "6431",
-      "n": "RENEW SHREVEPORT PAC, LLC",
-      "p": "OTH",
-      "usd": 1500,
-      "cycle": 1500
-     },
-     {
-      "f": "6298",
-      "n": "Jasmine Green",
-      "p": "DEM",
-      "usd": 1200,
-      "cycle": 1200
-     },
-     {
-      "f": "7316",
-      "n": "Louisiana Coalition for Fair Schools",
-      "p": "OTH",
-      "usd": 1000,
-      "cycle": 1000
-     },
-     {
-      "f": "2638",
-      "n": "Lyndon B. Johnson",
-      "p": "DEM",
-      "usd": 900,
-      "cycle": 900
-     },
-     {
-      "f": "4360",
-      "n": "Grayson Boucher",
-      "p": "REP",
-      "usd": 884,
-      "cycle": 884
-     },
-     {
-      "f": "2884",
-      "n": "Sam L. Jenkins, Jr.",
-      "p": "DEM",
-      "usd": 2343,
-      "cycle": 600
-     },
-     {
-      "f": "4441",
-      "n": "Thomas Alexander Pressly IV",
-      "p": "REP",
-      "usd": 600,
-      "cycle": 600
-     },
-     {
-      "f": "5436",
-      "n": "Lee Arthur Jeter, Sr",
-      "p": "DEM",
-      "usd": 580,
-      "cycle": 580
-     },
-     {
-      "f": "4905",
-      "n": "Hersy Jones",
-      "p": "DEM",
-      "usd": 1330,
-      "cycle": 278
-     }
-    ],
-    "spellings": [
-     "ALPHA MEDIA",
-     "ALPHA MEDIA & PUBLIC RELATIONS",
-     "ALPHA MEDIA AND PUBLIC RELATIONS",
-     "ALPHA MEDIA LLC",
-     "ALPHA MEDIA, LLC",
-     "ALPHAMEDIA"
-    ]
-   }
-  },
-  {
    "key": "GAGLIANOADVERTISING",
    "name": "Gagliano Advertising",
    "found_by": "political file",
@@ -9120,7 +9120,7 @@
    "name": "Brave New Television",
    "found_by": "political file",
    "fcc": {
-    "docs": 7,
+    "docs": 8,
     "priced": 3,
     "usd": 5400,
     "stations": [
@@ -9138,7 +9138,7 @@
      "Captain Higgins for Congress"
     ],
     "first": "2026-10-12",
-    "last": "2026-12-05",
+    "last": "2026-12-07",
     "away": {
      "docs": 0,
      "usd": 0,
