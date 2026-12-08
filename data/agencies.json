@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "data_through": "2026-12-04",
  "cycle_from": 2023,
- "documents_read": 7841,
+ "documents_read": 7866,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -1152,7 +1152,7 @@
    "name": "Arsement Media Group",
    "found_by": "political file",
    "fcc": {
-    "docs": 107,
+    "docs": 108,
     "priced": 60,
     "usd": 492451,
     "stations": [
@@ -1176,14 +1176,14 @@
      "Will Keaty District Judge 15th Dist of LA",
      "Lindsay/D/Orleans Parish Civil District Judge",
      "Campaign to Elect Will Keaty",
+     "The Committee to Elect Emilia Pardo",
      "Brent Hawkins for Magistrate",
      "Camile Buras / D / Judge Orleans Parish / LA",
      "Marsiglia/R/JP Court Judge, Div",
-     "The Committee to Elect Emilia Pardo",
      "Buras for Judge"
     ],
     "first": "2026-04-24",
-    "last": "2026-12-03",
+    "last": "2026-12-07",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -1658,7 +1658,7 @@
    "name": "MEDIUM BUYING",
    "found_by": "political file",
    "fcc": {
-    "docs": 63,
+    "docs": 64,
     "priced": 18,
     "usd": 706888,
     "stations": [
@@ -1674,7 +1674,7 @@
      "Club for Growth"
     ],
     "first": "2026-09-18",
-    "last": "2026-12-02",
+    "last": "2026-12-07",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -1860,41 +1860,13 @@
    }
   },
   {
-   "key": "PATRIOTMEDIA",
-   "name": "Patriot Media Group",
-   "found_by": "filings",
-   "paid": {
-    "total": 509056,
-    "media": 509056,
-    "rows": 5,
-    "media_cycle": 509056,
-    "cycle": 509056,
-    "years": {
-     "2023": 509056
-    },
-    "committees": 1,
-    "top": [
-     {
-      "f": "6034",
-      "n": "RGA (Republican Governors Association) Right Direction PAC",
-      "p": "REP",
-      "usd": 509056,
-      "cycle": 509056
-     }
-    ],
-    "spellings": [
-     "PATRIOT MEDIA GROUP"
-    ]
-   }
-  },
-  {
    "key": "ELECTRICSYMPHONYMEDIA",
    "name": "Electric Symphony Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 114,
-    "priced": 52,
-    "usd": 505561,
+    "docs": 115,
+    "priced": 53,
+    "usd": 518751,
     "stations": [
      "KARD",
      "KMSS",
@@ -1923,7 +1895,7 @@
      "Blake Miguez for U.S. Congress"
     ],
     "first": "2026-01-23",
-    "last": "2026-12-04",
+    "last": "2026-12-07",
     "away": {
      "docs": 126,
      "usd": 615078,
@@ -1936,6 +1908,34 @@
       "Texans United for a Conservative Majority PAC"
      ]
     }
+   }
+  },
+  {
+   "key": "PATRIOTMEDIA",
+   "name": "Patriot Media Group",
+   "found_by": "filings",
+   "paid": {
+    "total": 509056,
+    "media": 509056,
+    "rows": 5,
+    "media_cycle": 509056,
+    "cycle": 509056,
+    "years": {
+     "2023": 509056
+    },
+    "committees": 1,
+    "top": [
+     {
+      "f": "6034",
+      "n": "RGA (Republican Governors Association) Right Direction PAC",
+      "p": "REP",
+      "usd": 509056,
+      "cycle": 509056
+     }
+    ],
+    "spellings": [
+     "PATRIOT MEDIA GROUP"
+    ]
    }
   },
   {
@@ -3388,9 +3388,9 @@
    "name": "Velocity Agency",
    "found_by": "political file",
    "fcc": {
-    "docs": 15,
-    "priced": 10,
-    "usd": 145785,
+    "docs": 17,
+    "priced": 11,
+    "usd": 148795,
     "stations": [
      "WDSU",
      "WUPL",
@@ -3403,7 +3403,7 @@
      "Seuzeneau For Sheriff"
     ],
     "first": "2026-08-11",
-    "last": "2026-11-10",
+    "last": "2026-12-07",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -3838,6 +3838,146 @@
    }
   },
   {
+   "key": "BRANDONGUICHARDDIGITAL",
+   "name": "Brandon Guichard Digital Group",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 23,
+    "priced": 13,
+    "usd": 161920,
+    "stations": [
+     "KLAX",
+     "WAFB",
+     "WBRZ",
+     "WDSU",
+     "WVUE",
+     "WWL-TV"
+    ],
+    "clients": [
+     "Justice PAC",
+     "Jewett/D/Congress",
+     "Holmes/D/OP Crim Dist Court Div",
+     "Justin for Public Service Commission",
+     "Holmes for Judge",
+     "Pat Moore for Congress",
+     "Roche/D/Judge",
+     "Justin/NP/PSC District 1"
+    ],
+    "first": "2026-08-06",
+    "last": "2026-12-07",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 341049,
+    "media": 22000,
+    "rows": 50,
+    "media_cycle": 22000,
+    "cycle": 271874,
+    "years": {
+     "2021": 23000,
+     "2022": 46175,
+     "2023": 57306,
+     "2025": 165568,
+     "2026": 49000
+    },
+    "committees": 12,
+    "top": [
+     {
+      "f": "1921",
+      "n": "Helena Moreno",
+      "p": "DEM",
+      "usd": 161924,
+      "cycle": 161924
+     },
+     {
+      "f": "2598",
+      "n": "Kimya Holmes",
+      "p": "DEM",
+      "usd": 32000,
+      "cycle": 32000
+     },
+     {
+      "f": "5507",
+      "n": "Dustin Granger",
+      "p": "DEM",
+      "usd": 28000,
+      "cycle": 28000
+     },
+     {
+      "f": "4399",
+      "n": "Jeremy LaCombe",
+      "p": "REP",
+      "usd": 36150,
+      "cycle": 15000
+     },
+     {
+      "f": "6149",
+      "n": "Madison O'Malley",
+      "p": "DEM",
+      "usd": 13950,
+      "cycle": 13950
+     },
+     {
+      "f": "7779",
+      "n": "Lacy Landrum",
+      "p": "OTH",
+      "usd": 9500,
+      "cycle": 9500
+     },
+     {
+      "f": "2727",
+      "n": "Richard Perque",
+      "p": "DEM",
+      "usd": 7500,
+      "cycle": 7500
+     },
+     {
+      "f": "3748",
+      "n": "Jason Hughes",
+      "p": "DEM",
+      "usd": 4000,
+      "cycle": 4000
+     },
+     {
+      "f": "5512",
+      "n": "Lesli Harris",
+      "p": "DEM",
+      "usd": 23000,
+      "cycle": 0
+     },
+     {
+      "f": "4183",
+      "n": "Royce Duplessis",
+      "p": "DEM",
+      "usd": 19675,
+      "cycle": 0
+     },
+     {
+      "f": "1654",
+      "n": "Karen Herman",
+      "p": "DEM",
+      "usd": 5000,
+      "cycle": 0
+     },
+     {
+      "f": "1081",
+      "n": "Orleans Parish Democratic Executive Committee (OPD",
+      "p": "OTH",
+      "usd": 350,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "BRANDON GUICHARD DIGITAL GROUP",
+     "BRANDON GUICHARD DIGITAL"
+    ]
+   }
+  },
+  {
    "key": "LITTLEFIELDCONSULT",
    "name": "LITTLEFIELD CONSULTING",
    "found_by": "political file",
@@ -4009,169 +4149,6 @@
      "LITTLEFIELD CONSULTANTS",
      "LITTLEFIELD CONSULTING LLC",
      "LITTLEFIELD CONSULTING, LLC"
-    ]
-   }
-  },
-  {
-   "key": "BRANDONGUICHARDDIGITAL",
-   "name": "Brandon Guichard Digital Group",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 22,
-    "priced": 13,
-    "usd": 150270,
-    "stations": [
-     "WAFB",
-     "WBRZ",
-     "WDSU",
-     "WGNO",
-     "WVUE",
-     "WWL-TV"
-    ],
-    "clients": [
-     "Justice PAC",
-     "Jewett/D/Congress",
-     "Holmes/D/OP Crim Dist Court Div",
-     "Justin for Public Service Commission",
-     "Holmes for Judge",
-     "Roche/D/Judge",
-     "Justin/NP/PSC District 1",
-     "Lauren Jewett/US Congress/LA/Dem Invoice"
-    ],
-    "first": "2026-08-06",
-    "last": "2026-11-06",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 405511,
-    "media": 22000,
-    "rows": 79,
-    "media_cycle": 22000,
-    "cycle": 293824,
-    "years": {
-     "2020": 31762,
-     "2021": 33750,
-     "2022": 46175,
-     "2023": 68556,
-     "2025": 165568,
-     "2026": 59700
-    },
-    "committees": 20,
-    "top": [
-     {
-      "f": "1921",
-      "n": "Helena Moreno",
-      "p": "DEM",
-      "usd": 161924,
-      "cycle": 161924
-     },
-     {
-      "f": "2598",
-      "n": "Kimya Holmes",
-      "p": "DEM",
-      "usd": 32000,
-      "cycle": 32000
-     },
-     {
-      "f": "5507",
-      "n": "Dustin Granger",
-      "p": "DEM",
-      "usd": 28000,
-      "cycle": 28000
-     },
-     {
-      "f": "4399",
-      "n": "Jeremy LaCombe",
-      "p": "REP",
-      "usd": 36150,
-      "cycle": 15000
-     },
-     {
-      "f": "6149",
-      "n": "Madison O'Malley",
-      "p": "DEM",
-      "usd": 13950,
-      "cycle": 13950
-     },
-     {
-      "f": "5219",
-      "n": "Elroy James",
-      "p": "DEM",
-      "usd": 10700,
-      "cycle": 10700
-     },
-     {
-      "f": "7779",
-      "n": "Lacy Landrum",
-      "p": "OTH",
-      "usd": 9500,
-      "cycle": 9500
-     },
-     {
-      "f": "2727",
-      "n": "Richard Perque",
-      "p": "DEM",
-      "usd": 7500,
-      "cycle": 7500
-     },
-     {
-      "f": "957",
-      "n": "Byron Lee",
-      "p": "DEM",
-      "usd": 7250,
-      "cycle": 7250
-     },
-     {
-      "f": "1763",
-      "n": "William (Billy) Nungesser",
-      "p": "REP",
-      "usd": 17250,
-      "cycle": 4000
-     },
-     {
-      "f": "3748",
-      "n": "Jason Hughes",
-      "p": "DEM",
-      "usd": 4000,
-      "cycle": 4000
-     },
-     {
-      "f": "5512",
-      "n": "Lesli Harris",
-      "p": "DEM",
-      "usd": 23000,
-      "cycle": 0
-     },
-     {
-      "f": "4183",
-      "n": "Royce Duplessis",
-      "p": "DEM",
-      "usd": 19675,
-      "cycle": 0
-     },
-     {
-      "f": "2345",
-      "n": "Leo J. Palazzo",
-      "p": "REP",
-      "usd": 10500,
-      "cycle": 0
-     },
-     {
-      "f": "1315",
-      "n": "Arthur L. Hunter",
-      "p": "DEM",
-      "usd": 7257,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "BRANDON GUICHARD DIGITAL GROUP",
-     "BRANDON GUICHARD",
-     "BRANDON GUICHARD DIGITAL"
     ]
    }
   },
@@ -6452,6 +6429,95 @@
    }
   },
   {
+   "key": "FLEXPOINTMEDIA",
+   "name": "FlexPoint Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 64,
+    "priced": 30,
+    "usd": 80230,
+    "stations": [
+     "003478",
+     "KALB",
+     "KARD",
+     "KLAX",
+     "KLFY",
+     "KMSS",
+     "KNOE",
+     "KPLC",
+     "KPXJ",
+     "KSLA",
+     "KTAL",
+     "KTBS",
+     "KTVE",
+     "KXKS",
+     "WNOL",
+     "WNTZ"
+    ],
+    "clients": [
+     "Firment for Congress",
+     "Michael Gabriel Firment/Congress/LA/Rep",
+     "Americans for Open Government",
+     "Strong ND Fund",
+     "Order Brand",
+     "AFC Victory Fund",
+     "Fimentfor Congress"
+    ],
+    "first": "2026-02-24",
+    "last": "2026-12-07",
+    "away": {
+     "docs": 55,
+     "usd": 3322946,
+     "clients": [
+      "Texas PAC",
+      "Californians For Voter",
+      "FRAPS gos ae Site Mandel by dave taller",
+      "SOriginal Date 7 Revision",
+      "Firaiteds Sy fNameSure handel by doyeetille",
+      "FlowPont Meds Lae Sure hounded byd Joyeetillerr"
+     ]
+    }
+   },
+   "paid": {
+    "total": 7756209,
+    "media": 3388477,
+    "rows": 39,
+    "media_cycle": 0,
+    "cycle": 0,
+    "years": {
+     "2019": 7756209
+    },
+    "committees": 3,
+    "top": [
+     {
+      "f": "4383",
+      "n": "Edward L. Rispone",
+      "p": "REP",
+      "usd": 7640459,
+      "cycle": 0
+     },
+     {
+      "f": "4927",
+      "n": "Republican State Leadership Committee - Louisiana",
+      "p": "OTH",
+      "usd": 97012,
+      "cycle": 0
+     },
+     {
+      "f": "993",
+      "n": "Republican Party of Louisiana",
+      "p": "REP",
+      "usd": 18739,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "FLEXPOINT MEDIA INC",
+     "FLEXPOINT MEDIA INC."
+    ]
+   }
+  },
+  {
    "key": "WINPARTNERS",
    "name": "Win Partners",
    "found_by": "filings",
@@ -6591,95 +6657,6 @@
      "WIN PARTNERS",
      "WIN PARTNERS  LLC",
      "WIN PARTNERS, LLC"
-    ]
-   }
-  },
-  {
-   "key": "FLEXPOINTMEDIA",
-   "name": "FlexPoint Media",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 61,
-    "priced": 28,
-    "usd": 78080,
-    "stations": [
-     "003478",
-     "KALB",
-     "KARD",
-     "KLAX",
-     "KLFY",
-     "KMSS",
-     "KNOE",
-     "KPLC",
-     "KPXJ",
-     "KSLA",
-     "KTAL",
-     "KTBS",
-     "KTVE",
-     "KXKS",
-     "WNOL",
-     "WNTZ"
-    ],
-    "clients": [
-     "Firment for Congress",
-     "Michael Gabriel Firment/Congress/LA/Rep",
-     "Americans for Open Government",
-     "Strong ND Fund",
-     "Order Brand",
-     "AFC Victory Fund",
-     "Fimentfor Congress"
-    ],
-    "first": "2026-02-24",
-    "last": "2026-12-04",
-    "away": {
-     "docs": 55,
-     "usd": 3322946,
-     "clients": [
-      "Texas PAC",
-      "Californians For Voter",
-      "FRAPS gos ae Site Mandel by dave taller",
-      "SOriginal Date 7 Revision",
-      "Firaiteds Sy fNameSure handel by doyeetille",
-      "FlowPont Meds Lae Sure hounded byd Joyeetillerr"
-     ]
-    }
-   },
-   "paid": {
-    "total": 7756209,
-    "media": 3388477,
-    "rows": 39,
-    "media_cycle": 0,
-    "cycle": 0,
-    "years": {
-     "2019": 7756209
-    },
-    "committees": 3,
-    "top": [
-     {
-      "f": "4383",
-      "n": "Edward L. Rispone",
-      "p": "REP",
-      "usd": 7640459,
-      "cycle": 0
-     },
-     {
-      "f": "4927",
-      "n": "Republican State Leadership Committee - Louisiana",
-      "p": "OTH",
-      "usd": 97012,
-      "cycle": 0
-     },
-     {
-      "f": "993",
-      "n": "Republican Party of Louisiana",
-      "p": "REP",
-      "usd": 18739,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "FLEXPOINT MEDIA INC",
-     "FLEXPOINT MEDIA INC."
     ]
    }
   },
@@ -11730,6 +11707,160 @@
      "usd": 0,
      "clients": []
     }
+   }
+  },
+  {
+   "key": "BRANDONGUICHARDADVERTISING",
+   "name": "Brandon Guichard Advertising",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 2,
+    "priced": 2,
+    "usd": 1400,
+    "stations": [
+     "WGNO",
+     "WNTZ"
+    ],
+    "clients": [
+     "Patricia Moore/Congress/LA/Dem",
+     "Lauren Jewett/US Congress/LA/Dem Invoice"
+    ],
+    "first": "2026-11-04",
+    "last": "2026-12-07",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 495251,
+    "media": 2500,
+    "rows": 97,
+    "media_cycle": 2500,
+    "cycle": 312038,
+    "years": {
+     "2020": 31762,
+     "2021": 89051,
+     "2022": 62400,
+     "2023": 124838,
+     "2024": 7000,
+     "2025": 38000,
+     "2026": 142200
+    },
+    "committees": 37,
+    "top": [
+     {
+      "f": "4623",
+      "n": "Scott Walker",
+      "p": "REP",
+      "usd": 48500,
+      "cycle": 48500
+     },
+     {
+      "f": "1190",
+      "n": "Shawn Wilson",
+      "p": "DEM",
+      "usd": 36714,
+      "cycle": 36714
+     },
+     {
+      "f": "5854",
+      "n": "Leon Roche",
+      "p": "DEM",
+      "usd": 34000,
+      "cycle": 34000
+     },
+     {
+      "f": "6596",
+      "n": "JUSTICE PAC",
+      "p": "OTH",
+      "usd": 28500,
+      "cycle": 28500
+     },
+     {
+      "f": "7263",
+      "n": "SAL BROCATO",
+      "p": "OTH",
+      "usd": 24500,
+      "cycle": 24500
+     },
+     {
+      "f": "3442",
+      "n": "Scott P. Illing",
+      "p": "REP",
+      "usd": 22750,
+      "cycle": 22750
+     },
+     {
+      "f": "2620",
+      "n": "Edwin M. Shorty, Jr.",
+      "p": "DEM",
+      "usd": 16500,
+      "cycle": 16500
+     },
+     {
+      "f": "5471",
+      "n": "Delisha Boyd",
+      "p": "DEM",
+      "usd": 13500,
+      "cycle": 13500
+     },
+     {
+      "f": "3760",
+      "n": "Wendell Jay Luneau",
+      "p": "DEM",
+      "usd": 12373,
+      "cycle": 12373
+     },
+     {
+      "f": "5219",
+      "n": "Elroy James",
+      "p": "DEM",
+      "usd": 10700,
+      "cycle": 10700
+     },
+     {
+      "f": "5599",
+      "n": "W. Keith Hinkley",
+      "p": "REP",
+      "usd": 8500,
+      "cycle": 8500
+     },
+     {
+      "f": "6569",
+      "n": "Brett Joseph Lawson",
+      "p": "OTH",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "2631",
+      "n": "Dana Henry",
+      "p": "DEM",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "957",
+      "n": "Byron Lee",
+      "p": "DEM",
+      "usd": 7250,
+      "cycle": 7250
+     },
+     {
+      "f": "7517",
+      "n": "Jessica Raines",
+      "p": "OTH",
+      "usd": 6750,
+      "cycle": 6750
+     }
+    ],
+    "spellings": [
+     "BRANDON GUICHARD ADVERTISING",
+     "BRANDON GUICHARD",
+     "BRANDON GUICHARD ADVERTISING, LLC"
+    ]
    }
   },
   {
@@ -20057,6 +20188,27 @@
    }
   },
   {
+   "key": "INAFIEXPOINTCAMPAIGNS",
+   "name": "INA FiexPoint Campaigns",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "KMLB"
+    ],
+    "clients": [],
+    "first": "2026-12-07",
+    "last": "2026-12-07",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
    "key": "INAMESS",
    "name": "INA mess",
    "found_by": "political file",
@@ -24278,6 +24430,17 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 36714,
+    "cycle": 36714,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2023": 36714
+    }
+   },
+   {
     "k": "WOODFORKANDASSOCIATES",
     "n": "Woodfork & Associates",
     "usd": 4920,
@@ -24369,6 +24532,17 @@
     "fcc": true,
     "y": {
      "2023": 6342
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 3500,
+    "cycle": 3500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2023": 3500
     }
    },
    {
@@ -25199,8 +25373,8 @@
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 7257,
     "cycle": 0,
     "media": 0,
@@ -25606,6 +25780,17 @@
     "fcc": false,
     "y": {
      "2010": 7000
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 4000,
+    "cycle": 4000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 4000
     }
    },
    {
@@ -30599,8 +30784,8 @@
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 17250,
     "cycle": 4000,
     "media": 0,
@@ -31394,6 +31579,17 @@
     "fcc": true,
     "y": {
      "2020": 4100
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 3500,
+    "cycle": 3500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 3500
     }
    }
   ],
@@ -36446,8 +36642,8 @@
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 10500,
     "cycle": 0,
     "media": 0,
@@ -36744,6 +36940,17 @@
     "y": {
      "2018": 44405,
      "2019": 10000
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 4000,
+    "cycle": 4000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2024": 4000
     }
    },
    {
@@ -37226,6 +37433,17 @@
     "y": {
      "2012": 5000,
      "2013": 23937
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 25365,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2021": 25365
     }
    },
    {
@@ -37769,7 +37987,31 @@
     }
    }
   ],
+  "2620": [
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 16500,
+    "cycle": 16500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2025": 16500
+    }
+   }
+  ],
   "2631": [
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 8000,
+    "cycle": 8000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 8000
+    }
+   },
    {
     "k": "FLETCHERROWLEY",
     "n": "Fletcher Rowley",
@@ -39670,6 +39912,17 @@
     "y": {
      "2014": 4140,
      "2022": 8784
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 5000,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 5000
     }
    },
    {
@@ -41833,6 +42086,17 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 33536,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2021": 33536
+    }
+   },
+   {
     "k": "CREATIVEMARKETINGSALES",
     "n": "Creative Marketing Sales",
     "usd": 28000,
@@ -43300,8 +43564,8 @@
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 5250,
     "cycle": 0,
     "media": 0,
@@ -43703,6 +43967,17 @@
     "y": {
      "2015": 25450,
      "2026": 24133
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 22750,
+    "cycle": 22750,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 22750
     }
    },
    {
@@ -44999,6 +45274,17 @@
     "fcc": false,
     "y": {
      "2015": 68225
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 12373,
+    "cycle": 12373,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2023": 12373
     }
    }
   ],
@@ -47796,6 +48082,17 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 10750,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 10750
+    }
+   },
+   {
     "k": "FIREONBAYOUPOL",
     "n": "Fire on the Bayou / POL",
     "usd": 9700,
@@ -48323,6 +48620,17 @@
     "fcc": false,
     "y": {
      "2018": 6850
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 3500,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 3500
     }
    }
   ],
@@ -51196,6 +51504,17 @@
   ],
   "4623": [
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 48500,
+    "cycle": 48500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2023": 48500
+    }
+   },
+   {
     "k": "TEDDLIESTUARTMEDIAPARTNERS",
     "n": "Teddlie Stuart Media Partners",
     "usd": 39000,
@@ -53319,6 +53638,17 @@
     "y": {
      "2023": 44305
     }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 2500,
+    "cycle": 2500,
+    "media": 2500,
+    "fcc": true,
+    "y": {
+     "2023": 2500
+    }
    }
   ],
   "5112": [
@@ -53960,8 +54290,8 @@
   ],
   "5211": [
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 4668,
     "cycle": 0,
     "media": 0,
@@ -54056,8 +54386,8 @@
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 10700,
     "cycle": 10700,
     "media": 0,
@@ -55446,6 +55776,19 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 28400,
+    "cycle": 3000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2021": 19400,
+     "2022": 6000,
+     "2024": 3000
+    }
+   },
+   {
     "k": "BROWNPUBLICRELATIONSPOL",
     "n": "Brown Public Relations LLC / POL",
     "usd": 10053,
@@ -55478,6 +55821,17 @@
     "fcc": true,
     "y": {
      "2025": 48270
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 13500,
+    "cycle": 13500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2025": 13500
     }
    },
    {
@@ -56089,6 +56443,17 @@
     "y": {
      "2022": 3745
     }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 2850,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 2850
+    }
    }
   ],
   "5557": [
@@ -56454,6 +56819,17 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 8500,
+    "cycle": 8500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 8500
+    }
+   },
+   {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
     "usd": 6000,
@@ -56486,6 +56862,19 @@
     "fcc": false,
     "y": {
      "2002": 45455
+    }
+   }
+  ],
+  "5602": [
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 17777,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 17777
     }
    }
   ],
@@ -56624,6 +57013,17 @@
   ],
   "5691": [
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 11455,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 11455
+    }
+   },
+   {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
     "usd": 4000,
@@ -56668,6 +57068,17 @@
     "fcc": true,
     "y": {
      "2026": 5000
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 1000,
+    "cycle": 1000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2023": 1000
     }
    }
   ],
@@ -57028,6 +57439,19 @@
     }
    }
   ],
+  "5775": [
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 5069,
+    "cycle": 0,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2022": 5069
+    }
+   }
+  ],
   "5795": [
    {
     "k": "HTV",
@@ -57196,6 +57620,18 @@
    }
   ],
   "5854": [
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 34000,
+    "cycle": 34000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2023": 9000,
+     "2026": 25000
+    }
+   },
    {
     "k": "CAPTURECONNECTMEDIA",
     "n": "Capture Connect Media",
@@ -61132,6 +61568,17 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 8000,
+    "cycle": 8000,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2025": 8000
+    }
+   },
+   {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
     "usd": 2750,
@@ -61292,6 +61739,17 @@
     "fcc": true,
     "y": {
      "2025": 34200
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 28500,
+    "cycle": 28500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 28500
     }
    },
    {
@@ -62885,6 +63343,17 @@
     }
    },
    {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 24500,
+    "cycle": 24500,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 24500
+    }
+   },
+   {
     "k": "VICTORIACOULONCONSULT",
     "n": "Victoria Coulon Consulting",
     "usd": 17000,
@@ -63148,6 +63617,17 @@
     "fcc": true,
     "y": {
      "2026": 12008
+    }
+   },
+   {
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
+    "usd": 6750,
+    "cycle": 6750,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 6750
     }
    }
   ],
@@ -63875,8 +64355,8 @@
     }
    },
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 1587,
     "cycle": 0,
     "media": 0,
@@ -65641,8 +66121,8 @@
   ],
   "957": [
    {
-    "k": "BRANDONGUICHARDDIGITAL",
-    "n": "Brandon Guichard Digital Group",
+    "k": "BRANDONGUICHARDADVERTISING",
+    "n": "Brandon Guichard Advertising",
     "usd": 7250,
     "cycle": 7250,
     "media": 0,
@@ -68877,6 +69357,10 @@
   ],
   "2617": [
    "Gideon T. Carter, III",
+   "DEM"
+  ],
+  "2620": [
+   "Edwin M. Shorty, Jr.",
    "DEM"
   ],
   "2631": [
@@ -72223,6 +72707,10 @@
    "Randy J. Fuerst",
    "OTH"
   ],
+  "5602": [
+   "FRESH START PAC, INC",
+   "OTH"
+  ],
   "5603": [
    "Hunter W. Lundy",
    "DEM"
@@ -72329,6 +72817,10 @@
   ],
   "5773": [
    "James Travis",
+   "REP"
+  ],
+  "5775": [
+   "Brian Champagne",
    "REP"
   ],
   "5795": [

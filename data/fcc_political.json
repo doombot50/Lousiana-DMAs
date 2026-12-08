@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "tv",
- "scraped": "2026-12-07T04:24:28Z",
+ "scraped": "2026-12-08T00:36:55Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "71357",
    "root_folder": "5cd0d281-3fcf-899c-d65a-5250cfc77f16",
    "profile": "tv-profile/wdsu",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "76a89b1c-f6e9-d931-aec1-d149e929e860",
     "2018": "3b27de73-dbec-c2f6-65ec-a0e18b0417f3",
@@ -88,6 +88,24 @@
     "Political Files/2026/State": "cce1dd58-e007-2b03-412c-8c4072310944"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Daniel Seuzeneau",
+     "name": "Daniel Seuzeneau 12-5 to 12-6",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T11:57:26-05:00",
+     "folder_id": "d95e8405-cac2-e11f-dea5-f0de725a7e26",
+     "file_id": "c811557e-f8df-8ecb-1431-572cf3a7a66a",
+     "file_manager_id": "5277ecc7-7a30-4ed3-9689-f3921e0a9794"
+    },
+    {
+     "path": "Political Files/2026/Local/Daniel Seuzeneau",
+     "name": "Daniel SeuzeneauNAB 12-3-26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T11:57:26-05:00",
+     "folder_id": "d95e8405-cac2-e11f-dea5-f0de725a7e26",
+     "file_id": "a9a4096b-6074-b939-efd7-d935d7a6cf68",
+     "file_manager_id": "13027b2d-456c-4683-8afa-721f2031250d"
+    },
     {
      "path": "Political Files/2026/Local/Robert Hodges",
      "name": "Robert Hodges 12-3 to 12-12",
@@ -3742,7 +3760,7 @@
    "facility_id": "4149",
    "root_folder": "2e0e449c-8ef9-5176-c2f9-fd95853238e4",
    "profile": "tv-profile/wvue-dt",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "3c4466ac-e017-f933-8b1e-14328701d47e",
     "2018": "01e320a0-7717-eb11-ad80-a5e2204ff500",
@@ -5897,7 +5915,7 @@
    "facility_id": "74192",
    "root_folder": "2d54d5d0-f0a1-9738-65fa-1d8add382feb",
    "profile": "tv-profile/wwl-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "a156aa72-b4a9-a156-5d96-eaae7c3ac16a",
     "2018": "92274efd-bc03-d6dc-134f-31f66de87d53",
@@ -6096,6 +6114,24 @@
     "Political Files/2026/Terms and Disclosures": "6be32221-c7d0-a1b9-c161-6431cefe2f3c"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Hodges-R for St Tammany Sheriff/Orders",
+     "name": "WWL Hodges 3365275",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T10:55:24-05:00",
+     "folder_id": "cf9b163f-ccdf-aad4-79ac-9d2b5a84fffc",
+     "file_id": "a031a711-455c-70da-9b4c-64d0ecb473e1",
+     "file_manager_id": "47aff715-9430-4507-9bfa-750a02a38af1"
+    },
+    {
+     "path": "Political Files/2026/Local/Hodges-R for St Tammany Sheriff/NAB",
+     "name": "HOdges NAB signed 120226",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T10:54:43-05:00",
+     "folder_id": "f5aa9694-f1fa-386c-481e-869f91c163e3",
+     "file_id": "4ce142a7-e739-103a-0207-db3d1703450a",
+     "file_manager_id": "77a78d9b-3245-49a7-86d0-bc12756e7300"
+    },
     {
      "path": "Political Files/2026/Local/Seuzeneau-R for St Tammany Sheriff/Orders",
      "name": "WWL Seuzeneau 3363052",
@@ -11280,7 +11316,7 @@
    "facility_id": "72119",
    "root_folder": "11546965-13c9-bebc-d0e4-fa921b5bf416",
    "profile": "tv-profile/wgno",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "c47471f4-4dbf-0fe3-6540-26365c5325b0",
     "2018": "f3304528-0ba9-97a2-fc0f-6c287976e90b",
@@ -13845,7 +13881,7 @@
    "facility_id": "13938",
    "root_folder": "fc8f8266-9929-cdf7-1999-ae430f14a725",
    "profile": "tv-profile/wupl",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2015": "f1603605-cb81-4311-203a-f87b390db1d3",
     "2017": "7621df02-232b-c1e4-5026-ae45e370e409",
@@ -15355,7 +15391,7 @@
    "facility_id": "54280",
    "root_folder": "c0882dd8-4018-5d1d-de87-45728b37efcc",
    "profile": "tv-profile/wnol-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "3bcc5f7e-979a-dbb4-05a4-69cddf905cd2",
     "2018": "8f764d8d-cab5-287e-2e6c-930b6ecc5543",
@@ -16067,7 +16103,7 @@
    "facility_id": "18819",
    "root_folder": "3b3f087e-2252-72e8-0100-209bd3534851",
    "profile": "tv-profile/wlae-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2012": "b4286e7f-60bc-dffa-af95-338032627d18",
     "2013": "25979cc0-a290-908d-fab5-727c1f089e53",
@@ -16097,7 +16133,7 @@
    "facility_id": "589",
    "root_folder": "cdc91283-1e5a-b75e-2ad2-aa19cb822ebd",
    "profile": "tv-profile/wafb",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "427856e2-4249-1395-ac75-515b47dd99bf",
     "2018": "9622ae40-f309-8ffd-c21f-8f7d8d1ea584",
@@ -16185,6 +16221,33 @@
     "Political Files/2026/Terms and Disclosures": "ec5e912a-f7f8-7af0-2b8b-342ddc1a0c73"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Blake Miquez/PB19",
+     "name": "WAFB NAB-PB-19_Blake Miguez_DeliverV2",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:22:25-05:00",
+     "folder_id": "a14dfc14-90fb-f7b8-f573-1d221956b6d6",
+     "file_id": "89cfa2b8-6993-21a4-11c8-3cd464cff993",
+     "file_manager_id": "d1c4890b-637e-4fb3-bb17-066ab14ff358"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Club for Growth Action/PB19",
+     "name": "club-for-growth-la-congressional-districct-6-pb19-Change",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:15:37-05:00",
+     "folder_id": "b1c082ea-0e27-fff5-f521-148f74e90b99",
+     "file_id": "d22ea65f-5e2c-c1d0-b8da-6fb13e90ae99",
+     "file_manager_id": "da37525c-0f5e-4f4a-84e3-c6c3646fbf9c"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Blake Miquez/Orders",
+     "name": "Blake Miguez 4647265",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T11:45:56-05:00",
+     "folder_id": "57e52077-5f06-0946-d493-939da879c874",
+     "file_id": "68bba6d2-c51e-52f3-8e3c-a3db1067b153",
+     "file_manager_id": "d0998660-0165-474f-be55-c20c3892a042"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Blake Miquez/PB19",
      "name": "WAFB NAB-PB-19_Blake Miguez-Deliver",
@@ -20316,7 +20379,7 @@
    "facility_id": "38616",
    "root_folder": "e7b17d62-7092-2fac-19d3-86391be87b48",
    "profile": "tv-profile/wbrz-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "59f0e199-f0a4-a3a9-0f26-2e194e2aa680",
     "2018": "edbeb72d-c0c1-838f-8e41-1860fe3eb605",
@@ -20372,6 +20435,15 @@
     "Political Files/2026/Terms and Disclosures": "e423f74e-f4b6-e207-6acb-ba3c89c4ad45"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Blake Miguez- US Representative 6th Congressional Dist",
+     "name": "NRCC-Blake Miguez- US Representative, 6th Congressional Dist 12.8.26-12.12.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T13:34:34-05:00",
+     "folder_id": "9a925250-27fd-53f4-36aa-275e1e02a1d4",
+     "file_id": "642c93ba-4024-235a-2f99-aed908a68963",
+     "file_manager_id": "ac300663-e6e6-4c1e-a1b2-6fd10723ef7c"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Blake Miguez- US Representative 6th Congressional Dist",
      "name": "Blake Miguez- US Representative, 6th Congressional Dist 12.6 Only",
@@ -23585,7 +23657,7 @@
    "facility_id": "70021",
    "root_folder": "4c3899ce-a1b4-75b8-f141-0ef22e4dcde8",
    "profile": "tv-profile/wvla-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2015": "0775bb15-1bdc-248e-5fbb-417544a134fd",
     "2017": "f6854619-0b70-88f1-8f5c-d65ddcaa3d29",
@@ -23629,6 +23701,33 @@
     "Political Files/2026/State/Hillar Moore- District Attorney": "3c042976-7265-8a16-d308-fa9de4d9a02d"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Club Growth Action Pac",
+     "name": "Club for Growth Action PAC NAB WVLA revised 12.7.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:56:31-05:00",
+     "folder_id": "326126f2-b823-d2cf-75b5-deae60af98a4",
+     "file_id": "6148bf9b-f7ee-a794-0bd1-aadd80c4ae34",
+     "file_manager_id": "f59d75ee-4a54-401e-82c2-3d519d81bd87"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/NRCC  BLAKE MIGUEZ",
+     "name": "NRCC Blake Miguez NAB WVLA #5480131",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:33:39-05:00",
+     "folder_id": "e5564673-286a-2b11-1bed-0c3fa5f02d33",
+     "file_id": "d91b9865-0e38-e661-5a1d-31b2ff17a903",
+     "file_manager_id": "6c365a88-b71e-4f11-92a3-efe83c7b952d"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/NRCC  BLAKE MIGUEZ",
+     "name": "NRCC Blake Miguez WVLA #5480131",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:33:38-05:00",
+     "folder_id": "e5564673-286a-2b11-1bed-0c3fa5f02d33",
+     "file_id": "eaf2411a-1b25-b244-8684-60d8c7bae4b4",
+     "file_manager_id": "a4f4fc9a-5269-4d9a-b3e0-fba7a5af03b7"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Blake Miguez",
      "name": "Blake Miguez WVLA NAB 12.4.26",
@@ -25942,7 +26041,7 @@
    "facility_id": "12520",
    "root_folder": "cd9cc7d7-41e2-81ce-26ec-da3e530f17aa",
    "profile": "tv-profile/wgmb-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "35ad5814-c815-5b93-f71f-0c6a7bd0206d",
     "2018": "1c8bcdf6-e74c-0ee1-03ac-a7dad45e3b71",
@@ -25962,6 +26061,7 @@
     "Political Files/2026/Federal/US House/Blake Miguez": "59dd75d0-8624-2859-9a6d-fd8e54eeb22c",
     "Political Files/2026/Federal/US House/Mike Echols": "52d5e9b0-2880-03c8-a0e9-750c79d5fb73",
     "Political Files/2026/Federal/US House/NRCC  BLAKE MIGUEZ": "5fff9c23-a76d-9994-133f-e96e7c37b8a6",
+    "Political Files/2026/Federal/US House/Patricia Moore": "530c7ca1-9212-79dd-9abd-0f0f19c59677",
     "Political Files/2026/Federal/US House/Stephen Wagley": "21809fd7-54b3-da2e-5924-d62d81c052cb",
     "Political Files/2026/Federal/US Senate": "39b35e50-40b8-c56c-ab0f-d77e67a31aef",
     "Political Files/2026/Federal/US Senate/Bill Cassidy": "a5033005-339c-8c38-3157-8b31bede6119",
@@ -25983,6 +26083,51 @@
     "Political Files/2026/State/Hillar Moore- District Attorney": "a7da3ab5-3844-248e-5d92-1598029e630b"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Club Growth Action Pac",
+     "name": "Club for Growth Action PAC NAB WGMB revised 12.7.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:55:54-05:00",
+     "folder_id": "7b59e363-3c99-61f6-17ed-2a2cd498ab84",
+     "file_id": "0f03ea70-b471-7786-3298-8f787fb17b11",
+     "file_manager_id": "b6bcf09c-20e7-484e-8b1d-eb7a7605fad1"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/NRCC  BLAKE MIGUEZ",
+     "name": "NRCC Blake Miguez NAB WGMB #5480199",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:34:40-05:00",
+     "folder_id": "5fff9c23-a76d-9994-133f-e96e7c37b8a6",
+     "file_id": "0f9cbe42-dacc-1d91-bf70-c1970e0ceefb",
+     "file_manager_id": "ee200edf-0423-4762-b815-deec930fec63"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/NRCC  BLAKE MIGUEZ",
+     "name": "NRCC Blake Miguez WGMB #5480199",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:34:40-05:00",
+     "folder_id": "5fff9c23-a76d-9994-133f-e96e7c37b8a6",
+     "file_id": "afe8716f-fc94-7bbd-cf79-3a25c9985a7f",
+     "file_manager_id": "f0b32874-f80a-46d3-862e-e6deda5f9fd4"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Patricia Moore",
+     "name": "Patricia Moore NAB WGMB #5479999",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:15:57-05:00",
+     "folder_id": "530c7ca1-9212-79dd-9abd-0f0f19c59677",
+     "file_id": "6ce496cb-78d8-ba55-e819-2b22adc12b6c",
+     "file_manager_id": "f0169d36-cf05-4453-8a4f-4631d7290bd4"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Patricia Moore",
+     "name": "Patricia Moore WGMB #5479999",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:15:57-05:00",
+     "folder_id": "530c7ca1-9212-79dd-9abd-0f0f19c59677",
+     "file_id": "5e0b5e36-04bf-3ecf-91f5-dfc959dead48",
+     "file_manager_id": "08eaa872-a11c-489c-8c6d-20cd21b1395c"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Blake Miguez",
      "name": "Blake Miguez WGMB #5478834",
@@ -28044,7 +28189,7 @@
    "facility_id": "24976",
    "root_folder": "a146d1bc-3544-e8b6-814b-ecd38c265a62",
    "profile": "tv-profile/wbrl-cd",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2018": "14a0bf1e-d465-870b-7247-1ab28226555b",
     "2019": "789bf9f1-7cbc-d252-b4ac-25a24543e1f4",
@@ -28533,7 +28678,7 @@
    "facility_id": "35652",
    "root_folder": "1f09d425-ebf2-ac3b-ac66-e21e9f0d29b5",
    "profile": "tv-profile/ktbs-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "5d48fdc4-598f-ced1-d930-348ba57ab492",
     "2018": "ab97ab3d-0af9-1b15-71ed-fe2a74956731",
@@ -34494,7 +34639,7 @@
    "facility_id": "70482",
    "root_folder": "d199c42f-0c80-38bd-7e45-eb2cbd824d95",
    "profile": "tv-profile/ksla",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "158fbf22-b91d-c99c-593d-e341b1311546",
     "2018": "19c3b1b9-8df3-0d98-2751-cf6acf62c22a",
@@ -39260,7 +39405,7 @@
    "facility_id": "35648",
    "root_folder": "1d2faa8f-dcdf-c3ae-30b6-318a597f63f6",
    "profile": "tv-profile/ktal-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2015": "1290354b-37ed-2506-6327-71a65f3f62d1",
     "2017": "9f8a4ff0-b532-2a09-f783-b7c653fdd2f6",
@@ -45586,7 +45731,7 @@
    "facility_id": "12525",
    "root_folder": "8e93018b-e543-90b5-cc23-f40ab090b8f1",
    "profile": "tv-profile/kmss-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "011f22e4-c809-e471-a979-09ede48e3665",
     "2018": "45749cb3-e592-3f45-adfa-714a2df86d17",
@@ -49873,7 +50018,7 @@
    "facility_id": "81507",
    "root_folder": "45e8e38c-6f5e-a398-1391-4c30782c1ba2",
    "profile": "tv-profile/kpxj",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "57488a89-2d49-2c54-a64e-735c5e56e738",
     "2018": "b9f0fdd6-d253-b0de-60e7-ed6352b922c8",
@@ -52981,7 +53126,7 @@
    "facility_id": "33471",
    "root_folder": "ba750660-00ba-44ff-3e1d-8bd512e6caf1",
    "profile": "tv-profile/katc",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "65a68f9d-910d-9253-02dd-dbd81014b13b",
     "2018": "37d6049a-0dbc-dfd8-51d8-096a3aaf2e4f",
@@ -53020,6 +53165,15 @@
     "Political Files/2026/Non-Candidate Issue Ads/Maga Energy Project": "7fde5a6e-707c-accc-923c-9e046267ad64"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Emilia Pardo LA City Court Judge Division B",
+     "name": "Emilia Pardo LA City Court Judge 4647047",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T11:04:06-05:00",
+     "folder_id": "c60884a4-1a7d-182f-50ff-a78472a3c742",
+     "file_id": "386259c0-e27a-5448-1b75-7922112db7c3",
+     "file_manager_id": "dc14623c-184e-4120-bec7-d388751e4301"
+    },
     {
      "path": "Political Files/2026/Local/Emilia Pardo LA City Court Judge Division B",
      "name": "Emilia Pardo NAB SIGNED",
@@ -56053,7 +56207,7 @@
    "facility_id": "35059",
    "root_folder": "897e717c-c665-e9f9-cc1e-c4bbdb2aa3a1",
    "profile": "tv-profile/klfy-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "1ae3e6af-2c1e-09e8-8025-7f46f61bf27c",
     "2018": "a0c6359b-88c1-6581-88f6-ab34189d913d",
@@ -56108,6 +56262,24 @@
     "Political Files/2026/Non-Candidate Issue Ads/Too Extreme for Idaho": "e193c360-7ed5-c6ad-817a-8afb9efe077a"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/City Court Judge/Emilia Pardo - City Court Judge",
+     "name": "Pol-Emilia Pardo_12.7.2026_Contract_5479891",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:09:41-05:00",
+     "folder_id": "b0396a78-f07a-82cf-df64-7c9c6b3986da",
+     "file_id": "ebc49580-9927-ae5c-1b4b-b31b555e809d",
+     "file_manager_id": "015a2ab4-92cf-4250-bb02-494af3b93ba7"
+    },
+    {
+     "path": "Political Files/2026/Local/City Court Judge/Emilia Pardo - City Court Judge",
+     "name": "Pol-Emilia Pardo_12.7.2026_NAB -signed",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:09:41-05:00",
+     "folder_id": "b0396a78-f07a-82cf-df64-7c9c6b3986da",
+     "file_id": "3fb68138-8c54-3ee0-75ea-0dbdbb45744a",
+     "file_manager_id": "e206a566-032a-4a18-a9ea-260786a30273"
+    },
     {
      "path": "Political Files/2026/Local/City Court Judge/Emilia Pardo - City Court Judge",
      "name": "Pol-Emilia Pardo_12.3.2026_Contract_5478012",
@@ -58250,7 +58422,7 @@
    "facility_id": "33261",
    "root_folder": "50121c5f-0768-c8cc-38e2-f0ff3c3b001f",
    "profile": "tv-profile/kadn-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2014": "1fa666b2-7ce8-334f-6290-190da5d32431",
     "2015": "fc6694ff-c901-7496-9f7d-9fa96893c6a6",
@@ -60629,7 +60801,7 @@
    "facility_id": "48975",
    "root_folder": "c96465a1-4b00-57c1-eaa2-444c27864256",
    "profile": "tv-profile/knoe-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2015": "9d19dfab-85d2-7a49-54f2-7e96bb03f41f",
     "2017": "5207134f-9eab-77dc-9e70-4c30db7bb52b",
@@ -60653,6 +60825,7 @@
     "Political Files/2026/Federal/US House/Michael Echols for Congress": "6a2d803f-9a09-9627-2e98-bb7494174564",
     "Political Files/2026/Federal/US House/Mike Johnson for Louisiana": "20546e4b-3a14-a281-487d-dee8050ae73a",
     "Political Files/2026/Federal/US House/Oscar Dantzler": "097a3900-a2a9-3cec-9f05-1478dec50964",
+    "Political Files/2026/Federal/US House/Pat Moore": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
     "Political Files/2026/Federal/US House/Stewart Cathey for Congress": "f81f3b7f-d03d-fbc7-4703-d6a6628b878e",
     "Political Files/2026/Federal/US Senate": "9e934d23-0247-f986-b297-88ea723d7d7d",
     "Political Files/2026/Federal/US Senate/Bill Cassidy for US Senate": "4971239f-a2e7-45c2-74ea-6890c64ed890",
@@ -60679,6 +60852,132 @@
     "Political Files/2026/State/John E Atkins Campaign": "32f34a75-d346-89f8-fdab-46d1f3695c85"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Pat Moore NAB 12.6.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:40:56-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "a79eab04-e415-c0d2-a056-5f1a082de86a",
+     "file_manager_id": "0228d494-3b60-49a0-a404-752c34a9a5d5"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Gabe Firment 46454775",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:36:48-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "dd290d2c-6b44-9ff5-45d7-fa36a8373bef",
+     "file_manager_id": "3d614398-c0e9-4877-aa9d-ce5719dc4559"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Gabe Firment 4637992",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:36:47-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "36aadbfb-a0fa-3def-4887-167528dc6861",
+     "file_manager_id": "4471da60-13aa-4f5f-9df1-6e6ada4110a6"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Gabe Firment 4638049",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:36:47-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "cd73df42-21d0-67f2-0df8-0a58ed820320",
+     "file_manager_id": "0a1da402-4d97-4424-99c2-3a7e37882f88"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Gabe Firment 46454711",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:36:47-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "be083beb-7fb2-b381-9dcd-6964a030ce9c",
+     "file_manager_id": "84d241cd-dd30-409c-aebf-d4222acac99b"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Gabe Firment 46454746",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:36:47-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "4f3c7d00-2e9a-5a31-786e-86ab3107ed9b",
+     "file_manager_id": "db01eef5-dd00-4472-9cbb-798d829cc9a9"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Gabe Firment 4645721",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:36:47-05:00",
+     "folder_id": "d8fe2b9f-aefc-80b2-e5d0-ea14a3bf222d",
+     "file_id": "5b4fce4d-4bb0-a381-75a1-314d338d637d",
+     "file_manager_id": "07737469-0c17-4199-a338-f40d52a093bd"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore NAB 12.4.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:32:04-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "51b5af66-65dc-7da1-d522-c315e50cd323",
+     "file_manager_id": "06d50998-62a1-456e-8afe-63214b98cdc9"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore NAB 12.6.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:32:04-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "8c7b1d6b-2b56-deaf-3c9a-8e3d7a947c51",
+     "file_manager_id": "14a0c8aa-ec09-4a41-9f7a-574ee4140ab9"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore 4647834",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:18:15-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "993ac39f-fc15-42a4-a67d-b3b5f8ce9930",
+     "file_manager_id": "a79b914a-4dc5-4f58-8efb-8ccddc5101ef"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore 4647854",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T15:18:15-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "7c64cdc2-e739-f5a3-0395-a7fef484b3c6",
+     "file_manager_id": "f6bed4ce-99e3-4520-b596-afd5253d724a"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore 4646605",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:39:57-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "ac502c7f-3248-2099-5cac-a4e055dd6122",
+     "file_manager_id": "90ceeb16-abb0-42b9-872d-482aed37a0f0"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore 4646766",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:39:57-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "9b94faf1-21fe-8dce-521b-b082472f3001",
+     "file_manager_id": "c6dfeb5e-d61e-4988-9040-4b1188a96bf8"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore",
+     "name": "Pat Moore 4646768",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T14:39:57-05:00",
+     "folder_id": "f8a8b4be-f145-b1d5-e3f2-342568e39b13",
+     "file_id": "6ea48397-f04f-92a8-7406-b36cebda3e6e",
+     "file_manager_id": "30b36bbc-7247-4a02-a5f6-35dc140f8069"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Firment for Congress",
      "name": "Firment for Congress 4632686",
@@ -64792,7 +65091,7 @@
    "facility_id": "35692",
    "root_folder": "6ccb985d-b32e-a6d1-6b62-04c24d877f2e",
    "profile": "tv-profile/ktve",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2018": "e3f9498d-ec81-99bb-5714-1348a5213d1e",
     "2019": "1c3d4528-0289-c08a-20ce-74b048259b13",
@@ -65652,7 +65951,7 @@
    "facility_id": "3658",
    "root_folder": "6aeadbe8-7885-28c3-3de9-7fe3217df95c",
    "profile": "tv-profile/kard",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2018": "624ee5c0-d284-8503-08e3-4adddd65668d",
     "2019": "e686e71c-c813-05ac-d41e-7e0222ad3c69",
@@ -66510,7 +66809,7 @@
    "facility_id": "13994",
    "root_folder": "3a7cbc6a-9d9c-fd49-2381-081f274c4aa9",
    "profile": "tv-profile/kplc",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "76c1d6da-c5a7-92b5-ecbe-b16a7d44a376",
     "2018": "cee6cef1-dcea-0704-0aa1-a9239d22df40",
@@ -67865,7 +68164,7 @@
    "facility_id": "35852",
    "root_folder": "b912fb7c-0956-9efc-0d7f-75df566a3877",
    "profile": "tv-profile/kvhp",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2012": "b608a943-41f6-692e-e617-dd1b1bf27975",
     "2013": "ef516e5e-b9e2-4341-26e2-1d4e6c271d00",
@@ -69394,7 +69693,7 @@
    "facility_id": "51598",
    "root_folder": "4c72836f-58bb-6e20-9264-886b97ad6941",
    "profile": "tv-profile/kalb-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2017": "0afb61f3-b48f-5fb4-32c5-8912057349c7",
     "2018": "6eb72ab6-a9d5-542a-0522-ab4b38dbe3d8",
@@ -69415,6 +69714,7 @@
     "Political Files/2026/Federal/US House/Michael Echols for Congress": "d6971930-bfcc-5461-6ecb-1d95b65ba86d",
     "Political Files/2026/Federal/US House/Misti Cordell for Congress": "6b9de34a-723b-5670-ec5e-54ed7717d374",
     "Political Files/2026/Federal/US House/Oscar Dantzler Jr for Congress": "8f991cdf-fc52-c6ae-cf19-65952c770b97",
+    "Political Files/2026/Federal/US House/Pat Moore for Congress": "674f4140-4c7a-68dc-7317-919c4e4674d6",
     "Political Files/2026/Federal/US Senate": "bbe454c4-f5df-51d2-c3ad-e48b6ce8a19c",
     "Political Files/2026/Federal/US Senate/John Fleming for Senate": "7af261e1-ca50-be80-2a62-df1e736f7b13",
     "Political Files/2026/Federal/US Senate/Julia Letlow": "df6dd3dc-b1a5-05b3-2973-900842764a5a",
@@ -69428,6 +69728,51 @@
     "Political Files/2026/Non-Candidate Issue Ads/Save Our Louisiana": "1888e08a-c368-a634-3fc1-3c40b46c34a0"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+     "name": "Pat Moore NAB Form 12-7-26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T17:11:12-05:00",
+     "folder_id": "674f4140-4c7a-68dc-7317-919c4e4674d6",
+     "file_id": "643a6669-11fe-4011-222c-0541457400ea",
+     "file_manager_id": "3cd53b7e-be8b-4d84-b8fc-45bf985d52e2"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+     "name": "Pat Moore KALB 4647608",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T17:11:11-05:00",
+     "folder_id": "674f4140-4c7a-68dc-7317-919c4e4674d6",
+     "file_id": "4b7cfab9-f657-d656-1e2d-d30f320c51ae",
+     "file_manager_id": "5e5127cd-fc06-4934-be53-8301f2270e47"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+     "name": "Pat Moore NALB 4647610",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T17:11:11-05:00",
+     "folder_id": "674f4140-4c7a-68dc-7317-919c4e4674d6",
+     "file_id": "f8de0c5b-a5b6-c06c-7cf3-08f222528038",
+     "file_manager_id": "61d23c74-d7b2-48f3-87ec-8c6c0c4cf7fd"
+    },
+    {
+     "path": "Political Files/2026/Local/Jacques Roy for Mayor",
+     "name": "Jacques Roy KALB 4647507",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T17:08:25-05:00",
+     "folder_id": "00ccf93d-edb3-15d3-a3fb-4a7d2e061de5",
+     "file_id": "54e5d027-ea9d-a262-7fcd-11a43686768c",
+     "file_manager_id": "08013b1e-fc05-492c-aa36-92a824e22143"
+    },
+    {
+     "path": "Political Files/2026/Local/Jacques Roy for Mayor",
+     "name": "Jacques Roy NAB Form 12-7-26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T17:08:25-05:00",
+     "folder_id": "00ccf93d-edb3-15d3-a3fb-4a7d2e061de5",
+     "file_id": "00024924-6f24-e322-5e14-08a5bf466b2d",
+     "file_manager_id": "ca4d2cb8-7ac5-4bdf-ba4c-5cabaad85552"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Gabe Firment for Congress",
      "name": "Firment for Congress and NRCC Firment for Congress",
@@ -71183,7 +71528,7 @@
    "facility_id": "52907",
    "root_folder": "05f00a78-2e38-ca9b-9fdb-20f7062a9793",
    "profile": "tv-profile/klax-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2018": "5185c466-8e76-1ef8-2bc3-2e500088489f",
     "2019": "1cc958b0-3405-760b-74b4-761d1bbb8c01",
@@ -71202,6 +71547,7 @@
     "Political Files/2026/Federal/US House/Cordell for Congress": "45840a9d-982e-6e38-db73-134efec0df63",
     "Political Files/2026/Federal/US House/Echols for Congress": "6fe23ee1-bd2c-3e63-6fe4-4eb595bf640a",
     "Political Files/2026/Federal/US House/Firment for Congress": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+    "Political Files/2026/Federal/US House/Pat Moore for Congress": "ee554cc4-01e5-a08c-f4a8-bc24a37c628f",
     "Political Files/2026/Federal/US Senate": "92d57ba1-d9b3-d991-8fce-a0b6a4b9e96d",
     "Political Files/2026/Federal/US Senate/Fleming for Louisiana": "08476f22-6703-eb2f-643c-786881cd180e",
     "Political Files/2026/Federal/US Senate/Julia Letlow for Louisiana": "86c5a4f1-3421-7d83-e931-90201e04443d",
@@ -71211,6 +71557,87 @@
     "Political Files/2026/Non-Candidate Issue Ads/Louisiana Growth and Future Fund": "3202966f-f78b-bf4f-9a62-536ce4af7a93"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+     "name": "Pat Moore for Congress - NAB",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:25:49-05:00",
+     "folder_id": "ee554cc4-01e5-a08c-f4a8-bc24a37c628f",
+     "file_id": "a3c5fd3a-3ed8-a574-7cf2-d30d0529afa3",
+     "file_manager_id": "0186776a-9bd1-49c8-b558-eafd6328d010"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+     "name": "Pat Moore for Congress - IO",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:25:48-05:00",
+     "folder_id": "ee554cc4-01e5-a08c-f4a8-bc24a37c628f",
+     "file_id": "ab11fc67-5821-589a-4b68-a8b113116503",
+     "file_manager_id": "4f41b8ec-e44f-488e-afe1-351ae99882e7"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+     "name": "Pat Moore for Congress - Contract",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:25:47-05:00",
+     "folder_id": "ee554cc4-01e5-a08c-f4a8-bc24a37c628f",
+     "file_id": "c1ea99d6-27d7-0dec-b4bc-3d33431e95cb",
+     "file_manager_id": "32b617bd-40c3-4433-9ec4-3525ee51b28c"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Firment for Congress - Contract est 10446",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:24:51-05:00",
+     "folder_id": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+     "file_id": "55712257-a255-a921-e19a-35ce98aab9d4",
+     "file_manager_id": "c224d854-0cfc-4c3b-bc36-5726484d41c0"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Firment for Congress - IO est 10446",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:24:51-05:00",
+     "folder_id": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+     "file_id": "134909f3-25ef-1a7b-415a-a95e860ac0b7",
+     "file_manager_id": "a8428904-60a1-4422-a784-fc0e5664f76b"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Firment for Congress - NAB est 10446",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:24:51-05:00",
+     "folder_id": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+     "file_id": "99d34e5f-5313-3668-a898-ce752117c872",
+     "file_manager_id": "2dd9643a-7111-49a7-80bc-263c8d89d17c"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Firment for Congress - NAB est 10443",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:24:28-05:00",
+     "folder_id": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+     "file_id": "d1028349-3ea9-b57f-c037-12b730a70c10",
+     "file_manager_id": "7a07b4f9-6533-464f-b904-2fa59f6ca4d9"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Firment for Congress - Contract est 10443",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:24:27-05:00",
+     "folder_id": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+     "file_id": "6ff083bc-aec7-be13-d299-ce9326118f79",
+     "file_manager_id": "833163ee-41d3-4497-9833-ccb903f648e4"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Firment for Congress",
+     "name": "Firment for Congress - IO est 10443",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T16:24:27-05:00",
+     "folder_id": "6fa1a4ba-79d7-40b6-81d7-e0cfa3abea3a",
+     "file_id": "8e287a7f-ac11-ea1f-2e66-f7d7846a71f6",
+     "file_manager_id": "0e0d404f-f967-45c0-9b1e-d6a1dc9bd9b9"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Firment for Congress",
      "name": "Firment for Congress - Contract est 10441",
@@ -71742,7 +72169,7 @@
    "facility_id": "16539",
    "root_folder": "7ea29a0e-4a15-e0d6-30d2-9ff42870feda",
    "profile": "tv-profile/wntz-tv",
-   "scraped_at": "2026-12-07T04:21:19Z",
+   "scraped_at": "2026-12-08T00:31:54Z",
    "year_folders": {
     "2015": "499fa776-206c-b2ee-13a1-c5f507d7430c",
     "2017": "ab224572-9c77-adba-46ef-43d52bc7ab10",
@@ -71762,6 +72189,7 @@
     "Political Files/2026/Federal/US House": "f428cfa0-20d3-1b5a-e706-d92c1228c14c",
     "Political Files/2026/Federal/US House/Michael Gabriel Firment Congress": "85805da9-a913-ba00-a592-8a006e5772c7",
     "Political Files/2026/Federal/US House/Mike Echols Congress": "5dc35d2f-bd33-868a-6f0b-b619f9b59df7",
+    "Political Files/2026/Federal/US House/Patricia Moore Congress": "a7524d65-c5b6-3c98-7ecb-67123cafec2a",
     "Political Files/2026/Federal/US Senate": "ec83ce44-57ab-601a-1ac2-9666e9409a01",
     "Political Files/2026/Federal/US Senate/Julia Letlow for LA": "e76f3230-5844-ecf2-8d24-d12b89bf583d",
     "Political Files/2026/Local": "111660c8-3ae3-f8c3-63f7-5012459ecb08",
@@ -71771,6 +72199,24 @@
     "Political Files/2026/Terms and Disclosures": "7499491b-3cd0-d7cc-19c9-21f00d259a13"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House/Patricia Moore Congress",
+     "name": "NAB Patricia Moore Congress",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T10:12:02-05:00",
+     "folder_id": "a7524d65-c5b6-3c98-7ecb-67123cafec2a",
+     "file_id": "aaac9dfa-094c-91f1-3d34-de1d08a18d32",
+     "file_manager_id": "e613e561-ea54-47be-bdc6-afd3e19a9cd6"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Patricia Moore Congress",
+     "name": "Pat Moore Congress 12.7.26-12.12.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-07T10:11:10-05:00",
+     "folder_id": "a7524d65-c5b6-3c98-7ecb-67123cafec2a",
+     "file_id": "1dc5c2e1-3b9d-2248-a393-04784608f465",
+     "file_manager_id": "8eda35e3-aa20-46dc-a987-82918d595a35"
+    },
     {
      "path": "Political Files/2026/Federal/US House/Michael Gabriel Firment Congress",
      "name": "Firment Congress NRCC 12.06.26-12.12.26",
@@ -72197,33 +72643,33 @@
  ],
  "blocked": null,
  "attempted": {
-  "KADN": "2026-12-07T04:21:19Z",
-  "KALB": "2026-12-07T04:21:19Z",
-  "KARD": "2026-12-07T04:21:19Z",
-  "KATC": "2026-12-07T04:21:19Z",
-  "KLAX": "2026-12-07T04:21:19Z",
-  "KLFY": "2026-12-07T04:21:19Z",
-  "KMSS": "2026-12-07T04:21:19Z",
-  "KNOE": "2026-12-07T04:21:19Z",
-  "KPLC": "2026-12-07T04:21:19Z",
-  "KPXJ": "2026-12-07T04:21:19Z",
-  "KSLA": "2026-12-07T04:21:19Z",
-  "KTAL": "2026-12-07T04:21:19Z",
-  "KTBS": "2026-12-07T04:21:19Z",
-  "KTVE": "2026-12-07T04:21:19Z",
-  "KVHP": "2026-12-07T04:21:19Z",
-  "WAFB": "2026-12-07T04:21:19Z",
-  "WBRL-CD": "2026-12-07T04:21:19Z",
-  "WBRZ": "2026-12-07T04:21:19Z",
-  "WDSU": "2026-12-07T04:21:19Z",
-  "WGMB": "2026-12-07T04:21:19Z",
-  "WGNO": "2026-12-07T04:21:19Z",
-  "WLAE": "2026-12-07T04:21:19Z",
-  "WNOL": "2026-12-07T04:21:19Z",
-  "WNTZ": "2026-12-07T04:21:19Z",
-  "WUPL": "2026-12-07T04:21:19Z",
-  "WVLA": "2026-12-07T04:21:19Z",
-  "WVUE": "2026-12-07T04:21:19Z",
-  "WWL-TV": "2026-12-07T04:21:19Z"
+  "KADN": "2026-12-08T00:31:54Z",
+  "KALB": "2026-12-08T00:31:54Z",
+  "KARD": "2026-12-08T00:31:54Z",
+  "KATC": "2026-12-08T00:31:54Z",
+  "KLAX": "2026-12-08T00:31:54Z",
+  "KLFY": "2026-12-08T00:31:54Z",
+  "KMSS": "2026-12-08T00:31:54Z",
+  "KNOE": "2026-12-08T00:31:54Z",
+  "KPLC": "2026-12-08T00:31:54Z",
+  "KPXJ": "2026-12-08T00:31:54Z",
+  "KSLA": "2026-12-08T00:31:54Z",
+  "KTAL": "2026-12-08T00:31:54Z",
+  "KTBS": "2026-12-08T00:31:54Z",
+  "KTVE": "2026-12-08T00:31:54Z",
+  "KVHP": "2026-12-08T00:31:54Z",
+  "WAFB": "2026-12-08T00:31:54Z",
+  "WBRL-CD": "2026-12-08T00:31:54Z",
+  "WBRZ": "2026-12-08T00:31:54Z",
+  "WDSU": "2026-12-08T00:31:54Z",
+  "WGMB": "2026-12-08T00:31:54Z",
+  "WGNO": "2026-12-08T00:31:54Z",
+  "WLAE": "2026-12-08T00:31:54Z",
+  "WNOL": "2026-12-08T00:31:54Z",
+  "WNTZ": "2026-12-08T00:31:54Z",
+  "WUPL": "2026-12-08T00:31:54Z",
+  "WVLA": "2026-12-08T00:31:54Z",
+  "WVUE": "2026-12-08T00:31:54Z",
+  "WWL-TV": "2026-12-08T00:31:54Z"
  }
 }
