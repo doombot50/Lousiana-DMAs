@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "data_through": "2026-12-07",
  "cycle_from": 2023,
- "documents_read": 7950,
+ "documents_read": 8024,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -6433,9 +6433,9 @@
    "name": "FlexPoint Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 64,
-    "priced": 30,
-    "usd": 80230,
+    "docs": 65,
+    "priced": 31,
+    "usd": 81470,
     "stations": [
      "003478",
      "KALB",
@@ -6452,7 +6452,8 @@
      "KTVE",
      "KXKS",
      "WNOL",
-     "WNTZ"
+     "WNTZ",
+     "WYNK"
     ],
     "clients": [
      "Firment for Congress",
@@ -6461,10 +6462,11 @@
      "Strong ND Fund",
      "Order Brand",
      "AFC Victory Fund",
+     "NRCC/Michael Firment for Congr",
      "Fimentfor Congress"
     ],
     "first": "2026-02-24",
-    "last": "2026-12-07",
+    "last": "2026-12-09",
     "away": {
      "docs": 55,
      "usd": 3322946,
