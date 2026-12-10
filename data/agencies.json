@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-09",
+ "generated": "2026-12-10",
  "data_through": "2026-12-07",
  "cycle_from": 2023,
- "documents_read": 8024,
+ "documents_read": 8042,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -1152,9 +1152,9 @@
    "name": "Arsement Media Group",
    "found_by": "political file",
    "fcc": {
-    "docs": 108,
-    "priced": 60,
-    "usd": 492451,
+    "docs": 110,
+    "priced": 61,
+    "usd": 493151,
     "stations": [
      "004321",
      "005142",
@@ -1172,18 +1172,18 @@
      "Friends of Don Landry",
      "Shawn Lindsay / D / Orleans Parish Judge / LA",
      "Mike Marsiglia / R / Judge First Parish / LA",
+     "The Committee to Elect Emilia Pardo",
      "Friends to Elect Bart Hebert, LLC",
      "Will Keaty District Judge 15th Dist of LA",
      "Lindsay/D/Orleans Parish Civil District Judge",
      "Campaign to Elect Will Keaty",
-     "The Committee to Elect Emilia Pardo",
      "Brent Hawkins for Magistrate",
      "Camile Buras / D / Judge Orleans Parish / LA",
      "Marsiglia/R/JP Court Judge, Div",
      "Buras for Judge"
     ],
     "first": "2026-04-24",
-    "last": "2026-12-07",
+    "last": "2026-12-09",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -3388,9 +3388,9 @@
    "name": "Velocity Agency",
    "found_by": "political file",
    "fcc": {
-    "docs": 17,
-    "priced": 11,
-    "usd": 148795,
+    "docs": 19,
+    "priced": 12,
+    "usd": 158870,
     "stations": [
      "WDSU",
      "WUPL",
@@ -3403,7 +3403,7 @@
      "Seuzeneau For Sheriff"
     ],
     "first": "2026-08-11",
-    "last": "2026-12-07",
+    "last": "2026-12-09",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -6283,6 +6283,99 @@
    }
   },
   {
+   "key": "FLEXPOINTMEDIA",
+   "name": "FlexPoint Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 67,
+    "priced": 33,
+    "usd": 83498,
+    "stations": [
+     "003478",
+     "KALB",
+     "KARD",
+     "KLAX",
+     "KLFY",
+     "KMSS",
+     "KNOE",
+     "KPLC",
+     "KPXJ",
+     "KRVE",
+     "KSLA",
+     "KTAL",
+     "KTBS",
+     "KTVE",
+     "KXKS",
+     "WFMF",
+     "WNOL",
+     "WNTZ",
+     "WYNK"
+    ],
+    "clients": [
+     "Firment for Congress",
+     "Michael Gabriel Firment/Congress/LA/Rep",
+     "NRCC/Michael Firment for Congr",
+     "Americans for Open Government",
+     "Strong ND Fund",
+     "Order Brand",
+     "AFC Victory Fund",
+     "Fimentfor Congress"
+    ],
+    "first": "2026-02-24",
+    "last": "2026-12-09",
+    "away": {
+     "docs": 55,
+     "usd": 3322946,
+     "clients": [
+      "Texas PAC",
+      "Californians For Voter",
+      "FRAPS gos ae Site Mandel by dave taller",
+      "SOriginal Date 7 Revision",
+      "Firaiteds Sy fNameSure handel by doyeetille",
+      "FlowPont Meds Lae Sure hounded byd Joyeetillerr"
+     ]
+    }
+   },
+   "paid": {
+    "total": 7756209,
+    "media": 3388477,
+    "rows": 39,
+    "media_cycle": 0,
+    "cycle": 0,
+    "years": {
+     "2019": 7756209
+    },
+    "committees": 3,
+    "top": [
+     {
+      "f": "4383",
+      "n": "Edward L. Rispone",
+      "p": "REP",
+      "usd": 7640459,
+      "cycle": 0
+     },
+     {
+      "f": "4927",
+      "n": "Republican State Leadership Committee - Louisiana",
+      "p": "OTH",
+      "usd": 97012,
+      "cycle": 0
+     },
+     {
+      "f": "993",
+      "n": "Republican Party of Louisiana",
+      "p": "REP",
+      "usd": 18739,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "FLEXPOINT MEDIA INC",
+     "FLEXPOINT MEDIA INC."
+    ]
+   }
+  },
+  {
    "key": "FLETCHERCONSULT",
    "name": "Fletcher Consultants",
    "found_by": "filings",
@@ -6425,97 +6518,6 @@
      "FLETCHER CONSULTING",
      "FLETCHER CONSULTANT LLC",
      "FLETCHER CONSULTANTS  LLC"
-    ]
-   }
-  },
-  {
-   "key": "FLEXPOINTMEDIA",
-   "name": "FlexPoint Media",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 65,
-    "priced": 31,
-    "usd": 81470,
-    "stations": [
-     "003478",
-     "KALB",
-     "KARD",
-     "KLAX",
-     "KLFY",
-     "KMSS",
-     "KNOE",
-     "KPLC",
-     "KPXJ",
-     "KSLA",
-     "KTAL",
-     "KTBS",
-     "KTVE",
-     "KXKS",
-     "WNOL",
-     "WNTZ",
-     "WYNK"
-    ],
-    "clients": [
-     "Firment for Congress",
-     "Michael Gabriel Firment/Congress/LA/Rep",
-     "Americans for Open Government",
-     "Strong ND Fund",
-     "Order Brand",
-     "AFC Victory Fund",
-     "NRCC/Michael Firment for Congr",
-     "Fimentfor Congress"
-    ],
-    "first": "2026-02-24",
-    "last": "2026-12-09",
-    "away": {
-     "docs": 55,
-     "usd": 3322946,
-     "clients": [
-      "Texas PAC",
-      "Californians For Voter",
-      "FRAPS gos ae Site Mandel by dave taller",
-      "SOriginal Date 7 Revision",
-      "Firaiteds Sy fNameSure handel by doyeetille",
-      "FlowPont Meds Lae Sure hounded byd Joyeetillerr"
-     ]
-    }
-   },
-   "paid": {
-    "total": 7756209,
-    "media": 3388477,
-    "rows": 39,
-    "media_cycle": 0,
-    "cycle": 0,
-    "years": {
-     "2019": 7756209
-    },
-    "committees": 3,
-    "top": [
-     {
-      "f": "4383",
-      "n": "Edward L. Rispone",
-      "p": "REP",
-      "usd": 7640459,
-      "cycle": 0
-     },
-     {
-      "f": "4927",
-      "n": "Republican State Leadership Committee - Louisiana",
-      "p": "OTH",
-      "usd": 97012,
-      "cycle": 0
-     },
-     {
-      "f": "993",
-      "n": "Republican Party of Louisiana",
-      "p": "REP",
-      "usd": 18739,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "FLEXPOINT MEDIA INC",
-     "FLEXPOINT MEDIA INC."
     ]
    }
   },
@@ -8120,6 +8122,163 @@
    }
   },
   {
+   "key": "BRANDONGUICHARDADVERTISING",
+   "name": "Brandon Guichard Advertising",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 5,
+    "priced": 5,
+    "usd": 34490,
+    "stations": [
+     "KARD",
+     "KTVE",
+     "WGNO",
+     "WNTZ"
+    ],
+    "clients": [
+     "Patricia Moore/Congress/LA/Dem",
+     "Patricia Moore/Congress/LA/Der",
+     "Lauren Jewett/US Congress/LA/Dem Invoice"
+    ],
+    "first": "2026-11-04",
+    "last": "2026-12-09",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 495251,
+    "media": 2500,
+    "rows": 97,
+    "media_cycle": 2500,
+    "cycle": 312038,
+    "years": {
+     "2020": 31762,
+     "2021": 89051,
+     "2022": 62400,
+     "2023": 124838,
+     "2024": 7000,
+     "2025": 38000,
+     "2026": 142200
+    },
+    "committees": 37,
+    "top": [
+     {
+      "f": "4623",
+      "n": "Scott Walker",
+      "p": "REP",
+      "usd": 48500,
+      "cycle": 48500
+     },
+     {
+      "f": "1190",
+      "n": "Shawn Wilson",
+      "p": "DEM",
+      "usd": 36714,
+      "cycle": 36714
+     },
+     {
+      "f": "5854",
+      "n": "Leon Roche",
+      "p": "DEM",
+      "usd": 34000,
+      "cycle": 34000
+     },
+     {
+      "f": "6596",
+      "n": "JUSTICE PAC",
+      "p": "OTH",
+      "usd": 28500,
+      "cycle": 28500
+     },
+     {
+      "f": "7263",
+      "n": "SAL BROCATO",
+      "p": "OTH",
+      "usd": 24500,
+      "cycle": 24500
+     },
+     {
+      "f": "3442",
+      "n": "Scott P. Illing",
+      "p": "REP",
+      "usd": 22750,
+      "cycle": 22750
+     },
+     {
+      "f": "2620",
+      "n": "Edwin M. Shorty, Jr.",
+      "p": "DEM",
+      "usd": 16500,
+      "cycle": 16500
+     },
+     {
+      "f": "5471",
+      "n": "Delisha Boyd",
+      "p": "DEM",
+      "usd": 13500,
+      "cycle": 13500
+     },
+     {
+      "f": "3760",
+      "n": "Wendell Jay Luneau",
+      "p": "DEM",
+      "usd": 12373,
+      "cycle": 12373
+     },
+     {
+      "f": "5219",
+      "n": "Elroy James",
+      "p": "DEM",
+      "usd": 10700,
+      "cycle": 10700
+     },
+     {
+      "f": "5599",
+      "n": "W. Keith Hinkley",
+      "p": "REP",
+      "usd": 8500,
+      "cycle": 8500
+     },
+     {
+      "f": "6569",
+      "n": "Brett Joseph Lawson",
+      "p": "OTH",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "2631",
+      "n": "Dana Henry",
+      "p": "DEM",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "957",
+      "n": "Byron Lee",
+      "p": "DEM",
+      "usd": 7250,
+      "cycle": 7250
+     },
+     {
+      "f": "7517",
+      "n": "Jessica Raines",
+      "p": "OTH",
+      "usd": 6750,
+      "cycle": 6750
+     }
+    ],
+    "spellings": [
+     "BRANDON GUICHARD ADVERTISING",
+     "BRANDON GUICHARD",
+     "BRANDON GUICHARD ADVERTISING, LLC"
+    ]
+   }
+  },
+  {
    "key": "ALPHAMEDIAANDPUBLICRELATIONS",
    "name": "Alpha Media & Public Relations",
    "found_by": "political file",
@@ -8698,162 +8857,6 @@
      "KDM DIGITAL SOLUTIONS LLC",
      "KDM DIGITAL",
      "KDM DIGITAL SOLUTIONS, LLC"
-    ]
-   }
-  },
-  {
-   "key": "BRANDONGUICHARDADVERTISING",
-   "name": "Brandon Guichard Advertising",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 4,
-    "priced": 4,
-    "usd": 29520,
-    "stations": [
-     "KARD",
-     "KTVE",
-     "WGNO",
-     "WNTZ"
-    ],
-    "clients": [
-     "Patricia Moore/Congress/LA/Dem",
-     "Lauren Jewett/US Congress/LA/Dem Invoice"
-    ],
-    "first": "2026-11-04",
-    "last": "2026-12-08",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 495251,
-    "media": 2500,
-    "rows": 97,
-    "media_cycle": 2500,
-    "cycle": 312038,
-    "years": {
-     "2020": 31762,
-     "2021": 89051,
-     "2022": 62400,
-     "2023": 124838,
-     "2024": 7000,
-     "2025": 38000,
-     "2026": 142200
-    },
-    "committees": 37,
-    "top": [
-     {
-      "f": "4623",
-      "n": "Scott Walker",
-      "p": "REP",
-      "usd": 48500,
-      "cycle": 48500
-     },
-     {
-      "f": "1190",
-      "n": "Shawn Wilson",
-      "p": "DEM",
-      "usd": 36714,
-      "cycle": 36714
-     },
-     {
-      "f": "5854",
-      "n": "Leon Roche",
-      "p": "DEM",
-      "usd": 34000,
-      "cycle": 34000
-     },
-     {
-      "f": "6596",
-      "n": "JUSTICE PAC",
-      "p": "OTH",
-      "usd": 28500,
-      "cycle": 28500
-     },
-     {
-      "f": "7263",
-      "n": "SAL BROCATO",
-      "p": "OTH",
-      "usd": 24500,
-      "cycle": 24500
-     },
-     {
-      "f": "3442",
-      "n": "Scott P. Illing",
-      "p": "REP",
-      "usd": 22750,
-      "cycle": 22750
-     },
-     {
-      "f": "2620",
-      "n": "Edwin M. Shorty, Jr.",
-      "p": "DEM",
-      "usd": 16500,
-      "cycle": 16500
-     },
-     {
-      "f": "5471",
-      "n": "Delisha Boyd",
-      "p": "DEM",
-      "usd": 13500,
-      "cycle": 13500
-     },
-     {
-      "f": "3760",
-      "n": "Wendell Jay Luneau",
-      "p": "DEM",
-      "usd": 12373,
-      "cycle": 12373
-     },
-     {
-      "f": "5219",
-      "n": "Elroy James",
-      "p": "DEM",
-      "usd": 10700,
-      "cycle": 10700
-     },
-     {
-      "f": "5599",
-      "n": "W. Keith Hinkley",
-      "p": "REP",
-      "usd": 8500,
-      "cycle": 8500
-     },
-     {
-      "f": "6569",
-      "n": "Brett Joseph Lawson",
-      "p": "OTH",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "2631",
-      "n": "Dana Henry",
-      "p": "DEM",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "957",
-      "n": "Byron Lee",
-      "p": "DEM",
-      "usd": 7250,
-      "cycle": 7250
-     },
-     {
-      "f": "7517",
-      "n": "Jessica Raines",
-      "p": "OTH",
-      "usd": 6750,
-      "cycle": 6750
-     }
-    ],
-    "spellings": [
-     "BRANDON GUICHARD ADVERTISING",
-     "BRANDON GUICHARD",
-     "BRANDON GUICHARD ADVERTISING, LLC"
     ]
    }
   },
@@ -20425,6 +20428,29 @@
    }
   },
   {
+   "key": "KSQUAREDMEDIA",
+   "name": "K- Squared Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "KRVE"
+    ],
+    "clients": [
+     "AB PAC"
+    ],
+    "first": "2026-12-09",
+    "last": "2026-12-09",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
    "key": "KATZPHILADELPHIA",
    "name": "Katz-Philadelphia",
    "found_by": "political file",
@@ -21667,6 +21693,29 @@
     ],
     "first": "2026-10-15",
     "last": "2026-10-15",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
+   "key": "OWEERSONADVEATSIGLOO",
+   "name": "owe Erson AdveAT SIG LOO",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "KLFY"
+    ],
+    "clients": [
+     "je OM MITTEE TO ELECT SJAWIES KLOCK"
+    ],
+    "first": "2026-12-09",
+    "last": "2026-12-09",
     "away": {
      "docs": 0,
      "usd": 0,
