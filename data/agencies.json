@@ -2,7 +2,7 @@
  "generated": "2026-12-10",
  "data_through": "2026-12-07",
  "cycle_from": 2023,
- "documents_read": 8042,
+ "documents_read": 8048,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -20432,11 +20432,12 @@
    "name": "K- Squared Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 1,
+    "docs": 2,
     "priced": 0,
     "usd": 0,
     "stations": [
-     "KRVE"
+     "KRVE",
+     "WYNK"
     ],
     "clients": [
      "AB PAC"
