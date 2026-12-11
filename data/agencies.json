@@ -2,7 +2,7 @@
  "generated": "2026-12-11",
  "data_through": "2026-12-09",
  "cycle_from": 2023,
- "documents_read": 8057,
+ "documents_read": 8063,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -5486,6 +5486,45 @@
    }
   },
   {
+   "key": "KATZMEDIA",
+   "name": "KATZ MEDIA GROUP",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 47,
+    "priced": 39,
+    "usd": 114795,
+    "stations": [
+     "KDKS",
+     "KEEL",
+     "KROF",
+     "WBRP",
+     "WDGL",
+     "WNXX",
+     "WTGE",
+     "WWL"
+    ],
+    "clients": [
+     "Bill Cassidy for US Senate",
+     "Electronic Payments Coalition",
+     "Blake Miguez for congress",
+     "Accountability Project, Inc",
+     "Club For Growth Action",
+     "Louisiana Housing Corp",
+     "m Louisiana Freedom Fund",
+     "John E Atkins Campaign",
+     "m Cajun PAC II",
+     "First Principles PAC"
+    ],
+    "first": "2026-01-30",
+    "last": "2026-12-10",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
    "key": "JAMESHARTMANANDASSOCIATES",
    "name": "James Hartman & Associates",
    "found_by": "political file",
@@ -5800,45 +5839,6 @@
      "POLITICAL FIRM LLC",
      "THE POLITICAL FIRM INC."
     ]
-   }
-  },
-  {
-   "key": "KATZMEDIA",
-   "name": "KATZ MEDIA GROUP",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 45,
-    "priced": 38,
-    "usd": 107315,
-    "stations": [
-     "KDKS",
-     "KEEL",
-     "KROF",
-     "WBRP",
-     "WDGL",
-     "WNXX",
-     "WTGE",
-     "WWL"
-    ],
-    "clients": [
-     "Bill Cassidy for US Senate",
-     "Electronic Payments Coalition",
-     "Blake Miguez for congress",
-     "Accountability Project, Inc",
-     "Club For Growth Action",
-     "m Louisiana Freedom Fund",
-     "John E Atkins Campaign",
-     "Louisiana Housing Corp",
-     "m Cajun PAC II",
-     "First Principles PAC"
-    ],
-    "first": "2026-01-30",
-    "last": "2026-12-10",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
    }
   },
   {
@@ -6288,7 +6288,7 @@
    "name": "FlexPoint Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 67,
+    "docs": 68,
     "priced": 33,
     "usd": 83498,
     "stations": [
@@ -6323,7 +6323,7 @@
      "Fimentfor Congress"
     ],
     "first": "2026-02-24",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "away": {
      "docs": 55,
      "usd": 3322946,

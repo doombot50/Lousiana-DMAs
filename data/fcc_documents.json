@@ -37405,6 +37405,27 @@
    "name_kind": "invoice",
    "read_at": "2026-11-12T19:07:04Z"
   },
+  "36a7449f-83dc-4582-a039-b3751a6d8816": {
+   "kind": "order",
+   "layout": "iheart",
+   "gross": 8640.0,
+   "net": 7344.0,
+   "agency": null,
+   "advertiser": "AB PAC",
+   "order_no": "1300601511",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "ab_pac_order_confirmation_1300601511",
+   "uploaded": "2026-12-11T02:48:07-05:00",
+   "name_kind": "order",
+   "read_at": "2026-12-11T12:19:32Z"
+  },
   "36b4f6b5-24bf-4371-a806-e856e35eb872": {
    "kind": "request",
    "layout": "nab",
@@ -42871,6 +42892,30 @@
    "name_kind": "other",
    "read_at": "2026-10-26T03:49:24Z"
   },
+  "3f98dfc1-c271-4128-9c73-dc66db7676a8": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Pol26/Billy Anderson for Shreveport City Council",
+   "order_no": "6225802",
+   "invoice_no": "6225802-1",
+   "flight": [
+    "12/01/26",
+    "12/05/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KOKA",
+   "path": "Political Files/2026/Local",
+   "name": "2026 KOKA BILLY ANDERSON FOR SHREVEPORT CITY COUNCIL DIST F 11-30 INVOICE",
+   "uploaded": "2026-12-10T15:45:00-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-11T12:19:32Z"
+  },
   "3f9c8801-15f0-4810-91d2-b4b9fc6e6a0d": {
    "kind": "order",
    "layout": "contract",
@@ -47797,6 +47842,27 @@
    "name_kind": "other",
    "read_at": "2026-10-21T16:42:09Z"
   },
+  "472fbb80-3a09-42ee-882c-9e52db56dcc4": {
+   "kind": "order",
+   "layout": "iheart",
+   "gross": 1240.0,
+   "net": 1054.0,
+   "agency": "Flexpoint Campaigns",
+   "advertiser": "NRCC/Michael Firment for Congr",
+   "order_no": "1300601009",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "nrcc_michael_firment_for_congress_order_confirmation_1300601009",
+   "uploaded": "2026-12-11T02:48:08-05:00",
+   "name_kind": "order",
+   "read_at": "2026-12-11T12:19:32Z"
+  },
   "47302291-9352-47a3-a925-617c7823ed0d": {
    "kind": "other",
    "layout": "other",
@@ -49567,6 +49633,30 @@
    "uploaded": "2026-11-10T16:21:25-05:00",
    "name_kind": "invoice",
    "read_at": "2026-11-11T18:47:12Z"
+  },
+  "49fa434f-5990-4f1e-ae3c-d402384d2dfa": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Pol26/Billy Anderson for Shreveport City Council",
+   "order_no": "6225178",
+   "invoice_no": "6225178-1",
+   "flight": [
+    "12/01/26",
+    "12/05/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KBTT",
+   "path": "Political Files/2026/Local",
+   "name": "2026 KBTT BILLY ANDERSON FOR SHREVEPORT CITY COUNCIL DIST F 11-30 INVOICE",
+   "uploaded": "2026-12-10T15:33:13-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-11T12:19:32Z"
   },
   "49fe9e1e-fb67-4aa6-8742-1b698e0c7f9d": {
    "kind": "order",
@@ -168372,6 +168462,30 @@
    "name_kind": "order",
    "read_at": "2026-10-19T17:44:19Z"
   },
+  "f4a97027-61d3-4454-8287-9aac11d9fe8d": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 510.0,
+   "net": 433.5,
+   "agency": "KATZ MEDIA GROUP",
+   "advertiser": "Louisiana Housing Corp",
+   "order_no": "25969",
+   "invoice_no": "25969-2",
+   "flight": [
+    "11/13/26",
+    "12/04/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WBRP",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "LA Housing WBRP 25969-2",
+   "uploaded": "2026-12-10T09:03:53-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-11T12:19:32Z"
+  },
   "f4a9b899-b2bf-4103-847f-1b5d72d6fe99": {
    "kind": "order",
    "layout": "other",
@@ -172218,6 +172332,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-29T22:40:50Z"
   },
+  "faeba33c-48e5-4095-977e-012d5dc7717b": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 6970.0,
+   "net": 5924.5,
+   "agency": "KATZ MEDIA GROUP",
+   "advertiser": "Louisiana Housing Corp",
+   "order_no": "25969",
+   "invoice_no": "25969-1",
+   "flight": [
+    "11/13/26",
+    "12/04/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WBRP",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "LA Housing WBRP 25969-1",
+   "uploaded": "2026-12-10T09:03:53-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-11T12:19:32Z"
+  },
   "faf10f91-7f02-4360-9a72-e784de0f775c": {
    "kind": "request",
    "layout": "nab",
@@ -175529,6 +175667,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-11T04:41:31Z",
+ "updated": "2026-12-11T12:20:20Z",
  "blocked": null
 }
