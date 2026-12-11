@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-10",
- "data_through": "2026-12-07",
+ "generated": "2026-12-11",
+ "data_through": "2026-12-09",
  "cycle_from": 2023,
- "documents_read": 8048,
+ "documents_read": 8057,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -3545,6 +3545,146 @@
    }
   },
   {
+   "key": "BRANDONGUICHARDDIGITAL",
+   "name": "Brandon Guichard Digital Group",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 24,
+    "priced": 14,
+    "usd": 171920,
+    "stations": [
+     "KLAX",
+     "WAFB",
+     "WBRZ",
+     "WDSU",
+     "WVUE",
+     "WWL-TV"
+    ],
+    "clients": [
+     "Justice PAC",
+     "Jewett/D/Congress",
+     "Holmes/D/OP Crim Dist Court Div",
+     "Pat Moore for Congress",
+     "Justin for Public Service Commission",
+     "Holmes for Judge",
+     "Roche/D/Judge",
+     "Justin/NP/PSC District 1"
+    ],
+    "first": "2026-08-06",
+    "last": "2026-12-10",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 341049,
+    "media": 22000,
+    "rows": 50,
+    "media_cycle": 22000,
+    "cycle": 271874,
+    "years": {
+     "2021": 23000,
+     "2022": 46175,
+     "2023": 57306,
+     "2025": 165568,
+     "2026": 49000
+    },
+    "committees": 12,
+    "top": [
+     {
+      "f": "1921",
+      "n": "Helena Moreno",
+      "p": "DEM",
+      "usd": 161924,
+      "cycle": 161924
+     },
+     {
+      "f": "2598",
+      "n": "Kimya Holmes",
+      "p": "DEM",
+      "usd": 32000,
+      "cycle": 32000
+     },
+     {
+      "f": "5507",
+      "n": "Dustin Granger",
+      "p": "DEM",
+      "usd": 28000,
+      "cycle": 28000
+     },
+     {
+      "f": "4399",
+      "n": "Jeremy LaCombe",
+      "p": "REP",
+      "usd": 36150,
+      "cycle": 15000
+     },
+     {
+      "f": "6149",
+      "n": "Madison O'Malley",
+      "p": "DEM",
+      "usd": 13950,
+      "cycle": 13950
+     },
+     {
+      "f": "7779",
+      "n": "Lacy Landrum",
+      "p": "OTH",
+      "usd": 9500,
+      "cycle": 9500
+     },
+     {
+      "f": "2727",
+      "n": "Richard Perque",
+      "p": "DEM",
+      "usd": 7500,
+      "cycle": 7500
+     },
+     {
+      "f": "3748",
+      "n": "Jason Hughes",
+      "p": "DEM",
+      "usd": 4000,
+      "cycle": 4000
+     },
+     {
+      "f": "5512",
+      "n": "Lesli Harris",
+      "p": "DEM",
+      "usd": 23000,
+      "cycle": 0
+     },
+     {
+      "f": "4183",
+      "n": "Royce Duplessis",
+      "p": "DEM",
+      "usd": 19675,
+      "cycle": 0
+     },
+     {
+      "f": "1654",
+      "n": "Karen Herman",
+      "p": "DEM",
+      "usd": 5000,
+      "cycle": 0
+     },
+     {
+      "f": "1081",
+      "n": "Orleans Parish Democratic Executive Committee (OPD",
+      "p": "OTH",
+      "usd": 350,
+      "cycle": 0
+     }
+    ],
+    "spellings": [
+     "BRANDON GUICHARD DIGITAL GROUP",
+     "BRANDON GUICHARD DIGITAL"
+    ]
+   }
+  },
+  {
    "key": "DEVISESTRATEGY",
    "name": "Devise Strategy Group",
    "found_by": "filings",
@@ -3834,146 +3974,6 @@
      "FIRE ON THE BAYOU",
      "FIRE ON THE BAYOU LLC",
      "FIRE ON THE BAYOU, LLC"
-    ]
-   }
-  },
-  {
-   "key": "BRANDONGUICHARDDIGITAL",
-   "name": "Brandon Guichard Digital Group",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 23,
-    "priced": 13,
-    "usd": 161920,
-    "stations": [
-     "KLAX",
-     "WAFB",
-     "WBRZ",
-     "WDSU",
-     "WVUE",
-     "WWL-TV"
-    ],
-    "clients": [
-     "Justice PAC",
-     "Jewett/D/Congress",
-     "Holmes/D/OP Crim Dist Court Div",
-     "Justin for Public Service Commission",
-     "Holmes for Judge",
-     "Pat Moore for Congress",
-     "Roche/D/Judge",
-     "Justin/NP/PSC District 1"
-    ],
-    "first": "2026-08-06",
-    "last": "2026-12-07",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 341049,
-    "media": 22000,
-    "rows": 50,
-    "media_cycle": 22000,
-    "cycle": 271874,
-    "years": {
-     "2021": 23000,
-     "2022": 46175,
-     "2023": 57306,
-     "2025": 165568,
-     "2026": 49000
-    },
-    "committees": 12,
-    "top": [
-     {
-      "f": "1921",
-      "n": "Helena Moreno",
-      "p": "DEM",
-      "usd": 161924,
-      "cycle": 161924
-     },
-     {
-      "f": "2598",
-      "n": "Kimya Holmes",
-      "p": "DEM",
-      "usd": 32000,
-      "cycle": 32000
-     },
-     {
-      "f": "5507",
-      "n": "Dustin Granger",
-      "p": "DEM",
-      "usd": 28000,
-      "cycle": 28000
-     },
-     {
-      "f": "4399",
-      "n": "Jeremy LaCombe",
-      "p": "REP",
-      "usd": 36150,
-      "cycle": 15000
-     },
-     {
-      "f": "6149",
-      "n": "Madison O'Malley",
-      "p": "DEM",
-      "usd": 13950,
-      "cycle": 13950
-     },
-     {
-      "f": "7779",
-      "n": "Lacy Landrum",
-      "p": "OTH",
-      "usd": 9500,
-      "cycle": 9500
-     },
-     {
-      "f": "2727",
-      "n": "Richard Perque",
-      "p": "DEM",
-      "usd": 7500,
-      "cycle": 7500
-     },
-     {
-      "f": "3748",
-      "n": "Jason Hughes",
-      "p": "DEM",
-      "usd": 4000,
-      "cycle": 4000
-     },
-     {
-      "f": "5512",
-      "n": "Lesli Harris",
-      "p": "DEM",
-      "usd": 23000,
-      "cycle": 0
-     },
-     {
-      "f": "4183",
-      "n": "Royce Duplessis",
-      "p": "DEM",
-      "usd": 19675,
-      "cycle": 0
-     },
-     {
-      "f": "1654",
-      "n": "Karen Herman",
-      "p": "DEM",
-      "usd": 5000,
-      "cycle": 0
-     },
-     {
-      "f": "1081",
-      "n": "Orleans Parish Democratic Executive Committee (OPD",
-      "p": "OTH",
-      "usd": 350,
-      "cycle": 0
-     }
-    ],
-    "spellings": [
-     "BRANDON GUICHARD DIGITAL GROUP",
-     "BRANDON GUICHARD DIGITAL"
     ]
    }
   },
@@ -5803,6 +5803,45 @@
    }
   },
   {
+   "key": "KATZMEDIA",
+   "name": "KATZ MEDIA GROUP",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 45,
+    "priced": 38,
+    "usd": 107315,
+    "stations": [
+     "KDKS",
+     "KEEL",
+     "KROF",
+     "WBRP",
+     "WDGL",
+     "WNXX",
+     "WTGE",
+     "WWL"
+    ],
+    "clients": [
+     "Bill Cassidy for US Senate",
+     "Electronic Payments Coalition",
+     "Blake Miguez for congress",
+     "Accountability Project, Inc",
+     "Club For Growth Action",
+     "m Louisiana Freedom Fund",
+     "John E Atkins Campaign",
+     "Louisiana Housing Corp",
+     "m Cajun PAC II",
+     "First Principles PAC"
+    ],
+    "first": "2026-01-30",
+    "last": "2026-12-10",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
    "key": "POOLHOUSE",
    "name": "POOLHOUSE",
    "found_by": "political file",
@@ -5980,44 +6019,6 @@
     "spellings": [
      "WILLIAMS CREATIVE GROUP"
     ]
-   }
-  },
-  {
-   "key": "KATZMEDIA",
-   "name": "KATZ MEDIA GROUP",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 43,
-    "priced": 37,
-    "usd": 90810,
-    "stations": [
-     "KDKS",
-     "KEEL",
-     "KROF",
-     "WBRP",
-     "WDGL",
-     "WNXX",
-     "WTGE",
-     "WWL"
-    ],
-    "clients": [
-     "Bill Cassidy for US Senate",
-     "Electronic Payments Coalition",
-     "Blake Miguez for congress",
-     "Accountability Project, Inc",
-     "Club For Growth Action",
-     "m Louisiana Freedom Fund",
-     "John E Atkins Campaign",
-     "m Cajun PAC II",
-     "First Principles PAC"
-    ],
-    "first": "2026-01-30",
-    "last": "2026-11-10",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
    }
   },
   {
@@ -19590,6 +19591,32 @@
     "clients": [],
     "first": "2026-10-06",
     "last": "2026-10-06",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
+   "key": "ADMIREMEDIA",
+   "name": "Admire Media",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 4,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "WAFB",
+     "WBRZ",
+     "WGMB",
+     "WVLA"
+    ],
+    "clients": [
+     "Chauna Banks for Congress"
+    ],
+    "first": "2026-12-10",
+    "last": "2026-12-10",
     "away": {
      "docs": 0,
      "usd": 0,

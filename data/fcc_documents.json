@@ -8815,6 +8815,27 @@
    "name_kind": "other",
    "read_at": "2026-10-26T17:56:42Z"
   },
+  "0d61bdb7-4208-4e57-9727-1040432375b4": {
+   "kind": "order",
+   "layout": "iheart",
+   "gross": 6050.0,
+   "net": 5142.5,
+   "agency": null,
+   "advertiser": "AB PAC",
+   "order_no": "1300601510",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KRVE",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "ab_pac_order_confirmation_1300601510",
+   "uploaded": "2026-12-10T02:35:14-05:00",
+   "name_kind": "order",
+   "read_at": "2026-12-11T04:40:49Z"
+  },
   "0d720fc9-e606-4b90-9ab9-a89b2cf1b6df": {
    "kind": "order",
    "layout": "other",
@@ -36274,6 +36295,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T17:01:03Z"
   },
+  "3569ed22-6489-4270-ac14-63e6992b5b1a": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Pol26/Billy Anderson for Shreveport City Council",
+   "order_no": "6225215",
+   "invoice_no": "6225215-1",
+   "flight": [
+    "12/01/26",
+    "12/05/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KDKS",
+   "path": "Political Files/2026/Local",
+   "name": "2026 KDKS BILLY ANDERSON FOR SHREVEPORT CITY COUNCIL DIST F 11-30 INVOICE",
+   "uploaded": "2026-12-10T15:43:55-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-11T04:40:49Z"
+  },
   "35769447-1727-4072-b7dc-628a3b55c633": {
    "kind": "order",
    "layout": "other",
@@ -37895,6 +37940,27 @@
    "uploaded": "2026-02-05T17:42:00-05:00",
    "name_kind": "order",
    "read_at": "2026-10-23T15:55:10Z"
+  },
+  "376e577b-3f93-4dad-9e83-959975fe3c99": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 10000.0,
+   "net": 8500.0,
+   "agency": "Brandon Guichard Digital Group",
+   "advertiser": "Pat Moore for Congress",
+   "order_no": "51068",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KLAX",
+   "path": "Political Files/2026/Federal/US House/Pat Moore for Congress",
+   "name": "Pat Moore for Congress - Contract -51068",
+   "uploaded": "2026-12-10T11:47:53-05:00",
+   "name_kind": "order",
+   "read_at": "2026-12-11T04:39:48Z"
   },
   "3771333c-65d6-410f-9e91-2b8e2ce7e722": {
    "kind": "invoice",
@@ -54905,6 +54971,27 @@
    "name_kind": "other",
    "read_at": "2026-10-26T01:31:19Z"
   },
+  "51ef738d-732f-45ea-943d-b88879454d0c": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Admire Media, LLC",
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Chauna Banks/PB19",
+   "name": "Chauna Banks for Congress NAB PB-19 WAFB",
+   "uploaded": "2026-12-10T15:07:19-05:00",
+   "name_kind": "request",
+   "read_at": "2026-12-11T04:39:48Z"
+  },
   "51f40ce3-adf9-4437-a56b-99612ad590d6": {
    "kind": "invoice",
    "layout": "invoice",
@@ -69624,6 +69711,27 @@
    "name_kind": "other",
    "read_at": "2026-10-26T06:36:51Z"
   },
+  "6787476d-faec-497f-8ec0-4b4844bec325": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Admire Media, LLC",
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "WGMB",
+   "path": "Political Files/2026/Federal/US House/Chauna Banks",
+   "name": "Chauna Banks NAB WGMB #5486636",
+   "uploaded": "2026-12-10T16:12:17-05:00",
+   "name_kind": "request",
+   "read_at": "2026-12-11T04:39:48Z"
+  },
   "678ece7f-0203-447d-9e0c-dd085b89b0e6": {
    "kind": "other",
    "layout": "other",
@@ -82139,6 +82247,30 @@
    "uploaded": "2026-06-29T10:28:57-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T08:21:30Z"
+  },
+  "79cf3b84-4c25-4ad7-870e-7df600940ae8": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 15290.0,
+   "net": 12996.5,
+   "agency": "KATZ MEDIA GROUP",
+   "advertiser": "Louisiana Housing Corp",
+   "order_no": "25968",
+   "invoice_no": "25968-1",
+   "flight": [
+    "11/13/26",
+    "11/30/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WDGL",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "LA HousingWDGL 25968-1",
+   "uploaded": "2026-12-10T09:04:28-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-11T04:40:49Z"
   },
   "79d0c697-0a0b-4826-99a5-d22f11a54567": {
    "kind": "order",
@@ -113001,6 +113133,27 @@
    "name_kind": "other",
    "read_at": "2026-10-25T15:10:25Z"
   },
+  "a4db009a-b6b2-403a-afdb-4c32f02baeed": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Admire Media, LLC",
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "WVLA",
+   "path": "Political Files/2026/Federal/US House/Chauna Banks",
+   "name": "Chauna Banks NAB WVLA #5486659",
+   "uploaded": "2026-12-10T16:11:20-05:00",
+   "name_kind": "request",
+   "read_at": "2026-12-11T04:39:48Z"
+  },
   "a4ea3483-efcf-474f-99f0-25ccb2767923": {
    "kind": "request",
    "layout": "nab",
@@ -121888,6 +122041,30 @@
    "name_kind": "invoice",
    "read_at": "2026-11-12T04:09:09Z"
   },
+  "b21a79ae-cbd5-46c5-8e60-bf810617ed88": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1215.0,
+   "net": 1032.75,
+   "agency": "KATZ MEDIA GROUP",
+   "advertiser": "Louisiana Housing Corp",
+   "order_no": "25968",
+   "invoice_no": "25968-2",
+   "flight": [
+    "11/13/26",
+    "11/30/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WDGL",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "LA Housing WDGL 25968-2",
+   "uploaded": "2026-12-10T09:04:28-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-11T04:40:49Z"
+  },
   "b2258986-4020-42a9-ab9a-0630fef5d422": {
    "kind": "request",
    "layout": "nab",
@@ -130070,6 +130247,30 @@
    "uploaded": "2026-07-15T11:41:33-04:00",
    "name_kind": "other",
    "read_at": "2026-10-24T02:38:21Z"
+  },
+  "bd4e055b-f205-46c0-92ed-5cb6e539c203": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Admire Media, LLC",
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": [
+    "12/11/26",
+    "12/12/26"
+   ],
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "tv",
+   "call": "WBRZ",
+   "path": "Political Files/2026/Federal/US House/Chauna Banks - US Representative 6th Congressional Dist",
+   "name": "Chauna Banks- US Representative, 6th Congressional Dist. 12.11-12.12",
+   "uploaded": "2026-12-10T14:49:15-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-11T04:39:48Z"
   },
   "bd64d99c-0bfa-4189-a60e-f8fea537ff94": {
    "kind": "other",
@@ -175328,6 +175529,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-10T11:34:15Z",
+ "updated": "2026-12-11T04:41:31Z",
  "blocked": null
 }
