@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-11",
- "data_through": "2026-12-09",
+ "generated": "2026-12-12",
+ "data_through": "2026-12-10",
  "cycle_from": 2023,
- "documents_read": 8063,
+ "documents_read": 8074,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -1456,9 +1456,9 @@
    "name": "Kingfish Communications",
    "found_by": "political file",
    "fcc": {
-    "docs": 156,
-    "priced": 49,
-    "usd": 678085,
+    "docs": 157,
+    "priced": 50,
+    "usd": 678575,
     "stations": [
      "002460",
      "003478",
@@ -1487,6 +1487,7 @@
      "WGSO",
      "WJBO",
      "WLMG",
+     "WTGE",
      "WTIX",
      "WVUE",
      "WWL-TV"
@@ -1506,7 +1507,7 @@
      "SaveOurLouisiana.Org"
     ],
     "first": "2026-02-24",
-    "last": "2026-09-16",
+    "last": "2026-12-11",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -3388,9 +3389,9 @@
    "name": "Velocity Agency",
    "found_by": "political file",
    "fcc": {
-    "docs": 19,
-    "priced": 12,
-    "usd": 158870,
+    "docs": 21,
+    "priced": 13,
+    "usd": 161885,
     "stations": [
      "WDSU",
      "WUPL",
@@ -3398,12 +3399,12 @@
      "WWL-TV"
     ],
     "clients": [
-     "Daniel Seuzeneau / R / Sheriff StTammany / LA",
      "Seuzeneau/R/St Tammany Sheriff",
-     "Seuzeneau For Sheriff"
+     "Seuzeneau For Sheriff",
+     "Daniel Seuzeneau / R / Sheriff StTammany / LA"
     ],
     "first": "2026-08-11",
-    "last": "2026-12-09",
+    "last": "2026-12-11",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -4014,11 +4015,11 @@
     }
    },
    "paid": {
-    "total": 2700128,
+    "total": 2720128,
     "media": 390134,
-    "rows": 299,
+    "rows": 300,
     "media_cycle": 171523,
-    "cycle": 1202205,
+    "cycle": 1222205,
     "years": {
      "2004": 10379,
      "2009": 544,
@@ -4034,7 +4035,7 @@
      "2023": 530490,
      "2024": 200858,
      "2025": 358474,
-     "2026": 112382
+     "2026": 132382
     },
     "committees": 15,
     "top": [
@@ -4070,8 +4071,8 @@
       "f": "993",
       "n": "Republican Party of Louisiana",
       "p": "REP",
-      "usd": 57066,
-      "cycle": 46269
+      "usd": 77066,
+      "cycle": 66269
      },
      {
       "f": "5626",
@@ -6288,7 +6289,7 @@
    "name": "FlexPoint Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 68,
+    "docs": 70,
     "priced": 33,
     "usd": 83498,
     "stations": [
@@ -18966,11 +18967,11 @@
    "name": "Healthy Image",
    "found_by": "filings",
    "paid": {
-    "total": 383330,
+    "total": 407457,
     "media": 114518,
-    "rows": 225,
+    "rows": 226,
     "media_cycle": 0,
-    "cycle": 99779,
+    "cycle": 123905,
     "years": {
      "2011": 163081,
      "2012": 2192,
@@ -18987,7 +18988,7 @@
      "2023": 75031,
      "2024": 7749,
      "2025": 15991,
-     "2026": 1008
+     "2026": 25134
     },
     "committees": 16,
     "top": [
@@ -19004,6 +19005,13 @@
       "p": "REP",
       "usd": 34578,
       "cycle": 34578
+     },
+     {
+      "f": "6901",
+      "n": "Joseph Williams",
+      "p": "DEM",
+      "usd": 24614,
+      "cycle": 24614
      },
      {
       "f": "5180",
@@ -19039,13 +19047,6 @@
       "p": "REP",
       "usd": 520,
       "cycle": 520
-     },
-     {
-      "f": "6901",
-      "n": "Joseph Williams",
-      "p": "DEM",
-      "usd": 488,
-      "cycle": 488
      },
      {
       "f": "948",
@@ -62867,6 +62868,19 @@
     }
    }
   ],
+  "6901": [
+   {
+    "k": "HEALTHYIMAGE",
+    "n": "Healthy Image",
+    "usd": 24614,
+    "cycle": 24614,
+    "media": 0,
+    "fcc": false,
+    "y": {
+     "2026": 24614
+    }
+   }
+  ],
   "6904": [
    {
     "k": "KDMDIGITALSOLUTIONS",
@@ -66717,8 +66731,8 @@
    {
     "k": "LITTLEFIELDCONSULT",
     "n": "LITTLEFIELD CONSULTING",
-    "usd": 57066,
-    "cycle": 46269,
+    "usd": 77066,
+    "cycle": 66269,
     "media": 0,
     "fcc": true,
     "y": {
@@ -66727,7 +66741,7 @@
      "2023": 42871,
      "2024": 2905,
      "2025": 295,
-     "2026": 197
+     "2026": 20197
     }
    },
    {
@@ -73807,6 +73821,10 @@
   ],
   "69": [
    "Michael R. Erwin",
+   "DEM"
+  ],
+  "6901": [
+   "Joseph Williams",
    "DEM"
   ],
   "6904": [
