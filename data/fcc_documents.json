@@ -109823,6 +109823,27 @@
    "name_kind": "invoice",
    "read_at": "2026-11-21T18:05:16Z"
   },
+  "9fa30ea9-a624-4b33-ad04-c00fabfd728e": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 490.0,
+   "net": 416.5,
+   "agency": "Louisiana Radio Network",
+   "advertiser": null,
+   "order_no": "26055",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WBRP",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "Chauna revisded WBRP WTGE order 26055--1",
+   "uploaded": "2026-12-11T14:11:28-05:00",
+   "name_kind": "order",
+   "read_at": "2026-12-12T12:37:05Z"
+  },
   "9fb484ed-fcbd-4f14-aab8-edcaffa764ff": {
    "kind": "order",
    "layout": "order",
@@ -110816,6 +110837,30 @@
    "uploaded": "2026-10-30T18:23:47-04:00",
    "name_kind": "other",
    "read_at": "2026-10-31T02:46:09Z"
+  },
+  "a1022434-1b89-412f-baaa-20f8688960c1": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": [
+    "42/12/26",
+    "12/12/26"
+   ],
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KBTT",
+   "path": "Political Files/2026/Local",
+   "name": "2026KBTT STORMY GAGE-WATTS FOR SHREVEPORT MAYOR 12-11",
+   "uploaded": "2026-12-11T16:39:02-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-12T12:37:05Z"
   },
   "a10dbe25-1054-4c6d-8cdc-2ed56ee70bf6": {
    "kind": "order",
@@ -175898,6 +175943,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-12T04:25:02Z",
+ "updated": "2026-12-12T12:37:41Z",
  "blocked": null
 }
