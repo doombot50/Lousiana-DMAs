@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "dbs",
- "scraped": "2026-12-12T12:36:21Z",
+ "scraped": "2026-12-13T02:57:47Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "DIRECTV",
    "root_folder": "23e667b6-8d7f-f8a8-baf0-bea543cb9364",
    "profile": "dbs-profile/directv",
-   "scraped_at": "2026-12-12T12:35:51Z",
+   "scraped_at": "2026-12-13T02:57:09Z",
    "year_folders": {
     "2016": "cf6bbbbc-5cde-3653-6860-e704bff0977c",
     "2017": "bf9175cf-ce6c-6a82-936c-c1fcf25304a8",
@@ -40,7 +40,7 @@
     "Political Files/2026/Federal/US Senate/Louisiana/Julia Letlow LA": "ee3b1987-7aef-f8a4-293c-23b1a2fafa01",
     "Political Files/2026/Local": "ae130756-e757-e567-8177-4c0602372203",
     "Political Files/2026/Local/Louisiana": "ae07df3b-f3eb-6b33-a1fc-82da128c98f0",
-    "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney": "afecb7cb-da65-5461-bacc-39b8851dc89f",
+    "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney": "afecb7cb-da65-5461-bacc-39b8851dc89f",
     "Political Files/2026/Non-Candidate Issue Ads": "2f7a037a-9108-f7f6-63c8-544538667d42",
     "Political Files/2026/Non-Candidate Issue Ads/Louisana": "90051a70-656c-814e-15ce-9f8ac88c84fa",
     "Political Files/2026/Non-Candidate Issue Ads/Louisana/ACCOUNTABILITY PROJECT INC": "f1b3a4f6-3f1f-67c6-e9ba-bac7db97a1e3",
@@ -60,6 +60,33 @@
     "Political Files/2026/State/West Viriginia/Judge HL Kirkpatrick WV Supreme Court of Appeals": "e8fdcb07-62bb-bdba-8e3b-6af2b82e77dc"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
+     "name": "HILLAR MOORE FOR LA_NOV_AFF1339752_SYS 9971",
+     "ext": "pdf",
+     "uploaded": "2026-12-12T19:47:08-05:00",
+     "folder_id": "afecb7cb-da65-5461-bacc-39b8851dc89f",
+     "file_id": "5fecf978-badc-62e3-876b-7fb0000e6758",
+     "file_manager_id": "79baee96-686e-441b-ab94-f4f10345ec48"
+    },
+    {
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
+     "name": "HILLAR MOORE FOR LA_NOV_AFF1330091_SYS 9971",
+     "ext": "pdf",
+     "uploaded": "2026-12-12T19:47:05-05:00",
+     "folder_id": "afecb7cb-da65-5461-bacc-39b8851dc89f",
+     "file_id": "a6a52eb6-df3f-c3e4-b033-0eccba1224dc",
+     "file_manager_id": "6e24ac52-495d-49da-b4fe-9953620d6067"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/Louisiana/Steve Scalise LA CD1",
+     "name": "SCALISE FOR CONGRESS_NOV_AFF1314092_SYS 6979",
+     "ext": "pdf",
+     "uploaded": "2026-12-12T19:45:57-05:00",
+     "folder_id": "c2061619-26c3-ad41-fdcd-cc76700ae3c6",
+     "file_id": "460b0e13-ec5f-48d4-dfc3-897ea72d997e",
+     "file_manager_id": "9e3bbdeb-83f3-4c5d-a755-b0c55c581d5f"
+    },
     {
      "path": "Political Files/2026/Non-Candidate Issue Ads/Louisana/Club for Growth Action",
      "name": "38302 Club for Growth Action 2026-12-02 2026-12-12 Revision1211 D2 LA",
@@ -115,7 +142,7 @@
      "file_manager_id": "dcc35085-66ce-4bfe-a4c5-41b24a384c03"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_OCT_AFF1321488_SYS 9971",
      "ext": "pdf",
      "uploaded": "2026-11-13T18:57:01-05:00",
@@ -124,7 +151,7 @@
      "file_manager_id": "dae23570-af65-4eac-ab21-742dc209c13a"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_OCT_AFF1312860_SYS 9971",
      "ext": "pdf",
      "uploaded": "2026-11-13T18:57:00-05:00",
@@ -133,7 +160,7 @@
      "file_manager_id": "058fd449-0463-411b-92ad-da19afe3ab07"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_OCT_AFF1330091_SYS 9971",
      "ext": "pdf",
      "uploaded": "2026-11-13T18:57:00-05:00",
@@ -160,7 +187,7 @@
      "file_manager_id": "48b16338-bcd6-479f-b743-580165c6c359"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_confirm1339752_sys9971_20261026_150007",
      "ext": "pdf",
      "uploaded": "2026-10-26T23:12:14-04:00",
@@ -178,7 +205,7 @@
      "file_manager_id": "9cc7dfd8-7394-4438-97e9-21a6dce2928a"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_confirm1330091_sys9971_20261020_151626",
      "ext": "pdf",
      "uploaded": "2026-10-20T23:28:50-04:00",
@@ -196,7 +223,7 @@
      "file_manager_id": "a69b56aa-9459-42d7-9006-74d710a99f35"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_confirm1321488_sys9971_20261012_164631",
      "ext": "pdf",
      "uploaded": "2026-10-13T00:04:19-04:00",
@@ -214,7 +241,7 @@
      "file_manager_id": "17e817cc-ed3f-44d0-866d-00e928fea733"
     },
     {
-     "path": "Political Files/2026/Local/Louisiana/Hillar Moore IIIEast Baton Rouge Parish District Attorney",
+     "path": "Political Files/2026/Local/Louisiana/Hillar Moore East Baton Rouge Parish District Attorney",
      "name": "HILLAR MOORE FOR LA_confirm1312860_sys9971_20261005_150913",
      "ext": "pdf",
      "uploaded": "2026-10-06T00:45:13-04:00",
@@ -2607,7 +2634,7 @@
    "facility_id": "DISH",
    "root_folder": "0decff56-6b88-8553-6a6c-d8ea5b8c88cf",
    "profile": "dbs-profile/dish",
-   "scraped_at": "2026-12-12T12:35:51Z",
+   "scraped_at": "2026-12-13T02:57:09Z",
    "year_folders": {
     "2017": "2116e862-6aa0-ef05-8a58-8a8771544205",
     "2018": "dd1fae49-69dc-ec53-067c-d03a7cf913ea",
@@ -2632,7 +2659,7 @@
  "no_online_file": [],
  "blocked": null,
  "attempted": {
-  "DIRECTV": "2026-12-12T12:35:51Z",
-  "DISH": "2026-12-12T12:35:51Z"
+  "DIRECTV": "2026-12-13T02:57:09Z",
+  "DISH": "2026-12-13T02:57:09Z"
  }
 }
