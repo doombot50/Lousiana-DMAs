@@ -75934,6 +75934,27 @@
    "name_kind": "other",
    "read_at": "2026-10-25T01:28:24Z"
   },
+  "7029be15-6f85-46d4-b61f-0f940039d678": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "FlexPoint Campaigns",
+   "advertiser": "NRCC/Firment for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KZMZ",
+   "path": "Political Files/2026/Federal/US House/Gabe Firment",
+   "name": "GABE FIRMENT FOR LA-05 KZMZ & NAB 72033.003",
+   "uploaded": "2026-12-12T21:47:26-05:00",
+   "name_kind": "request",
+   "read_at": "2026-12-13T10:11:41Z"
+  },
   "702fd216-36e9-48fe-a758-524e913eebeb": {
    "kind": "other",
    "layout": "other",
@@ -175943,6 +175964,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-13T02:58:45Z",
+ "updated": "2026-12-13T10:12:12Z",
  "blocked": null
 }
