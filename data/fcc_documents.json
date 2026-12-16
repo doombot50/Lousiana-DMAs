@@ -21479,6 +21479,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T08:49:45Z"
   },
+  "1ee56e19-8826-4a90-8a40-34ade4555273": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 7501.0,
+   "net": 6375.85,
+   "agency": "Electric Symphony Media (ESM)",
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "4641707",
+   "invoice_no": "4641707-1",
+   "flight": [
+    "11/30/26",
+    "12/06/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Blake Miquez/Invoices",
+   "name": "Blake Miguez 4641707-1",
+   "uploaded": "2026-12-16T08:42:39-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "1ee7362f-3f02-4c30-af19-c72ba951c199": {
    "kind": "order",
    "layout": "contract",
@@ -27134,6 +27158,30 @@
    "uploaded": "2026-12-08T09:35:27-05:00",
    "name_kind": "other",
    "read_at": "2026-12-09T02:54:47Z"
+  },
+  "26f7c249-d6c7-4433-a7df-7acb00486659": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 5472.0,
+   "net": 4651.2,
+   "agency": "Williams Creative Group",
+   "advertiser": "Tom Arceneaux for Shreveport Mayor",
+   "order_no": "4636916",
+   "invoice_no": "4636916-2",
+   "flight": [
+    "11/27/26",
+    "12/05/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KSLA",
+   "path": "Political Files/2026/Local/Shreveport Mayor/Tom Arceneaux for Shreveport Mayor",
+   "name": "KSLA Tom Arceneaux for Shreveport Dec'26 Invoice #4636916-2",
+   "uploaded": "2026-12-16T11:57:22-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
   },
   "26fe60f3-7e1e-48c1-8c35-e8ab0e4895db": {
    "kind": "order",
@@ -38124,6 +38172,27 @@
    "name_kind": "other",
    "read_at": "2026-10-26T08:39:04Z"
   },
+  "372d4f3a-1bb1-472f-9b46-178cfbd3ac49": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1240.0,
+   "net": 1054.0,
+   "agency": null,
+   "advertiser": "NRCC/Michael Firment for",
+   "order_no": "38932359",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "nrcc_michael_firment_for_congress_invoice_5524693111_1300601009",
+   "uploaded": "2026-12-15T17:52:26-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:26:08Z"
+  },
   "37333f59-bdd0-46b6-968e-3e5621d7635a": {
    "kind": "invoice",
    "layout": "invoice",
@@ -42462,6 +42531,27 @@
    "uploaded": "2026-06-18T17:10:53-04:00",
    "name_kind": "request",
    "read_at": "2026-10-26T21:50:43Z"
+  },
+  "3e8aad2d-7837-48b8-8bb3-92cbc75e08d5": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1112.0,
+   "net": 945.2,
+   "agency": null,
+   "advertiser": "NRCC/Michael Firment for",
+   "order_no": "38932358",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WFMF",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "nrcc_michael_firment_for_congress_invoice_5524693116_1300601413",
+   "uploaded": "2026-12-15T17:52:24-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:26:08Z"
   },
   "3e94a235-0d07-4a5f-a2f2-56054050e343": {
    "kind": "order",
@@ -67273,6 +67363,30 @@
    "name_kind": "order",
    "read_at": "2026-10-23T01:58:07Z"
   },
+  "62c33a81-770e-4cc7-8b91-73c5bf0c4214": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 11018.0,
+   "net": 9365.3,
+   "agency": "Electric Symphony Media (ESM)",
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "4645649",
+   "invoice_no": "4645649-1",
+   "flight": [
+    "12/07/26",
+    "12/13/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Blake Miquez/Invoices",
+   "name": "Blake Miguez 4645649-1",
+   "uploaded": "2026-12-16T08:42:39-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "62cb59df-29a1-47c4-b2f4-a5864f8c90ec": {
    "kind": "request",
    "layout": "nab",
@@ -79542,6 +79656,30 @@
    "name_kind": "order",
    "read_at": "2026-10-24T02:30:02Z"
   },
+  "74175f64-35c8-4766-bdbf-46c9bf51d744": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 32365.0,
+   "net": 27510.25,
+   "agency": "Electric Symphony Media (ESM)",
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "4637743",
+   "invoice_no": "4637743-1",
+   "flight": [
+    "11/30/26",
+    "12/06/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Blake Miquez/Invoices",
+   "name": "Blake Miguez 4637743-1",
+   "uploaded": "2026-12-16T08:42:39-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "741a34d2-4524-4a7c-8a80-d4f732bb5923": {
    "kind": "order",
    "layout": "contract",
@@ -82739,6 +82877,27 @@
    "uploaded": "2026-06-01T11:04:29-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T08:49:45Z"
+  },
+  "78de8159-f51f-4166-bb27-03756bf0c5d9": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1240.0,
+   "net": 1054.0,
+   "agency": null,
+   "advertiser": "NRCC/Michael Firment for",
+   "order_no": "38932359",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "nrcc_michael_firment_for_congress_invoice_5524693111_1300601009",
+   "uploaded": "2026-12-15T23:23:30-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:26:08Z"
   },
   "78ea28fd-b76c-4d6a-9190-4d96969166f0": {
    "kind": "other",
@@ -90395,6 +90554,30 @@
    "name_kind": "order",
    "read_at": "2026-10-20T20:38:39Z"
   },
+  "82a8942f-dec7-4eac-abd2-45b24c592b8b": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 49466.0,
+   "net": 42046.1,
+   "agency": "Electric Symphony Media (ESM)",
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "4647265",
+   "invoice_no": "4647265-1",
+   "flight": [
+    "12/07/26",
+    "12/13/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Blake Miquez/Invoices",
+   "name": "Blake Miguez 4647265-1",
+   "uploaded": "2026-12-16T08:42:39-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "82ab6cc1-73da-4f58-93a0-b1942bce1305": {
    "kind": "request",
    "layout": "nab",
@@ -91990,6 +92173,30 @@
    "uploaded": "2026-08-11T19:34:05-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T15:27:27Z"
+  },
+  "8495967c-354d-45f4-a955-19844c6990da": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 9936.0,
+   "net": 8445.6,
+   "agency": null,
+   "advertiser": "Stormy Gage-Watts Campaign",
+   "order_no": "4632320",
+   "invoice_no": "4632320-2",
+   "flight": [
+    "11/23/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KSLA",
+   "path": "Political Files/2026/Local/Shreveport Mayor/Stormy Gage-Watts for Shreveport Mayor",
+   "name": "KSLA Stormy for Shreveport 11.23-12.11 Dec'26 Invoice #4632320-2",
+   "uploaded": "2026-12-16T12:00:52-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
   },
   "84984cd7-c991-4566-9b07-9367b07ce4cb": {
    "kind": "order",
@@ -121096,6 +121303,27 @@
    "name_kind": "request",
    "read_at": "2026-10-26T21:50:43Z"
   },
+  "ae5b469c-3099-4433-861b-097e5f30182c": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 8390.0,
+   "net": 7131.5,
+   "agency": null,
+   "advertiser": "AB PAC",
+   "order_no": "38936485",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "ab_pac_invoice_5524693139_1300601511",
+   "uploaded": "2026-12-15T23:23:32-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:26:08Z"
+  },
   "ae679b72-59fe-4776-8bab-0f0499226b53": {
    "kind": "order",
    "layout": "contract",
@@ -129737,6 +129965,27 @@
    "uploaded": "2026-07-08T15:43:17-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T03:40:20Z"
+  },
+  "babee3e6-b3d5-41c5-8b09-bc54530215fa": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 8390.0,
+   "net": 7131.5,
+   "agency": null,
+   "advertiser": "AB PAC",
+   "order_no": "38936485",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Non-Candidate Issue Ads",
+   "name": "ab_pac_invoice_5524693139_1300601511",
+   "uploaded": "2026-12-15T17:52:58-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:26:08Z"
   },
   "bac11b3e-9e77-449f-8116-66c5aafc6b6e": {
    "kind": "invoice",
@@ -142477,6 +142726,27 @@
    "uploaded": "2026-01-30T14:32:49-05:00",
    "name_kind": "order",
    "read_at": "2026-10-24T02:12:15Z"
+  },
+  "cc12606b-4698-4e56-bb01-71fce7e2e8d4": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1112.0,
+   "net": 945.2,
+   "agency": null,
+   "advertiser": "NRCC/Michael Firment for",
+   "order_no": "38932358",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WFMF",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "nrcc_michael_firment_for_congress_invoice_5524693116_1300601413",
+   "uploaded": "2026-12-15T23:23:24-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:26:08Z"
   },
   "cc12afc0-e70c-4c4d-8c1d-352e161c5d9d": {
    "kind": "order",
@@ -161144,6 +161414,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-28T17:24:41Z"
   },
+  "e68aaa7e-67d6-4a7e-a0e0-aa2108404561": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 3008.0,
+   "net": 2556.8,
+   "agency": null,
+   "advertiser": "The Committee To Elect Kharmen Taylor for Judge",
+   "order_no": "4637762",
+   "invoice_no": "4637762-2",
+   "flight": [
+    "11/26/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KSLA",
+   "path": "Political Files/2026/Local/Shreveport City Court Judge Division D/Kharmen Davis-Taylor",
+   "name": "KSLA Kharmen Davis-Taylor for SHV City Court Judge Dec'26 Invoice #4637762-2",
+   "uploaded": "2026-12-16T11:55:38-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "e69630b2-f0b4-4395-b3b6-a937f4f31ebe": {
    "kind": "invoice",
    "layout": "invoice",
@@ -168870,6 +169164,30 @@
    "name_kind": "aired",
    "read_at": "2026-10-29T00:22:21Z"
   },
+  "f2dfa4f6-2a44-4263-8bd0-441e56a6559c": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 8873.8,
+   "net": 7542.73,
+   "agency": "Admire Media, LLC",
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": "4655555",
+   "invoice_no": "4655555-1",
+   "flight": [
+    "12/07/26",
+    "12/13/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Chauna Banks/Invoices",
+   "name": "Chauna Banks",
+   "uploaded": "2026-12-16T08:43:07-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "f2e0bbe8-5432-426b-9a32-0341e91aa9ff": {
    "kind": "request",
    "layout": "nab",
@@ -173487,6 +173805,30 @@
    "name_kind": "aired",
    "read_at": "2026-10-29T17:08:04Z"
   },
+  "f94a7c55-cd7a-4ad1-8074-2003b2cb7de0": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 16338.0,
+   "net": 13887.3,
+   "agency": "Electric Symphony Media (ESM)",
+   "advertiser": "Blake Miguez for Congress",
+   "order_no": "4645664",
+   "invoice_no": "4645664-1",
+   "flight": [
+    "11/30/26",
+    "12/06/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Federal/US House/Blake Miquez/Invoices",
+   "name": "Blake Miguez 4645664-1",
+   "uploaded": "2026-12-16T08:42:39-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "f94abc05-5d58-4d18-b9e9-321ddce019fc": {
    "kind": "request",
    "layout": "nab",
@@ -176000,6 +176342,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T02:27:03Z"
   },
+  "fdbc9e63-90d0-4fd3-bf4b-f8cfcdf88dd2": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 157700.0,
+   "net": 134045.0,
+   "agency": "Medium Buying LLC",
+   "advertiser": "Club for Growth",
+   "order_no": "4639859",
+   "invoice_no": "4639859-1",
+   "flight": [
+    "11/29/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WAFB",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/Club for Growth Action/Invoices",
+   "name": "Club for Growth 4639859-1",
+   "uploaded": "2026-12-16T08:43:38-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-16T20:25:04Z"
+  },
   "fdc1d2c3-e6a0-49cf-a3ca-960d69f7d26c": {
    "kind": "request",
    "layout": "nab",
@@ -177581,6 +177947,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-16T10:25:14Z",
+ "updated": "2026-12-16T20:26:52Z",
  "blocked": null
 }

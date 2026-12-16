@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "radio",
- "scraped": "2026-12-16T10:22:45Z",
+ "scraped": "2026-12-16T20:24:08Z",
  "years": [
   2026,
   2027
@@ -10479,7 +10479,7 @@
    "facility_id": "59289",
    "root_folder": "1e6fcc3d-ed9a-bf5e-91b2-3f32dd2ae950",
    "profile": "fm-profile/kmdl",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "5e1570fe-fd2e-f295-5509-0b88b8bc70ad",
     "2015": "ed2ac383-e7dd-09ac-4cd6-35186fc24118",
@@ -10764,7 +10764,7 @@
    "facility_id": "60867",
    "root_folder": "5e3f76f3-ebf0-46c9-3174-493d08581d07",
    "profile": "fm-profile/kbon",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "196a7c0d-499e-0a54-5268-f676673fe844",
     "2015": "3c348312-8be1-efa7-84a4-425cf95a06c0",
@@ -10839,7 +10839,7 @@
    "facility_id": "15801",
    "root_folder": "b0bb9061-bd56-e7a3-98ee-095d25cd0682",
    "profile": "am-profile/knek",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2018": "e33ba627-70b5-9954-a6b5-d8e600a7ce3e",
     "2019": "7a9e3275-1a3c-1b8a-ed83-0886bc22bba7",
@@ -10996,7 +10996,7 @@
    "facility_id": "40580",
    "root_folder": "ecd6a63b-011f-5420-8b31-735e83a3b188",
    "profile": "fm-profile/kbze",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "54b179fa-b954-65a6-dfd5-aeb779649aa4",
     "2015": "8a94f2f3-fd7f-52dc-0ac1-2ea438eacc2b",
@@ -11024,7 +11024,7 @@
    "facility_id": "12674",
    "root_folder": "ee006e3e-9b24-964f-b807-d0bea6065bf5",
    "profile": "fm-profile/ktdy",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "5fbdf594-6a34-7034-2589-ffa1693107f1",
     "2015": "00641e98-842e-7d89-1e40-9e308dd96432",
@@ -11291,7 +11291,7 @@
    "facility_id": "47402",
    "root_folder": "14503b97-f8d4-f991-37c0-efc8375f3c24",
    "profile": "fm-profile/wynk-fm",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "69afb846-ded3-3464-aadf-49a6cc871703",
     "2015": "979a71b5-fa23-35d3-ad50-cc79cd695969",
@@ -11316,6 +11316,42 @@
     "Political Files/2026/Non-Candidate Issue Ads": "b68c2770-3863-2bc7-9a27-7cb467b374ad"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "ab_pac_invoice_5524693139_1300601511",
+     "ext": "pdf",
+     "uploaded": "2026-12-15T23:23:32-05:00",
+     "folder_id": "b68c2770-3863-2bc7-9a27-7cb467b374ad",
+     "file_id": "7a39c875-8df8-e73b-388f-975d98053dd6",
+     "file_manager_id": "ae5b469c-3099-4433-861b-097e5f30182c"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "nrcc_michael_firment_for_congress_invoice_5524693111_1300601009",
+     "ext": "pdf",
+     "uploaded": "2026-12-15T23:23:30-05:00",
+     "folder_id": "7d444b69-2d9e-d608-903b-3cec69730ff9",
+     "file_id": "9f6bfa9a-df49-dfc3-1c0a-d9f1620cb871",
+     "file_manager_id": "78de8159-f51f-4166-bb27-03756bf0c5d9"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads",
+     "name": "ab_pac_invoice_5524693139_1300601511",
+     "ext": "pdf",
+     "uploaded": "2026-12-15T17:52:58-05:00",
+     "folder_id": "b68c2770-3863-2bc7-9a27-7cb467b374ad",
+     "file_id": "87232ae5-777a-16f7-3c87-d38796e455bc",
+     "file_manager_id": "babee3e6-b3d5-41c5-8b09-bc54530215fa"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "nrcc_michael_firment_for_congress_invoice_5524693111_1300601009",
+     "ext": "pdf",
+     "uploaded": "2026-12-15T17:52:26-05:00",
+     "folder_id": "7d444b69-2d9e-d608-903b-3cec69730ff9",
+     "file_id": "05b7911c-ff59-b955-a08d-26ff3d8e3cfa",
+     "file_manager_id": "372d4f3a-1bb1-472f-9b46-178cfbd3ac49"
+    },
     {
      "path": "Political Files/2026/Federal/US House",
      "name": "nrcc_michael_firment_for_congress_order_confirmation_1300601009",
@@ -12018,7 +12054,7 @@
    "facility_id": "3422",
    "root_folder": "347f4fbb-08fe-edd2-c560-db492d687aa5",
    "profile": "fm-profile/kzwa",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "1b7370ce-c0ef-9fcf-dc65-69717d1eccb4",
     "2015": "6dc29083-6efd-efa2-365b-913b10db8821",
@@ -12302,7 +12338,7 @@
    "facility_id": "58931",
    "root_folder": "9d092d1f-0b73-92bd-32e4-5f5fbacd7484",
    "profile": "fm-profile/wemx",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2018": "cebd8cbb-fd04-cb0a-2551-c3af18a1e413",
     "2019": "6a09cf47-d5f4-fcaf-e572-dbcbc66087b1",
@@ -12901,7 +12937,7 @@
    "facility_id": "64675",
    "root_folder": "450a2c3e-dfbc-bd60-faf5-7d0a1f67149b",
    "profile": "fm-profile/kqki-fm",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "54919287-f678-6396-3d65-c3da2d0d955d",
     "2015": "26b0b43a-5dfd-77e4-b0fd-7f623b6374a3",
@@ -13135,7 +13171,7 @@
    "facility_id": "1305",
    "root_folder": "6fa5cfa2-ab40-e381-3538-b98d39c742a6",
    "profile": "am-profile/krmd",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "4fee8c9e-bf34-d82c-d632-74a16093889b",
     "2015": "248604ff-473f-425b-7229-629fa64de283",
@@ -13163,7 +13199,7 @@
    "facility_id": "11606",
    "root_folder": "8142b74b-c409-13dc-f779-76f97e6caf31",
    "profile": "am-profile/wxok",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2018": "5d29202a-4fbc-96f5-a0fc-696999dc5d4f",
     "2019": "59326ab7-45e3-0c7c-d9da-d56d0333bd02",
@@ -13699,7 +13735,7 @@
    "facility_id": "52434",
    "root_folder": "8afd8730-3401-83dd-991a-ce99b40a7af4",
    "profile": "fm-profile/wkbu",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2017": "3a78327f-4f94-3ce9-fc58-d582bd8f2219",
     "2018": "59d233af-5873-a280-63d8-eb1cf7f39499",
@@ -13829,7 +13865,7 @@
    "facility_id": "41054",
    "root_folder": "ad29251b-2867-d10e-29d3-94256bcee35a",
    "profile": "am-profile/kfxz",
-   "scraped_at": "2026-12-15T16:59:13Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "a3533337-4ff7-d863-260a-a3ecf945e2b9",
     "2015": "84ec7675-db87-99bc-da8c-9d0114ca0692",
@@ -22593,7 +22629,7 @@
    "facility_id": "70279",
    "root_folder": "3583756e-aced-60f5-2cef-98a383804317",
    "profile": "fm-profile/wguo",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "107ccc61-fd5a-1c2d-7159-ce9ee91db11c",
     "2015": "2f01f111-b48f-8da0-ece4-c781dda246bb",
@@ -22621,7 +22657,7 @@
    "facility_id": "52882",
    "root_folder": "a0c3703b-79a6-c9f6-dba4-e9994bd871df",
    "profile": "fm-profile/wnxx",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2018": "a8f8e3b2-8030-4aae-47e2-1400d666c153",
     "2019": "7f108edf-81a9-9e00-51d8-e9ee9e34da0f",
@@ -22741,7 +22777,7 @@
    "facility_id": "13802",
    "root_folder": "8373877d-d9e8-d1f0-86e5-b344a1e086f1",
    "profile": "fm-profile/klkl",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "09998b37-9b06-d91c-9e2e-7d50a4a7164a",
     "2015": "dd00a430-edbe-bf2f-2e6e-870471777b11",
@@ -22963,7 +22999,7 @@
    "facility_id": "35249",
    "root_folder": "f99fa547-c102-0ff6-bbe1-b45c7d71d202",
    "profile": "am-profile/kmlb",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "1a75ff96-538a-3997-433d-c1eee7be129a",
     "2015": "598f5578-7349-4fc7-ac79-eb1b129eb1b5",
@@ -23331,7 +23367,7 @@
    "facility_id": "52510",
    "root_folder": "a3f3379c-473e-3c07-c488-f2eda0ea72ac",
    "profile": "fm-profile/kzrz",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "ac5e12f8-2bda-60ac-e45a-f5dc719656bd",
     "2015": "6189fa89-9d60-2fdc-3e50-cf228ae3a0a4",
@@ -23357,7 +23393,7 @@
    "facility_id": "56559",
    "root_folder": "4735ac1d-78f7-bad3-05db-17790a77f4fc",
    "profile": "am-profile/kgla",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "7de1498d-347d-e0e3-9686-114e1b1281a0",
     "2015": "a0746d6e-e47a-9c8d-4011-ed6d002df20b",
@@ -23385,7 +23421,7 @@
    "facility_id": "4053",
    "root_folder": "9bb7ee2f-fa01-32d9-422d-fa8760975387",
    "profile": "fm-profile/wfmf",
-   "scraped_at": "2026-12-15T08:48:02Z",
+   "scraped_at": "2026-12-16T20:21:46Z",
    "year_folders": {
     "2014": "5c0c61cb-a965-ac35-bb66-ea6226b43b3c",
     "2015": "682c9a3f-c8f3-d563-146d-fc0a0a6da82a",
@@ -23409,6 +23445,24 @@
     "Political Files/2026/Non-Candidate Issue Ads": "4a6fa626-16bf-24e2-638f-0e434be3af65"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "nrcc_michael_firment_for_congress_invoice_5524693116_1300601413",
+     "ext": "pdf",
+     "uploaded": "2026-12-15T23:23:24-05:00",
+     "folder_id": "de0e8477-5fd2-b9c9-1168-553b9bd4ed2f",
+     "file_id": "f575c519-b737-a6d3-b86f-bc7d8082ae96",
+     "file_manager_id": "cc12606b-4698-4e56-bb01-71fce7e2e8d4"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House",
+     "name": "nrcc_michael_firment_for_congress_invoice_5524693116_1300601413",
+     "ext": "pdf",
+     "uploaded": "2026-12-15T17:52:24-05:00",
+     "folder_id": "de0e8477-5fd2-b9c9-1168-553b9bd4ed2f",
+     "file_id": "d4508d46-e272-0e31-0d7a-426dc9e3bc14",
+     "file_manager_id": "3e8aad2d-7837-48b8-8bb3-92cbc75e08d5"
+    },
     {
      "path": "Political Files/2026/Federal/US House",
      "name": "nrcc_michael_firment_for_congress_order_confirmation_1300601413",
@@ -25281,33 +25335,33 @@
  "attempted": {
   "KAJN": "2026-12-16T05:05:30Z",
   "KAOK": "2026-12-16T05:05:30Z",
-  "KBON": "2026-12-15T16:59:13Z",
+  "KBON": "2026-12-16T20:21:46Z",
   "KBTT": "2026-12-16T10:20:16Z",
-  "KBZE": "2026-12-15T16:59:13Z",
+  "KBZE": "2026-12-16T20:21:46Z",
   "KDKS": "2026-12-16T05:05:30Z",
   "KEEL": "2026-12-16T10:20:16Z",
   "KEUN": "2026-12-15T16:59:13Z",
-  "KFXZ": "2026-12-15T16:59:13Z",
-  "KGLA": "2026-12-15T08:48:02Z",
+  "KFXZ": "2026-12-16T20:21:46Z",
+  "KGLA": "2026-12-16T20:21:46Z",
   "KHLA": "2026-12-15T16:59:13Z",
   "KJAE": "2026-12-16T05:05:30Z",
   "KJLO": "2026-12-16T05:05:30Z",
   "KJMG": "2026-12-16T10:20:16Z",
   "KKND": "2026-12-15T16:59:13Z",
   "KLIL": "2026-12-16T05:05:30Z",
-  "KLKL": "2026-12-15T08:48:02Z",
+  "KLKL": "2026-12-16T20:21:46Z",
   "KLWB": "2026-12-16T05:05:30Z",
-  "KMDL": "2026-12-15T16:59:13Z",
+  "KMDL": "2026-12-16T20:21:46Z",
   "KMEZ": "2026-12-16T05:05:30Z",
   "KMJJ": "2026-12-16T10:20:16Z",
-  "KMLB": "2026-12-15T08:48:02Z",
+  "KMLB": "2026-12-16T20:21:46Z",
   "KMXH": "2026-12-16T05:05:30Z",
-  "KNEK": "2026-12-15T16:59:13Z",
+  "KNEK": "2026-12-16T20:21:46Z",
   "KOKA": "2026-12-16T10:20:16Z",
   "KPEL": "2026-12-16T10:20:16Z",
-  "KQKI": "2026-12-15T16:59:13Z",
+  "KQKI": "2026-12-16T20:21:46Z",
   "KQXL": "2026-12-16T05:05:30Z",
-  "KRMD": "2026-12-15T16:59:13Z",
+  "KRMD": "2026-12-16T20:21:46Z",
   "KROF": "2026-12-15T16:59:13Z",
   "KRRQ": "2026-12-16T05:05:30Z",
   "KRVE": "2026-12-16T10:20:16Z",
@@ -25316,35 +25370,35 @@
   "KSMB": "2026-12-15T16:59:13Z",
   "KSYB": "2026-12-16T10:20:16Z",
   "KSYL": "2026-12-16T05:05:30Z",
-  "KTDY": "2026-12-15T16:59:13Z",
+  "KTDY": "2026-12-16T20:21:46Z",
   "KVKI": "2026-12-16T05:05:30Z",
   "KVPI": "2026-12-16T05:05:30Z",
   "KXKS": "2026-12-16T05:05:30Z",
   "KYKZ": "2026-12-16T10:20:16Z",
   "KZMZ": "2026-12-15T16:59:13Z",
-  "KZRZ": "2026-12-15T08:48:02Z",
-  "KZWA": "2026-12-15T16:59:13Z",
+  "KZRZ": "2026-12-16T20:21:46Z",
+  "KZWA": "2026-12-16T20:21:46Z",
   "WBOK": "2026-12-16T05:05:30Z",
   "WBRP": "2026-12-16T10:20:16Z",
   "WDGL": "2026-12-16T10:20:16Z",
-  "WEMX": "2026-12-15T16:59:13Z",
+  "WEMX": "2026-12-16T20:21:46Z",
   "WEZB": "2026-12-16T10:20:16Z",
-  "WFMF": "2026-12-15T08:48:02Z",
+  "WFMF": "2026-12-16T20:21:46Z",
   "WGSO": "2026-12-16T10:20:16Z",
-  "WGUO": "2026-12-15T08:48:02Z",
+  "WGUO": "2026-12-16T20:21:46Z",
   "WJBO": "2026-12-16T10:20:16Z",
-  "WKBU": "2026-12-15T16:59:13Z",
+  "WKBU": "2026-12-16T20:21:46Z",
   "WLMG": "2026-12-16T05:05:30Z",
   "WNOE": "2026-12-16T05:05:30Z",
-  "WNXX": "2026-12-15T08:48:02Z",
+  "WNXX": "2026-12-16T20:21:46Z",
   "WQUE": "2026-12-16T10:20:16Z",
   "WRNO": "2026-12-16T10:20:16Z",
   "WRQQ": "2026-12-15T16:59:13Z",
   "WTGE": "2026-12-16T10:20:16Z",
   "WTIX": "2026-12-16T05:05:30Z",
   "WWL": "2026-12-16T10:20:16Z",
-  "WXOK": "2026-12-15T16:59:13Z",
+  "WXOK": "2026-12-16T20:21:46Z",
   "WYLD": "2026-12-16T10:20:16Z",
-  "WYNK": "2026-12-15T16:59:13Z"
+  "WYNK": "2026-12-16T20:21:46Z"
  }
 }
