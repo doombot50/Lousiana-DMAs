@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-15",
- "data_through": "2026-12-10",
+ "generated": "2026-12-16",
+ "data_through": "2026-12-14",
  "cycle_from": 2023,
- "documents_read": 8132,
+ "documents_read": 8139,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -63,11 +63,11 @@
     }
    },
    "paid": {
-    "total": 16424446,
+    "total": 16667381,
     "media": 7107645,
-    "rows": 1202,
+    "rows": 1208,
     "media_cycle": 5125141,
-    "cycle": 10883942,
+    "cycle": 11126877,
     "years": {
      "2017": 64480,
      "2018": 251392,
@@ -78,7 +78,7 @@
      "2023": 9411336,
      "2024": 91239,
      "2025": 279774,
-     "2026": 1101593
+     "2026": 1344527
     },
     "committees": 46,
     "top": [
@@ -97,18 +97,18 @@
       "cycle": 1839017
      },
      {
+      "f": "3731",
+      "n": "Stephanie Hilferty",
+      "p": "REP",
+      "usd": 642622,
+      "cycle": 642622
+     },
+     {
       "f": "5524",
       "n": "Americans For Prosperity",
       "p": "OTH",
       "usd": 586853,
       "cycle": 523836
-     },
-     {
-      "f": "3731",
-      "n": "Stephanie Hilferty",
-      "p": "REP",
-      "usd": 399687,
-      "cycle": 399687
      },
      {
       "f": "5090",
@@ -696,11 +696,11 @@
     }
    },
    "paid": {
-    "total": 2627451,
+    "total": 2634118,
     "media": 2342668,
-    "rows": 120,
+    "rows": 121,
     "media_cycle": 1587830,
-    "cycle": 1778655,
+    "cycle": 1785322,
     "years": {
      "2018": 27484,
      "2019": 415851,
@@ -710,9 +710,9 @@
      "2023": 863495,
      "2024": 208052,
      "2025": 177053,
-     "2026": 530056
+     "2026": 536723
     },
-    "committees": 36,
+    "committees": 37,
     "top": [
      {
       "f": "8205",
@@ -2796,11 +2796,11 @@
     }
    },
    "paid": {
-    "total": 726266,
+    "total": 728266,
     "media": 168290,
-    "rows": 134,
+    "rows": 135,
     "media_cycle": 123727,
-    "cycle": 308977,
+    "cycle": 310977,
     "years": {
      "2013": 101098,
      "2014": 32964,
@@ -2810,7 +2810,7 @@
      "2022": 23698,
      "2023": 53000,
      "2025": 44050,
-     "2026": 211927
+     "2026": 213927
     },
     "committees": 27,
     "top": [
@@ -2839,8 +2839,8 @@
       "f": "2081",
       "n": "Anh Joseph Cao",
       "p": "OTH",
-      "usd": 23851,
-      "cycle": 23851
+      "usd": 25851,
+      "cycle": 25851
      },
      {
       "f": "1388",
@@ -5999,16 +5999,16 @@
     }
    },
    "paid": {
-    "total": 97722,
-    "media": 0,
-    "rows": 10,
-    "media_cycle": 0,
-    "cycle": 97722,
+    "total": 111236,
+    "media": 3004,
+    "rows": 16,
+    "media_cycle": 3004,
+    "cycle": 111236,
     "years": {
      "2025": 6235,
-     "2026": 91487
+     "2026": 105001
     },
-    "committees": 1,
+    "committees": 2,
     "top": [
      {
       "f": "5573",
@@ -6016,6 +6016,13 @@
       "p": "REP",
       "usd": 97722,
       "cycle": 97722
+     },
+     {
+      "f": "8208",
+      "n": "Cedric Glover (OP)",
+      "p": "OTH",
+      "usd": 13515,
+      "cycle": 13515
      }
     ],
     "spellings": [
@@ -34328,12 +34335,12 @@
    {
     "k": "CARVINCONSULT",
     "n": "Carvin Consulting",
-    "usd": 23851,
-    "cycle": 23851,
+    "usd": 25851,
+    "cycle": 25851,
     "media": 5000,
     "fcc": true,
     "y": {
-     "2026": 23851
+     "2026": 25851
     }
    },
    {
@@ -40587,6 +40594,17 @@
     }
    },
    {
+    "k": "AXMEDIA",
+    "n": "AxMedia",
+    "usd": 6667,
+    "cycle": 6667,
+    "media": 0,
+    "fcc": true,
+    "y": {
+     "2026": 6667
+    }
+   },
+   {
     "k": "FIREONBAYOUPOL",
     "n": "Fire on the Bayou / POL",
     "usd": 2500,
@@ -45155,12 +45173,12 @@
    {
     "k": "PEOPLEWHOTHINKDELCIELOMEDIA",
     "n": "People Who Think / Del Cielo Media",
-    "usd": 399687,
-    "cycle": 399687,
+    "usd": 642622,
+    "cycle": 642622,
     "media": 0,
     "fcc": true,
     "y": {
-     "2026": 399687
+     "2026": 642622
     }
    },
    {
@@ -64788,6 +64806,19 @@
     }
    }
   ],
+  "8208": [
+   {
+    "k": "WILLIAMSCREATIVE",
+    "n": "Williams Creative Group",
+    "usd": 13515,
+    "cycle": 13515,
+    "media": 3004,
+    "fcc": true,
+    "y": {
+     "2026": 13515
+    }
+   }
+  ],
   "822": [
    {
     "k": "JONESCOMMUNICATIONS",
@@ -74171,6 +74202,10 @@
   ],
   "8205": [
    "Keep Louisiana Affordable",
+   "OTH"
+  ],
+  "8208": [
+   "Cedric Glover (OP)",
    "OTH"
   ],
   "822": [
