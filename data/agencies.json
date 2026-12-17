@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-16",
+ "generated": "2026-12-17",
  "data_through": "2026-12-14",
  "cycle_from": 2023,
- "documents_read": 8170,
+ "documents_read": 8179,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -370,7 +370,7 @@
    "name": "Magnolia Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 59,
+    "docs": 61,
     "priced": 18,
     "usd": 298935,
     "stations": [
@@ -401,7 +401,7 @@
      "William H. Burris / R / Superior Court / LA"
     ],
     "first": "2026-03-24",
-    "last": "2026-12-03",
+    "last": "2026-12-16",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -833,7 +833,7 @@
    "name": "Media Ad Ventures",
    "found_by": "political file",
    "fcc": {
-    "docs": 246,
+    "docs": 247,
     "priced": 152,
     "usd": 1673999,
     "stations": [
@@ -884,7 +884,7 @@
      "Steve Scalise/Congress/LA/Rep"
     ],
     "first": "2026-03-09",
-    "last": "2026-11-20",
+    "last": "2026-12-16",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -1424,11 +1424,12 @@
    "name": "Canal Partners Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 115,
+    "docs": 116,
     "priced": 58,
     "usd": 751894,
     "stations": [
      "002460",
+     "008048",
      "KADN",
      "KATC",
      "KLFY",
@@ -1453,10 +1454,11 @@
      "Hillar Moore Campaign",
      "Hillar Moore for East Baton Rouge DA",
      "Jamle Davis for US Senate",
-     "JUSTICE PAC"
+     "JUSTICE PAC",
+     "Ready for the Fight"
     ],
     "first": "2026-10-02",
-    "last": "2026-11-12",
+    "last": "2026-12-16",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -1973,11 +1975,12 @@
    "name": "MHB Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 23,
+    "docs": 24,
     "priced": 8,
     "usd": 470080,
     "stations": [
      "002460",
+     "008048",
      "WAFB",
      "WBRZ",
      "WGMB",
@@ -1987,7 +1990,7 @@
      "Conservatives for American Excellence INC"
     ],
     "first": "2026-10-16",
-    "last": "2026-11-06",
+    "last": "2026-12-16",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -7145,10 +7148,11 @@
    "name": "JB Communications",
    "found_by": "political file",
    "fcc": {
-    "docs": 15,
+    "docs": 18,
     "priced": 13,
     "usd": 55442,
     "stations": [
+     "008048",
      "WDSU",
      "WVUE",
      "WWL-TV"
@@ -7159,7 +7163,7 @@
      "Mary/R/22nd JDC Div"
     ],
     "first": "2026-10-14",
-    "last": "2026-11-10",
+    "last": "2026-12-16",
     "away": {
      "docs": 0,
      "usd": 0,

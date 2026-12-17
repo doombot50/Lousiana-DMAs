@@ -19704,6 +19704,27 @@
    "name_kind": "aired",
    "read_at": "2026-10-29T00:22:21Z"
   },
+  "1c4397d4-d600-42b8-99e0-cef402fa7244": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "JB COMMUNICATIONS, LLC",
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/State/New Orleans/District Court Judge/Cameron Mary",
+   "name": "1340522_NAB_20261216115451",
+   "uploaded": "2026-12-16T12:02:09-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
+  },
   "1c48bd25-a0f2-4c69-b215-94ed204edd3f": {
    "kind": "order",
    "layout": "order",
@@ -45682,6 +45703,27 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T17:09:16Z"
   },
+  "434af3d5-c90e-4961-bcae-07db053861eb": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "JB COMMUNICATIONS, LLC",
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/State/New Orleans/District Court Judge/Cameron Mary",
+   "name": "1330365_NAB_20261216115451",
+   "uploaded": "2026-12-16T12:02:00-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
+  },
   "434d9b20-c15b-447d-ac40-6bca2666d017": {
    "kind": "request",
    "layout": "nab",
@@ -49056,6 +49098,27 @@
    "uploaded": "2026-12-08T09:32:17-05:00",
    "name_kind": "other",
    "read_at": "2026-12-09T02:54:47Z"
+  },
+  "480bfe7c-a603-432a-beca-9ce381554d11": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Media Ad Ventures, Inc",
+   "advertiser": "Scalise for Congress",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/Federal/US House/New Orleans/US House of Representatives/Steve Scalise",
+   "name": "1314092_NAB_20261216114801273",
+   "uploaded": "2026-12-16T12:02:01-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
   },
   "480d609a-f5df-41d1-9061-3d5a9af0042b": {
    "kind": "request",
@@ -57322,6 +57385,27 @@
    "uploaded": "2026-06-03T14:25:02-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T08:21:30Z"
+  },
+  "53a90edf-6d51-441a-8932-92a5be234051": {
+   "kind": "order",
+   "layout": "other",
+   "gross": 16513.0,
+   "net": null,
+   "agency": null,
+   "advertiser": null,
+   "order_no": "1196250",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/New Orleans/Conservatives for a Better Tomorrow",
+   "name": "1196250_Invoice_20261216010631909",
+   "uploaded": "2026-12-16T14:01:33-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-17T03:29:06Z"
   },
   "53c7784c-3d47-4e76-91fc-4faa1f6c3eb5": {
    "kind": "request",
@@ -66326,6 +66410,27 @@
    "uploaded": "2026-03-02T13:25:51-05:00",
    "name_kind": "other",
    "read_at": "2026-10-26T17:56:42Z"
+  },
+  "611e3877-4675-464d-83e8-3242f1a96751": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Canal Partners Media",
+   "advertiser": "Ready for the Fight",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/New Orleans/CPMReady for the Fight",
+   "name": "1343190_NAB_20261216121900073",
+   "uploaded": "2026-12-16T13:01:22-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
   },
   "6121884f-6414-4f1f-b045-4340fe696c8f": {
    "kind": "request",
@@ -92264,6 +92369,17 @@
    "name_kind": "order",
    "read_at": "2026-10-21T01:53:10Z"
   },
+  "84a0429e-5416-41d7-a9d5-312b788e2c79": {
+   "status": "failed",
+   "error": "https://publicfiles.fcc.gov/api/manager/download/8a647bca-1b8e-d58b-aa1e-c0d810b74c37/84a0429e-5416-41d7-a9d5-312b788e2c79.pdf: HTTP Error 400: Bad Request",
+   "media": "cable",
+   "call": "005142",
+   "path": "Political Files/2026/Federal/US House/New Orleans/US House of Representatives/Rick Edmonds",
+   "name": "1128445_NAB_20260519092039",
+   "uploaded": "2026-05-19T11:04:34-04:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
+  },
   "84a14b0a-ac87-46b9-9021-cb5954cb470a": {
    "kind": "invoice",
    "layout": "invoice",
@@ -98318,6 +98434,27 @@
    "uploaded": "2026-10-05T17:49:59-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-26T15:59:01Z"
+  },
+  "8ce60e13-dd7e-41cd-8cf8-3ec997c1a2d6": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "JB COMMUNICATIONS, LLC",
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/State/New Orleans/District Court Judge/Cameron Mary",
+   "name": "1330419_NAB_20261216115451",
+   "uploaded": "2026-12-16T12:02:09-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
   },
   "8cf9b959-4c71-4979-b6b8-a5effe3c8f98": {
    "kind": "invoice",
@@ -126619,6 +126756,27 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "b606ed2c-a2e7-4827-b49b-a743cc8009a6": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Magnolia Media",
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/State/New Orleans/District Court Judge/ Michele Echols",
+   "name": "1329371_NAB_20261216115735",
+   "uploaded": "2026-12-16T12:02:32-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
+  },
   "b60aec6e-5b38-48b9-92f1-d9404b2bfb2f": {
    "kind": "request",
    "layout": "nab",
@@ -129899,6 +130057,17 @@
    "uploaded": "2026-10-21T14:42:49-04:00",
    "name_kind": "request",
    "read_at": "2026-10-26T21:50:43Z"
+  },
+  "ba9e6b31-23eb-4669-93f9-b7ceb05cacb6": {
+   "status": "failed",
+   "error": "https://publicfiles.fcc.gov/api/manager/download/e9856c06-b7b7-a0a1-fff8-f963dffc09d9/ba9e6b31-23eb-4669-93f9-b7ceb05cacb6.pdf: HTTP Error 400: Bad Request",
+   "media": "cable",
+   "call": "005142",
+   "path": "Political Files/2026/Federal/US Senate/New Orleans/US Senate/Julia Letlow",
+   "name": "1171451_NAB_20260609082709837",
+   "uploaded": "2026-06-09T10:01:42-04:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
   },
   "baa2ef82-ba6f-4066-957f-d022ab614f78": {
    "kind": "invoice",
@@ -153360,6 +153529,27 @@
    "name_kind": "other",
    "read_at": "2026-10-26T02:36:10Z"
   },
+  "da2f082e-a7d3-447a-bd5f-284c00c0e2f9": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "MHB Media",
+   "advertiser": "Conservatives for American Excellence INC",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/New Orleans/Conservatives For American Excellence",
+   "name": "1336192_NAB_20261216115246475",
+   "uploaded": "2026-12-16T12:02:06-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
+  },
   "da345245-67af-468a-b5ae-3af4e8ad09ad": {
    "kind": "order",
    "layout": "contract",
@@ -170280,6 +170470,27 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "f44d7e63-e86a-4b47-9780-f3a3acd6cd17": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "Magnolia Media",
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "008048",
+   "path": "Political Files/2026/State/New Orleans/District Court Judge/ Michele Echols",
+   "name": "1329374_NAB_20261216115735",
+   "uploaded": "2026-12-16T12:02:22-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T03:29:06Z"
+  },
   "f4500270-0c0d-4455-9727-78d05e806c88": {
    "kind": "order",
    "layout": "other",
@@ -177947,6 +178158,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-16T20:26:52Z",
+ "updated": "2026-12-17T03:29:06Z",
  "blocked": null
 }
