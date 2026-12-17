@@ -33310,6 +33310,27 @@
    "name_kind": "invoice",
    "read_at": "2026-11-12T04:04:54Z"
   },
+  "3067dce4-0842-4ebd-a83a-1324ba5847b1": {
+   "kind": "request",
+   "layout": "nab",
+   "gross": null,
+   "net": null,
+   "agency": "BrabenderCox",
+   "advertiser": "Julia Letlow for Louisiana",
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "cable",
+   "call": "005142",
+   "path": "Political Files/2026/Federal/US Senate/Lafayette LA/US Senate/Julia Letlow",
+   "name": "1325903_NAB_20261216121651578",
+   "uploaded": "2026-12-16T13:01:32-05:00",
+   "name_kind": "other",
+   "read_at": "2026-12-17T17:24:18Z"
+  },
   "3079caaa-d4e6-4b0b-a2a3-38436f68e17d": {
    "kind": "request",
    "layout": "nab",
@@ -178158,6 +178179,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-17T03:29:06Z",
+ "updated": "2026-12-17T17:24:18Z",
  "blocked": null
 }
