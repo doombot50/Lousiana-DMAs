@@ -2022,6 +2022,34 @@
    }
   },
   {
+   "key": "VCREEK",
+   "name": "Vcreek",
+   "found_by": "filings",
+   "paid": {
+    "total": 690204,
+    "media": 450000,
+    "rows": 4,
+    "media_cycle": 450000,
+    "cycle": 690204,
+    "years": {
+     "2023": 690204
+    },
+    "committees": 1,
+    "top": [
+     {
+      "f": "6022",
+      "n": "Americas PAC",
+      "p": "OTH",
+      "usd": 690204,
+      "cycle": 690204
+     }
+    ],
+    "spellings": [
+     "VCREEK"
+    ]
+   }
+  },
+  {
    "key": "BUISSONCREATIVESTRATEGIES",
    "name": "Buisson Creative Strategies",
    "found_by": "political file",
@@ -2064,11 +2092,11 @@
     }
    },
    "paid": {
-    "total": 10033158,
-    "media": 2378946,
-    "rows": 2856,
-    "media_cycle": 186188,
-    "cycle": 1658503,
+    "total": 10024712,
+    "media": 2366237,
+    "rows": 2860,
+    "media_cycle": 173479,
+    "cycle": 1650058,
     "years": {
      "2000": 22813,
      "2001": 24656,
@@ -2095,7 +2123,7 @@
      "2023": 936326,
      "2024": 391979,
      "2025": 56112,
-     "2026": 274087
+     "2026": 265641
     },
     "committees": 179,
     "top": [
@@ -2135,13 +2163,6 @@
       "cycle": 72621
      },
      {
-      "f": "6646",
-      "n": "Joseph R. McMahon III",
-      "p": "OTH",
-      "usd": 72355,
-      "cycle": 72355
-     },
-     {
       "f": "2781",
       "n": "Dominick Impastato",
       "p": "REP",
@@ -2154,6 +2175,13 @@
       "p": "REP",
       "usd": 87504,
       "cycle": 69562
+     },
+     {
+      "f": "6646",
+      "n": "Joseph R. McMahon III",
+      "p": "OTH",
+      "usd": 63910,
+      "cycle": 63910
      },
      {
       "f": "5599",
@@ -2212,34 +2240,6 @@
      "BUISSON CREATIVE STRATEGIES LLC",
      "BUISSON CREATIVE STRATEGIES, L.L.C.",
      "BUISSON CREATIVE STRATEGIES L.L.C."
-    ]
-   }
-  },
-  {
-   "key": "VCREEK",
-   "name": "Vcreek",
-   "found_by": "filings",
-   "paid": {
-    "total": 690204,
-    "media": 450000,
-    "rows": 4,
-    "media_cycle": 450000,
-    "cycle": 690204,
-    "years": {
-     "2023": 690204
-    },
-    "committees": 1,
-    "top": [
-     {
-      "f": "6022",
-      "n": "Americas PAC",
-      "p": "OTH",
-      "usd": 690204,
-      "cycle": 690204
-     }
-    ],
-    "spellings": [
-     "VCREEK"
     ]
    }
   },
@@ -11430,17 +11430,17 @@
     }
    },
    "paid": {
-    "total": 198119,
+    "total": 198625,
     "media": 0,
-    "rows": 35,
+    "rows": 36,
     "media_cycle": 0,
-    "cycle": 198119,
+    "cycle": 198625,
     "years": {
      "2024": 57559,
      "2025": 4191,
-     "2026": 136369
+     "2026": 136875
     },
-    "committees": 15,
+    "committees": 16,
     "top": [
      {
       "f": "5061",
@@ -11534,18 +11534,18 @@
       "cycle": 691
      },
      {
+      "f": "8031",
+      "n": "Geoffrey Hingle, Jr",
+      "p": "OTH",
+      "usd": 506,
+      "cycle": 506
+     },
+     {
       "f": "6583",
       "n": "Patty Cook",
       "p": "REP",
       "usd": 500,
       "cycle": 500
-     },
-     {
-      "f": "5593",
-      "n": "Lauren Heinen",
-      "p": "REP",
-      "usd": 453,
-      "cycle": 453
      }
     ],
     "spellings": [
@@ -61883,12 +61883,12 @@
    {
     "k": "BUISSONCREATIVESTRATEGIES",
     "n": "Buisson Creative Strategies",
-    "usd": 72355,
-    "cycle": 72355,
-    "media": 14199,
+    "usd": 63910,
+    "cycle": 63910,
+    "media": 1490,
     "fcc": true,
     "y": {
-     "2026": 72355
+     "2026": 63910
     }
    },
    {
