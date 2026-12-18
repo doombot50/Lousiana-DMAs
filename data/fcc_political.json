@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "tv",
- "scraped": "2026-12-17T17:16:07Z",
+ "scraped": "2026-12-18T02:32:35Z",
  "years": [
   2026,
   2027
@@ -39667,7 +39667,7 @@
    "facility_id": "35648",
    "root_folder": "1d2faa8f-dcdf-c3ae-30b6-318a597f63f6",
    "profile": "tv-profile/ktal-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2015": "1290354b-37ed-2506-6327-71a65f3f62d1",
     "2017": "9f8a4ff0-b532-2a09-f783-b7c653fdd2f6",
@@ -39717,9 +39717,11 @@
     "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA": "a0170f11-8f87-8793-3289-e8146e135175",
     "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA/Invoices": "fd86f8ab-7870-bd9c-959b-b19e0170bfe4",
     "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA": "df2cd096-1586-378a-fa3d-3c8e36b54f04",
+    "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA/Invoices": "390cd8c6-35fe-f682-1394-e4c306549376",
     "Political Files/2026/Local/Siavosh Ravari-Shreveport Mayor": "3dd10063-e090-b89f-b204-abf4ac020a46",
     "Political Files/2026/Local/Siavosh Ravari-Shreveport Mayor/Invoices": "a1d9b05a-a4b0-3057-e700-fc421272cc2d",
     "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor": "a2011b65-a969-774c-0faa-4b9f3a1a79b4",
+    "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor/Invoices": "e939ee34-bcb7-e53e-21e7-ca16b722ab23",
     "Political Files/2026/Local/Tammy Phelps-Shreveport Mayor": "fbada0a5-00fa-0f3e-ba6a-26d6c5674d95",
     "Political Files/2026/Local/Tammy Phelps-Shreveport Mayor/Invoices": "49b97ca5-8ece-f567-331a-eccb8f27790d",
     "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA": "5e2a2cef-08f2-50ac-0642-cece408c5c88",
@@ -39758,6 +39760,51 @@
     "Political Files/2026/State/Texans for Greg Abbott-Governor/Invoices": "ce10e076-770f-10bd-876c-6309e7f98925"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/SHV-BOS Hotel Tax Renewal/Invoices",
+     "name": "KTAL SHV-BOS Hotel Tax  Renewal DecemberInvoice5472099-2",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:47:31-05:00",
+     "folder_id": "3a32d518-adab-761c-9f79-fe70d0d2de71",
+     "file_id": "b2d57585-eaa6-5f59-aec9-b40f8c350459",
+     "file_manager_id": "c7fc9231-f78f-4a38-bbed-35193806317e"
+    },
+    {
+     "path": "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA/Invoices",
+     "name": "KTAL Tom Arceneaux DecemberInvoice5470287-2",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:47:07-05:00",
+     "folder_id": "6b66580a-dcbb-6389-7579-8e53a086d011",
+     "file_id": "599cbe24-61e1-93bd-fe61-41bda097bff7",
+     "file_manager_id": "845ef8e8-4392-403a-a355-6368860ace1d"
+    },
+    {
+     "path": "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor/Invoices",
+     "name": "KTAL Stormy Gage Watts DecemberInvoice5477515-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:46:31-05:00",
+     "folder_id": "e939ee34-bcb7-e53e-21e7-ca16b722ab23",
+     "file_id": "cb2af4a9-e4e8-ba05-9597-6730e807c7c1",
+     "file_manager_id": "06d268bf-0b21-4de2-8c30-5f0b942c687b"
+    },
+    {
+     "path": "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA/Invoices",
+     "name": "KTAL Sheva Sims DecemberInvoice5488665-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:46:02-05:00",
+     "folder_id": "390cd8c6-35fe-f682-1394-e4c306549376",
+     "file_id": "6044a246-fdd0-eac6-5d3c-dd987db65570",
+     "file_manager_id": "4cf9f053-b99c-44c0-92a4-d3d739725baa"
+    },
+    {
+     "path": "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA/Invoices",
+     "name": "KTAL Kharmen Davis Taylor DecemberInvoice5474855-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:45:32-05:00",
+     "folder_id": "fd86f8ab-7870-bd9c-959b-b19e0170bfe4",
+     "file_id": "3066fedd-637c-36bd-91b9-6912c6e22763",
+     "file_manager_id": "f6a50fae-7cce-4d58-8f50-78aaa46c8d4e"
+    },
     {
      "path": "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA",
      "name": "KTAL Sheva Sims Order 5488665 REVISION",
@@ -46058,7 +46105,7 @@
    "facility_id": "12525",
    "root_folder": "8e93018b-e543-90b5-cc23-f40ab090b8f1",
    "profile": "tv-profile/kmss-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2017": "011f22e4-c809-e471-a979-09ede48e3665",
     "2018": "45749cb3-e592-3f45-adfa-714a2df86d17",
@@ -46095,7 +46142,9 @@
     "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA": "c37a767a-bd67-9af0-6d1e-e18449912f4e",
     "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA/Invoices": "5af03791-426e-fdc0-607c-9167e101f3c1",
     "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA": "de850429-723b-02b9-d521-81d38b419f5d",
+    "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA/Invoices": "3c7ddc4c-1d9d-ecb5-2414-9a95fd04cd71",
     "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor": "6d4679e5-d946-e4eb-12cd-0afba719c54f",
+    "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor/Invoices": "1d24ca2c-a869-2dd8-6421-3db68f6521b2",
     "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA": "97714b74-9012-7635-c964-2d7a8944c38a",
     "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA/Invoices": "e4e3c4f0-f56d-3fc7-0324-a17e8a9b33ad",
     "Political Files/2026/Non-Candidate Issue Ads": "4db1db94-658c-47ef-b3bf-1c699f08da55",
@@ -46125,6 +46174,42 @@
     "Political Files/2026/State/Texans for Greg Abbott-Governor/Invoices": "824c60b1-2877-430e-a923-84c5db0f37a2"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA/Invoices",
+     "name": "KMSS Tom Arceneaux  DecemberInvoice5470325-2",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:44:19-05:00",
+     "folder_id": "e4e3c4f0-f56d-3fc7-0324-a17e8a9b33ad",
+     "file_id": "e47cf6f3-132a-7b44-0037-0a6d05c20353",
+     "file_manager_id": "7e23d4da-c9a0-4390-b619-e83b32d0df2c"
+    },
+    {
+     "path": "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor/Invoices",
+     "name": "KMSS Stormy Gage Watts DecemberInvoice5477483-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:43:55-05:00",
+     "folder_id": "1d24ca2c-a869-2dd8-6421-3db68f6521b2",
+     "file_id": "b64510c4-c559-c2a5-2fa8-7763fbb834eb",
+     "file_manager_id": "f79069ff-cba1-48fe-9bea-107a95e8e11b"
+    },
+    {
+     "path": "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA/Invoices",
+     "name": "KMSS Sheva Sims DecemberInvoice5488676-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:43:27-05:00",
+     "folder_id": "3c7ddc4c-1d9d-ecb5-2414-9a95fd04cd71",
+     "file_id": "b200b70c-b4e1-247c-33ee-c61983476fc0",
+     "file_manager_id": "f9931e63-cf09-4fd7-8c73-a6971f23f26d"
+    },
+    {
+     "path": "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA/Invoices",
+     "name": "KMSS Kharmen Davis Taylor  DecemberInvoice5474816-1",
+     "ext": "pdf",
+     "uploaded": "2026-12-17T13:42:12-05:00",
+     "folder_id": "5af03791-426e-fdc0-607c-9167e101f3c1",
+     "file_id": "e491f838-9e30-ec3b-1fff-f63e489240fa",
+     "file_manager_id": "1ddfdfda-f1b7-41e8-916e-aa6267949f91"
+    },
     {
      "path": "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA",
      "name": "KMSS Sheva Sims Order 5488676 REVISION",
@@ -50391,7 +50476,7 @@
    "facility_id": "81507",
    "root_folder": "45e8e38c-6f5e-a398-1391-4c30782c1ba2",
    "profile": "tv-profile/kpxj",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2017": "57488a89-2d49-2c54-a64e-735c5e56e738",
     "2018": "b9f0fdd6-d253-b0de-60e7-ed6352b922c8",
@@ -53499,7 +53584,7 @@
    "facility_id": "33471",
    "root_folder": "ba750660-00ba-44ff-3e1d-8bd512e6caf1",
    "profile": "tv-profile/katc",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2017": "65a68f9d-910d-9253-02dd-dbd81014b13b",
     "2018": "37d6049a-0dbc-dfd8-51d8-096a3aaf2e4f",
@@ -56589,7 +56674,7 @@
    "facility_id": "35059",
    "root_folder": "897e717c-c665-e9f9-cc1e-c4bbdb2aa3a1",
    "profile": "tv-profile/klfy-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2017": "1ae3e6af-2c1e-09e8-8025-7f46f61bf27c",
     "2018": "a0c6359b-88c1-6581-88f6-ab34189d913d",
@@ -58840,7 +58925,7 @@
    "facility_id": "33261",
    "root_folder": "50121c5f-0768-c8cc-38e2-f0ff3c3b001f",
    "profile": "tv-profile/kadn-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2014": "1fa666b2-7ce8-334f-6290-190da5d32431",
     "2015": "fc6694ff-c901-7496-9f7d-9fa96893c6a6",
@@ -61219,7 +61304,7 @@
    "facility_id": "48975",
    "root_folder": "c96465a1-4b00-57c1-eaa2-444c27864256",
    "profile": "tv-profile/knoe-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2015": "9d19dfab-85d2-7a49-54f2-7e96bb03f41f",
     "2017": "5207134f-9eab-77dc-9e70-4c30db7bb52b",
@@ -65770,7 +65855,7 @@
    "facility_id": "35692",
    "root_folder": "6ccb985d-b32e-a6d1-6b62-04c24d877f2e",
    "profile": "tv-profile/ktve",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2018": "e3f9498d-ec81-99bb-5714-1348a5213d1e",
     "2019": "1c3d4528-0289-c08a-20ce-74b048259b13",
@@ -66658,7 +66743,7 @@
    "facility_id": "3658",
    "root_folder": "6aeadbe8-7885-28c3-3de9-7fe3217df95c",
    "profile": "tv-profile/kard",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2018": "624ee5c0-d284-8503-08e3-4adddd65668d",
     "2019": "e686e71c-c813-05ac-d41e-7e0222ad3c69",
@@ -67544,7 +67629,7 @@
    "facility_id": "13994",
    "root_folder": "3a7cbc6a-9d9c-fd49-2381-081f274c4aa9",
    "profile": "tv-profile/kplc",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2017": "76c1d6da-c5a7-92b5-ecbe-b16a7d44a376",
     "2018": "cee6cef1-dcea-0704-0aa1-a9239d22df40",
@@ -68899,7 +68984,7 @@
    "facility_id": "35852",
    "root_folder": "b912fb7c-0956-9efc-0d7f-75df566a3877",
    "profile": "tv-profile/kvhp",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2012": "b608a943-41f6-692e-e617-dd1b1bf27975",
     "2013": "ef516e5e-b9e2-4341-26e2-1d4e6c271d00",
@@ -70428,7 +70513,7 @@
    "facility_id": "51598",
    "root_folder": "4c72836f-58bb-6e20-9264-886b97ad6941",
    "profile": "tv-profile/kalb-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2017": "0afb61f3-b48f-5fb4-32c5-8912057349c7",
     "2018": "6eb72ab6-a9d5-542a-0522-ab4b38dbe3d8",
@@ -72407,7 +72492,7 @@
    "facility_id": "52907",
    "root_folder": "05f00a78-2e38-ca9b-9fdb-20f7062a9793",
    "profile": "tv-profile/klax-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2018": "5185c466-8e76-1ef8-2bc3-2e500088489f",
     "2019": "1cc958b0-3405-760b-74b4-761d1bbb8c01",
@@ -73066,7 +73151,7 @@
    "facility_id": "16539",
    "root_folder": "7ea29a0e-4a15-e0d6-30d2-9ff42870feda",
    "profile": "tv-profile/wntz-tv",
-   "scraped_at": "2026-12-17T03:21:01Z",
+   "scraped_at": "2026-12-18T02:30:18Z",
    "year_folders": {
     "2015": "499fa776-206c-b2ee-13a1-c5f507d7430c",
     "2017": "ab224572-9c77-adba-46ef-43d52bc7ab10",
@@ -73558,21 +73643,21 @@
  ],
  "blocked": null,
  "attempted": {
-  "KADN": "2026-12-17T03:21:01Z",
-  "KALB": "2026-12-17T03:21:01Z",
-  "KARD": "2026-12-17T03:21:01Z",
-  "KATC": "2026-12-17T03:21:01Z",
-  "KLAX": "2026-12-17T03:21:01Z",
-  "KLFY": "2026-12-17T03:21:01Z",
-  "KMSS": "2026-12-17T03:21:01Z",
-  "KNOE": "2026-12-17T03:21:01Z",
-  "KPLC": "2026-12-17T03:21:01Z",
-  "KPXJ": "2026-12-17T03:21:01Z",
+  "KADN": "2026-12-18T02:30:18Z",
+  "KALB": "2026-12-18T02:30:18Z",
+  "KARD": "2026-12-18T02:30:18Z",
+  "KATC": "2026-12-18T02:30:18Z",
+  "KLAX": "2026-12-18T02:30:18Z",
+  "KLFY": "2026-12-18T02:30:18Z",
+  "KMSS": "2026-12-18T02:30:18Z",
+  "KNOE": "2026-12-18T02:30:18Z",
+  "KPLC": "2026-12-18T02:30:18Z",
+  "KPXJ": "2026-12-18T02:30:18Z",
   "KSLA": "2026-12-17T17:14:30Z",
-  "KTAL": "2026-12-17T03:21:01Z",
+  "KTAL": "2026-12-18T02:30:18Z",
   "KTBS": "2026-12-17T17:14:30Z",
-  "KTVE": "2026-12-17T03:21:01Z",
-  "KVHP": "2026-12-17T03:21:01Z",
+  "KTVE": "2026-12-18T02:30:18Z",
+  "KVHP": "2026-12-18T02:30:18Z",
   "WAFB": "2026-12-17T17:14:30Z",
   "WBRL-CD": "2026-12-17T17:14:30Z",
   "WBRZ": "2026-12-17T17:14:30Z",
@@ -73581,7 +73666,7 @@
   "WGNO": "2026-12-17T17:14:30Z",
   "WLAE": "2026-12-17T17:14:30Z",
   "WNOL": "2026-12-17T17:14:30Z",
-  "WNTZ": "2026-12-17T03:21:01Z",
+  "WNTZ": "2026-12-18T02:30:18Z",
   "WUPL": "2026-12-17T17:14:30Z",
   "WVLA": "2026-12-17T17:14:30Z",
   "WVUE": "2026-12-17T17:14:30Z",

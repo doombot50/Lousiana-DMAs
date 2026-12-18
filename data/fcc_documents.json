@@ -4200,6 +4200,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "06d268bf-0b21-4de2-8c30-5f0b942c687b": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1150.0,
+   "net": 977.5,
+   "agency": null,
+   "advertiser": "POL/Stormy Gage-Watts/Mayor of Shreveport/LA/Dem",
+   "order_no": "5477515",
+   "invoice_no": "5477515-1",
+   "flight": [
+    "12/06/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KTAL",
+   "path": "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor/Invoices",
+   "name": "KTAL Stormy Gage Watts DecemberInvoice5477515-1",
+   "uploaded": "2026-12-17T13:46:31-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
+  },
   "06d50998-62a1-456e-8afe-63214b98cdc9": {
    "kind": "request",
    "layout": "nab",
@@ -20757,6 +20781,30 @@
    "uploaded": "2026-04-17T10:00:59-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T08:05:54Z"
+  },
+  "1ddfdfda-f1b7-41e8-916e-aa6267949f91": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 150.0,
+   "net": 127.5,
+   "agency": "MCS Ad Agency - Mobile Communications Service",
+   "advertiser": "POL/Kharmen Davis-Taylor/City Court Judge/LA/Dem",
+   "order_no": "5474816",
+   "invoice_no": "5474816-1",
+   "flight": [
+    "12/03/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KMSS",
+   "path": "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA/Invoices",
+   "name": "KMSS Kharmen Davis Taylor  DecemberInvoice5474816-1",
+   "uploaded": "2026-12-17T13:42:12-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
   },
   "1dedb5af-842e-4748-8e01-4b043edabc91": {
    "kind": "order",
@@ -52488,6 +52536,30 @@
    "uploaded": "2026-09-21T15:29:10-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T02:21:20Z"
+  },
+  "4cf9f053-b99c-44c0-92a4-d3d739725baa": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 285.0,
+   "net": 242.25,
+   "agency": null,
+   "advertiser": "POL/Sheva Sims/City Court Judge/LA/Dem Invoice",
+   "order_no": "5488665",
+   "invoice_no": "5488665-1",
+   "flight": [
+    "12/11/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KTAL",
+   "path": "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA/Invoices",
+   "name": "KTAL Sheva Sims DecemberInvoice5488665-1",
+   "uploaded": "2026-12-17T13:46:02-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
   },
   "4d07a6be-fb3a-41e3-9e97-2e2c2358c27b": {
    "kind": "request",
@@ -87658,6 +87730,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "7e23d4da-c9a0-4390-b619-e83b32d0df2c": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1100.0,
+   "net": 935.0,
+   "agency": "Williams Creative Group",
+   "advertiser": "POL/Tom Arceneaux/Mayor of Shreveport/LA/Rep",
+   "order_no": "5470325",
+   "invoice_no": "5470325-2",
+   "flight": [
+    "11/27/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KMSS",
+   "path": "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA/Invoices",
+   "name": "KMSS Tom Arceneaux  DecemberInvoice5470325-2",
+   "uploaded": "2026-12-17T13:44:19-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
+  },
   "7e340001-a4e5-426b-b61a-9d46fbe05b50": {
    "kind": "other",
    "layout": "other",
@@ -92170,6 +92266,30 @@
    "uploaded": "2026-03-02T11:41:12-05:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T19:53:16Z"
+  },
+  "845ef8e8-4392-403a-a355-6368860ace1d": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 6350.0,
+   "net": 5397.5,
+   "agency": "Williams Creative Group",
+   "advertiser": "POL/Tom Arceneaux/Mayor of Shreveport/LA/Rep",
+   "order_no": "5470287",
+   "invoice_no": "5470287-2",
+   "flight": [
+    "11/27/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KTAL",
+   "path": "Political Files/2026/Local/Tom Arceneaux for Mayor-Shreveport LA/Invoices",
+   "name": "KTAL Tom Arceneaux DecemberInvoice5470287-2",
+   "uploaded": "2026-12-17T13:47:07-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
   },
   "8470fe3f-4c9d-46db-a08f-72778d9ec647": {
    "kind": "order",
@@ -139647,6 +139767,30 @@
    "name_kind": "invoice",
    "read_at": "2026-12-04T19:55:50Z"
   },
+  "c7fc9231-f78f-4a38-bbed-35193806317e": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 2860.0,
+   "net": 2431.0,
+   "agency": "Romph & Pou Agency",
+   "advertiser": "POL/SHV-BOS Hotel Tax Renewal Issue",
+   "order_no": "5472099",
+   "invoice_no": "5472099-2",
+   "flight": [
+    "11/27/26",
+    "12/13/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KTAL",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/SHV-BOS Hotel Tax Renewal/Invoices",
+   "name": "KTAL SHV-BOS Hotel Tax  Renewal DecemberInvoice5472099-2",
+   "uploaded": "2026-12-17T13:47:31-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
+  },
   "c801400e-497d-49b9-a00a-69e808a2fd84": {
    "kind": "order",
    "layout": "order",
@@ -171967,6 +172111,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T16:49:42Z"
   },
+  "f6a50fae-7cce-4d58-8f50-78aaa46c8d4e": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 255.0,
+   "net": 216.75,
+   "agency": "MCS Ad Agency - Mobile Communications Service",
+   "advertiser": "POL/Kharmen Davis-Taylor/City Court Judge/LA/Dem",
+   "order_no": "5474855",
+   "invoice_no": "5474855-1",
+   "flight": [
+    "12/04/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KTAL",
+   "path": "Political Files/2026/Local/Kharmen Davis Taylor-Shreveport City Judge-LA/Invoices",
+   "name": "KTAL Kharmen Davis Taylor DecemberInvoice5474855-1",
+   "uploaded": "2026-12-17T13:45:32-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
+  },
   "f6a8bd1e-1b2a-49d9-8e4f-f553ff03b7c3": {
    "kind": "request",
    "layout": "nab",
@@ -172575,6 +172743,30 @@
    "uploaded": "2026-05-22T11:29:11-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T03:40:20Z"
+  },
+  "f79069ff-cba1-48fe-9bea-107a95e8e11b": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 850.0,
+   "net": 722.5,
+   "agency": null,
+   "advertiser": "POL/Stormy Gage-Watts/Mayor of Shreveport/LA/Dem",
+   "order_no": "5477483",
+   "invoice_no": "5477483-1",
+   "flight": [
+    "12/06/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KMSS",
+   "path": "Political Files/2026/Local/Stormy Gage Watts- Shreveport Mayor/Invoices",
+   "name": "KMSS Stormy Gage Watts DecemberInvoice5477483-1",
+   "uploaded": "2026-12-17T13:43:55-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
   },
   "f791f13d-1bc9-4c04-9979-6870be73297f": {
    "kind": "order",
@@ -174207,6 +174399,30 @@
    "uploaded": "2026-12-01T14:45:38-05:00",
    "name_kind": "other",
    "read_at": "2026-12-02T09:12:08Z"
+  },
+  "f9931e63-cf09-4fd7-8c73-a6971f23f26d": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 240.0,
+   "net": 204.0,
+   "agency": null,
+   "advertiser": "POL/Sheva Sims/City Court Judge/LA/Dem Invoice",
+   "order_no": "5488676",
+   "invoice_no": "5488676-1",
+   "flight": [
+    "12/11/26",
+    "12/11/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "KMSS",
+   "path": "Political Files/2026/Local/Sheva Sims - Shreveport City Judge - LA/Invoices",
+   "name": "KMSS Sheva Sims DecemberInvoice5488676-1",
+   "uploaded": "2026-12-17T13:43:27-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-18T02:37:21Z"
   },
   "f99436cb-1e39-4e23-817f-9d3917200729": {
    "kind": "order",
@@ -178179,6 +178395,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-17T17:24:18Z",
+ "updated": "2026-12-18T02:38:39Z",
  "blocked": null
 }
