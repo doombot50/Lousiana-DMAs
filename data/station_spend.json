@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-19",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1516905,
+ "rows_scanned": 1516918,
  "data_through": "2026-12-14",
  "years_covered": [
   2000,
@@ -10,7 +10,7 @@
  "years_missing": [
   2008
  ],
- "total_spend": 122402933.86,
+ "total_spend": 122465383.36,
  "pace": {
   "weeks": [
    -104,
@@ -787,17 +787,17 @@
      1316240.25,
      1320490.25,
      1512696.75,
-     1602235.87,
-     1984168.1,
-     2233030.55,
-     2582608.5,
-     2590219.75,
-     2598333.5,
-     2598333.5,
-     2598333.5,
-     2598333.5,
-     2598333.5,
-     2598333.5
+     1664685.37,
+     2046617.6,
+     2295480.05,
+     2645058.0,
+     2652669.25,
+     2660783.0,
+     2660783.0,
+     2660783.0,
+     2660783.0,
+     2660783.0,
+     2660783.0
     ]
    }
   ],
@@ -806,8 +806,8 @@
  "recent_buyers": {
   "since": "2025-12-15",
   "through": "2026-12-14",
-  "total": 2477091.5,
-  "committees": 38,
+  "total": 2539541.0,
+  "committees": 39,
   "top": [
    {
     "name": "FIRST PRINCIPLES PAC",
@@ -903,9 +903,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Tegna · Nexstar",
    "owner_group": "nexstar",
-   "spend": 15596606.98,
-   "rows": 1303,
-   "committees": 294,
+   "spend": 15621222.98,
+   "rows": 1304,
+   "committees": 295,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -934,7 +934,7 @@
     "2023": 1477098.58,
     "2024": 119047.85,
     "2025": 378989.52,
-    "2026": 466620.94
+    "2026": 491236.94
    },
    "top_committees": [
     {
@@ -1244,9 +1244,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Hearst Television",
    "owner_group": "hearst",
-   "spend": 10368595.7,
-   "rows": 1126,
-   "committees": 284,
+   "spend": 10405545.2,
+   "rows": 1128,
+   "committees": 285,
    "first_year": 2000,
    "last_year": 2026,
    "by_year": {
@@ -1274,7 +1274,7 @@
     "2023": 1652153.79,
     "2024": 144480.25,
     "2025": 313772.47,
-    "2026": 481894.75
+    "2026": 518844.25
    },
    "top_committees": [
     {
@@ -3646,9 +3646,9 @@
    "dma_rank_2024_25": 50,
    "owner": "Tegna · Nexstar",
    "owner_group": "nexstar",
-   "spend": 258567.93,
-   "rows": 209,
-   "committees": 79,
+   "spend": 259451.93,
+   "rows": 210,
+   "committees": 80,
    "first_year": 2003,
    "last_year": 2026,
    "by_year": {
@@ -3670,7 +3670,7 @@
     "2022": 3987.75,
     "2023": 45745.0,
     "2025": 2499.0,
-    "2026": 2563.25
+    "2026": 3447.25
    },
    "top_committees": [
     {
@@ -4117,30 +4117,30 @@
   {
    "name": "New Orleans",
    "rank": 50,
-   "spend": 41293954.68,
+   "spend": 41356404.18,
    "stations": 7,
-   "share": 0.3374
+   "share": 0.3377
   },
   {
    "name": "Baton Rouge",
    "rank": 95,
    "spend": 24981459.29,
    "stations": 5,
-   "share": 0.2041
+   "share": 0.204
   },
   {
    "name": "Lafayette",
    "rank": 124,
    "spend": 18896142.73,
    "stations": 4,
-   "share": 0.1544
+   "share": 0.1543
   },
   {
    "name": "Shreveport",
    "rank": 91,
    "spend": 16241457.74,
    "stations": 5,
-   "share": 0.1327
+   "share": 0.1326
   },
   {
    "name": "Monroe–El Dorado",
@@ -4169,11 +4169,11 @@
    "group": "gray",
    "spend": 58143623.57,
    "stations": 10,
-   "share": 0.475
+   "share": 0.4748
   },
   {
    "group": "nexstar",
-   "spend": 37280692.41,
+   "spend": 37306192.41,
    "stations": 13,
    "share": 0.3046
   },
@@ -4181,13 +4181,13 @@
    "group": "local",
    "spend": 15687466.84,
    "stations": 3,
-   "share": 0.1282
+   "share": 0.1281
   },
   {
    "group": "hearst",
-   "spend": 10368595.7,
+   "spend": 10405545.2,
    "stations": 1,
-   "share": 0.0847
+   "share": 0.085
   },
   {
    "group": "other",
@@ -4378,7 +4378,7 @@
   },
   "ambiguous_bare_call": {
    "KTAL": 868480.93,
-   "WWL-TV": 4470088.41
+   "WWL-TV": 4494704.41
   },
   "combined_buys": {
    "amount": 318379.57,
