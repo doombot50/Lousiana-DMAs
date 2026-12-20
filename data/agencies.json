@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "data_through": "2026-12-14",
  "cycle_from": 2023,
- "documents_read": 8189,
+ "documents_read": 8195,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -3987,7 +3987,7 @@
    "name": "LITTLEFIELD CONSULTING",
    "found_by": "political file",
    "fcc": {
-    "docs": 17,
+    "docs": 18,
     "priced": 3,
     "usd": 10475,
     "stations": [
@@ -4001,6 +4001,7 @@
      "KNOE",
      "KSYL",
      "KTVE",
+     "WBRP",
      "WJBO",
      "WRNO"
     ],
@@ -4008,10 +4009,11 @@
      "CORDELL FOR CONGRESS",
      "Cajun PAC II",
      "Misti Cordell/US Congress/LA/Rep",
+     "LANDRY FOR LOUISIANA",
      "PROTECT LOUISIANA VALUES"
     ],
     "first": "2026-03-05",
-    "last": "2026-09-29",
+    "last": "2026-12-18",
     "away": {
      "docs": 0,
      "usd": 0,
