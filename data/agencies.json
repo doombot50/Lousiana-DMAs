@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22",
+ "generated": "2026-12-23",
  "data_through": "2026-12-14",
  "cycle_from": 2023,
- "documents_read": 8202,
+ "documents_read": 8207,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -7416,15 +7416,16 @@
    "name": "Sales Region",
    "found_by": "political file",
    "fcc": {
-    "docs": 1,
+    "docs": 2,
     "priced": 1,
     "usd": 56065,
     "stations": [
+     "KDKS",
      "WBRZ"
     ],
     "clients": [],
     "first": "2026-06-03",
-    "last": "2026-06-03",
+    "last": "2026-12-21",
     "away": {
      "docs": 0,
      "usd": 0,

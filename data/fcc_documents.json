@@ -22101,6 +22101,27 @@
    "name_kind": "order",
    "read_at": "2026-10-24T02:30:02Z"
   },
+  "1fb75e99-117c-45db-b52e-743ff9a6129a": {
+   "kind": "other",
+   "layout": "other",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KDKS",
+   "path": "Political Files/2026/Local",
+   "name": "2026KDKS STORMY GAGE WATTS FOR SHREVEPORT MAYOR INVOICE",
+   "uploaded": "2026-12-21T15:38:19-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T03:30:36Z"
+  },
   "1fc2ffb6-46f9-4ef0-9806-3584a6d30e46": {
    "kind": "other",
    "layout": "other",
@@ -32041,6 +32062,27 @@
    "name_kind": "invoice",
    "read_at": "2026-11-03T18:39:00Z"
   },
+  "2da4d727-637b-419f-b4a8-e02ec281201b": {
+   "kind": "other",
+   "layout": "other",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KDKS",
+   "path": "Political Files/2026/Local",
+   "name": "2026KDKS KARLA MCCULLOCH-CADDO PARISH SCHOOL BOARD INVOICE",
+   "uploaded": "2026-12-21T15:38:19-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T03:30:36Z"
+  },
   "2da6ee5b-d2d9-4562-a70a-40b0844ff94a": {
    "kind": "order",
    "layout": "contract",
@@ -32298,6 +32340,27 @@
    "uploaded": "2026-02-27T11:35:57-05:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T20:13:21Z"
+  },
+  "2e5cf049-cb55-4c94-9937-76869bca679e": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": "Sales Region",
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": false,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KDKS",
+   "path": "Political Files/2026/Local",
+   "name": "2026KDKS KENNETH COUTEE-CADDO SCHOOL BOARD DIST 2 INVOICE",
+   "uploaded": "2026-12-21T15:38:19-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T03:30:36Z"
   },
   "2e669058-74c2-4358-b1f2-8db1024cfaff": {
    "kind": "order",
@@ -53779,6 +53842,27 @@
    "name_kind": "invoice",
    "read_at": "2026-11-05T18:50:41Z"
   },
+  "4eb08582-3a77-4a7e-9f5d-3ae73966e831": {
+   "kind": "order",
+   "layout": "other",
+   "gross": 915.0,
+   "net": 777.75,
+   "agency": null,
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KDKS",
+   "path": "Political Files/2026/Local",
+   "name": "2026KDKS TOM ARCENEAUX FOR SHREVEPORT MAYOR INVOICE",
+   "uploaded": "2026-12-21T15:38:19-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T03:30:36Z"
+  },
   "4eb8c2f5-6eaa-4bf1-acfe-93dc39f1d28e": {
    "kind": "request",
    "layout": "nab",
@@ -74828,6 +74912,27 @@
    "uploaded": "2026-04-25T12:33:53-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T17:09:16Z"
+  },
+  "6ccbb2e6-ff39-4269-bd90-6fbd91fc5131": {
+   "kind": "other",
+   "layout": "other",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": null,
+   "order_no": null,
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "ocr",
+   "media": "radio",
+   "call": "KDKS",
+   "path": "Political Files/2026/Local",
+   "name": "2026KDKS KHARMEN DAVIS-TAYLOR FOR CITY JUDGE INVOICE",
+   "uploaded": "2026-12-21T15:38:19-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T03:30:36Z"
   },
   "6cf3b463-7110-4d0f-81f9-6cb2746ff105": {
    "kind": "order",
@@ -178668,6 +178773,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-22T18:06:11Z",
+ "updated": "2026-12-23T03:31:47Z",
  "blocked": null
 }
