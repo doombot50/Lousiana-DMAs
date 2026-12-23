@@ -10009,6 +10009,30 @@
    "name_kind": "invoice",
    "read_at": "2026-11-03T18:39:00Z"
   },
+  "0f0861dd-26a8-4673-ae8b-917583f14bdd": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1000.0,
+   "net": 850.0,
+   "agency": "Smart Media Group",
+   "advertiser": "POL/Robert Hodges/Sheriff/LA/Rep",
+   "order_no": "5449837",
+   "invoice_no": "5449837-1",
+   "flight": [
+    "10/28/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Local/St Tammany Parish/Sheriff/Robert Hodges",
+   "name": "WGNO Hodges 5449837 invoice",
+   "uploaded": "2026-12-22T17:14:20-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "0f1223ab-4e2a-4154-8b59-46bd222b74fe": {
    "kind": "order",
    "layout": "contract",
@@ -10498,6 +10522,30 @@
    "uploaded": "2026-10-13T14:34:14-04:00",
    "name_kind": "other",
    "read_at": "2026-10-25T01:28:24Z"
+  },
+  "0fc2669b-72d5-4ff7-96f4-8c547abeccf1": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 100.0,
+   "net": 85.0,
+   "agency": "Canal Partners Media",
+   "advertiser": "POL/Jamie Davis/US Senate/LA/Dem",
+   "order_no": "5442661",
+   "invoice_no": "5442661-2",
+   "flight": [
+    "10/22/26",
+    "10/26/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+   "name": "WGNO Davis 5442661 Nov invoice",
+   "uploaded": "2026-12-22T17:08:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "0fc854e5-14d3-4ef0-bd0e-84ac3f91ab7a": {
    "kind": "order",
@@ -19089,6 +19137,30 @@
    "name_kind": "other",
    "read_at": "2026-10-26T06:36:51Z"
   },
+  "1b47601a-457c-431a-87a4-2b56e9c477e6": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 330.0,
+   "net": 280.5,
+   "agency": "Canal Partners Media",
+   "advertiser": "POL/Jamie Davis/US Senate/LA/Dem",
+   "order_no": "5445105",
+   "invoice_no": "5445105-1",
+   "flight": [
+    "10/27/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+   "name": "WGNO Davis 5445105 invoice",
+   "uploaded": "2026-12-22T17:08:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "1b4c6149-bd59-4e42-be90-17338ee67ce1": {
    "kind": "order",
    "layout": "other",
@@ -22814,6 +22886,30 @@
    "uploaded": "2026-10-23T19:43:03-04:00",
    "name_kind": "other",
    "read_at": "2026-10-24T02:12:15Z"
+  },
+  "2052c772-1489-4530-a4c3-d761fa13bf05": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 2435.0,
+   "net": 2069.75,
+   "agency": "Brown Public Relation",
+   "advertiser": "POL/Alliance for Good Government PAC",
+   "order_no": "5446982",
+   "invoice_no": "5446982-1",
+   "flight": [
+    "10/26/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WNOL",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/Alliance for Good Government",
+   "name": "WNOL Alliance for Good Govt 5446982 invoice",
+   "uploaded": "2026-12-22T17:20:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "2054a7d0-bbd0-4b42-932a-53bc68c59048": {
    "kind": "order",
@@ -31693,6 +31789,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "2d1260fc-a2f0-4b7d-ba2d-92c1776a2171": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1627.5,
+   "net": 1383.38,
+   "agency": "Carvin Consulting Inc",
+   "advertiser": "POL/John F Lee/1st Parish Court/DivB/LA/Rep",
+   "order_no": "5437642",
+   "invoice_no": "5437642-2",
+   "flight": [
+    "10/16/26",
+    "11/08/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Local/Jefferson Parish/Judge 1st Parish Court Division B/John Lee",
+   "name": "WGNO Lee 5437642 Nov invoice",
+   "uploaded": "2026-12-22T17:11:11-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "2d145e09-2641-4a58-a5b1-e213e2333c52": {
    "kind": "order",
    "layout": "other",
@@ -32727,6 +32847,30 @@
    "uploaded": "2026-10-23T11:33:01-04:00",
    "name_kind": "other",
    "read_at": "2026-10-24T02:12:15Z"
+  },
+  "2f041388-5de0-4659-be5a-e202ccc8bd82": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 14515.0,
+   "net": 12337.75,
+   "agency": "Brown Public Relation",
+   "advertiser": "POL/Alliance for Good Government PAC",
+   "order_no": "5447044",
+   "invoice_no": "5447044-1",
+   "flight": [
+    "10/26/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/Alliance for Good Government",
+   "name": "WGNO Alliance for Good Govt 5447044 invoice",
+   "uploaded": "2026-12-22T17:15:05-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "2f1e3d4b-d433-4b17-87f1-3e578c8dc0a6": {
    "kind": "request",
@@ -34440,6 +34584,30 @@
    "uploaded": "2026-08-25T22:49:01-04:00",
    "name_kind": "order",
    "read_at": "2026-10-21T02:20:26Z"
+  },
+  "3191a5af-613a-44b5-9020-7bbd5233c76b": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 8050.0,
+   "net": 6842.5,
+   "agency": "MAV LLC",
+   "advertiser": "POL/Steve Scalise/Congress/LA/Rep",
+   "order_no": "5450919",
+   "invoice_no": "5450919-1",
+   "flight": [
+    "10/26/26",
+    "11/08/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US House/1st Congressional District/Steve Scalise",
+   "name": "WGNO Scalise 5450919 invoice",
+   "uploaded": "2026-12-22T17:04:57-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "319e7304-f692-4dc5-91f2-b48335d52e45": {
    "kind": "order",
@@ -69693,6 +69861,30 @@
    "name_kind": "aired",
    "read_at": "2026-10-29T02:54:30Z"
   },
+  "6592b56c-20fd-42d8-9350-33448fbc7146": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 3790.0,
+   "net": 3221.5,
+   "agency": "Velocity Agency",
+   "advertiser": "POL/Daniel Seuzeneau/Sheriff/LA/Rep",
+   "order_no": "5470747",
+   "invoice_no": "5470747-1",
+   "flight": [
+    "11/25/26",
+    "12/13/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Local/St Tammany Parish/Sheriff/Daniel Seuzeneau",
+   "name": "WGNO Seuzeneau 5470747 Nov invoice",
+   "uploaded": "2026-12-22T17:12:07-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "65951dee-4589-44e9-8d3d-121743bca5d4": {
    "kind": "request",
    "layout": "nab",
@@ -74334,6 +74526,30 @@
    "name_kind": "aired",
    "read_at": "2026-10-29T08:54:01Z"
   },
+  "6bbfb224-79bc-444b-8e22-69181f79cc0e": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 2700.0,
+   "net": 2295.0,
+   "agency": "Brandon Guichard Advertising",
+   "advertiser": "POL/Lauren Jewett/US Congress/LA/Dem Invoice",
+   "order_no": "5449115",
+   "invoice_no": "5449115-1",
+   "flight": [
+    "10/29/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US House/1st Congressional District/Lauren Jewett",
+   "name": "WGNO Jewett 5449115 invoice",
+   "uploaded": "2026-12-22T17:04:20-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "6bd18070-4193-46f3-a6ff-36c58f57bac9": {
    "kind": "order",
    "layout": "contract",
@@ -74954,6 +75170,30 @@
    "uploaded": "2026-11-30T14:55:06-05:00",
    "name_kind": "invoice",
    "read_at": "2026-12-01T00:12:20Z"
+  },
+  "6cf54885-fc11-4704-9b06-ad05c8e701b0": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 100.0,
+   "net": 85.0,
+   "agency": "Canal Partners Media",
+   "advertiser": "POL/Jamie Davis/US Senate/LA/Dem",
+   "order_no": "5425428",
+   "invoice_no": "5425428-2",
+   "flight": [
+    "10/20/26",
+    "10/26/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+   "name": "WGNO Davis 5425428 Nov invoice",
+   "uploaded": "2026-12-22T17:08:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "6cf96cc6-f4c6-4fdf-9fd0-5040a7e623a5": {
    "kind": "order",
@@ -75996,6 +76236,30 @@
    "uploaded": "2026-10-14T18:15:34-04:00",
    "name_kind": "order",
    "read_at": "2026-10-19T19:38:45Z"
+  },
+  "6e94269b-8d58-4941-b7b1-892ce41dd9a1": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 7900.0,
+   "net": 6715.0,
+   "agency": "MAV LLC",
+   "advertiser": "POL/Steve Scalise/Congress/LA/Rep",
+   "order_no": "5427587",
+   "invoice_no": "5427587-2",
+   "flight": [
+    "10/05/26",
+    "11/08/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US House/1st Congressional District/Steve Scalise",
+   "name": "WGNO Scalise 5427587 Nov invoice",
+   "uploaded": "2026-12-22T17:04:57-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "6ea25221-413b-4646-a87a-609a1d12d360": {
    "kind": "order",
@@ -85413,6 +85677,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-26T18:05:58Z"
   },
+  "7b778758-eb02-442b-b01d-e9b6f3aabf38": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1255.0,
+   "net": 1066.75,
+   "agency": "Brandon Guichard Advertising",
+   "advertiser": "POL/Lauren Jewett/US Congress/LA/Dem Invoice",
+   "order_no": "5443030",
+   "invoice_no": "5443030-2",
+   "flight": [
+    "10/25/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US House/1st Congressional District/Lauren Jewett",
+   "name": "WGNO Jewett 5443030 Nov invoice",
+   "uploaded": "2026-12-22T17:04:20-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "7b7a1dc1-bd4f-4a20-8e25-7e47de3c9222": {
    "kind": "order",
    "layout": "contract",
@@ -89863,6 +90151,30 @@
    "uploaded": "2026-06-16T10:27:37-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T03:25:32Z"
+  },
+  "80abf517-0ba1-46ee-a585-060269597a15": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1680.0,
+   "net": 1428.0,
+   "agency": "Bull's Eye Media - New Orleans",
+   "advertiser": "POL/Candace Newell/Judicial Court Judge/LA/Dem",
+   "order_no": "5441897",
+   "invoice_no": "5441897-2",
+   "flight": [
+    "10/19/26",
+    "11/02/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Local/Orleans Parish/Judge Civil District Court Division L/Candace Newell",
+   "name": "WGNO Newell 5441897 Nov invoice",
+   "uploaded": "2026-12-22T17:11:37-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "80ad42ac-47f2-42cf-b666-b6fdc7428107": {
    "kind": "order",
@@ -126162,6 +126474,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T08:21:30Z"
   },
+  "b46f22e3-2006-4101-b81a-afb34e3bb2da": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 7800.0,
+   "net": 6630.0,
+   "agency": "BrabenderCox",
+   "advertiser": "POL/Julia Letlow/US Senate/LA/Rep",
+   "order_no": "5425398",
+   "invoice_no": "5425398-2",
+   "flight": [
+    "10/19/26",
+    "11/02/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Julia Letlow",
+   "name": "WGNO Letlow 5425398 Nov invoice",
+   "uploaded": "2026-12-22T17:09:39-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "b475d137-024b-4bc8-a901-79f0641249d3": {
    "kind": "request",
    "layout": "nab",
@@ -137745,6 +138081,30 @@
    "name_kind": "other",
    "read_at": "2026-10-26T08:05:54Z"
   },
+  "c4961989-efb6-4a98-b2e8-5dfe1d5053dd": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 2075.0,
+   "net": 1763.75,
+   "agency": "Canal Partners Media",
+   "advertiser": "POL/Jamie Davis/US Senate/LA/Dem",
+   "order_no": "5451792",
+   "invoice_no": "5451792-1",
+   "flight": [
+    "10/31/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+   "name": "WGNO Davis 5451792 invoice",
+   "uploaded": "2026-12-22T17:08:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "c4b0a769-f377-4fb2-9691-51b00238a92c": {
    "kind": "request",
    "layout": "nab",
@@ -143964,6 +144324,30 @@
    "name_kind": "other",
    "read_at": "2026-10-25T15:34:54Z"
   },
+  "ccc9a29b-d621-45ae-81fb-30330979071d": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 765.0,
+   "net": 650.25,
+   "agency": "Canal Partners Media",
+   "advertiser": "POL/Jamie Davis/US Senate/LA/Dem",
+   "order_no": "5425385",
+   "invoice_no": "5425385-1",
+   "flight": [
+    "10/27/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+   "name": "WGNO Davis 5425385 invoice",
+   "uploaded": "2026-12-22T17:08:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "ccd2e2b0-8b90-4385-ba56-522f9d14932b": {
    "kind": "order",
    "layout": "other",
@@ -149076,6 +149460,30 @@
    "uploaded": "2026-10-23T13:04:42-04:00",
    "name_kind": "other",
    "read_at": "2026-10-24T02:38:21Z"
+  },
+  "d3a81b07-9573-43c7-b24e-2378d9c64d5b": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 5075.0,
+   "net": 4313.75,
+   "agency": "Canal Partners Media",
+   "advertiser": "POL/Jamie Davis/US Senate/LA/Dem",
+   "order_no": "5452252",
+   "invoice_no": "5452252-1",
+   "flight": [
+    "10/31/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+   "name": "WGNO Davis 5452252 invoice",
+   "uploaded": "2026-12-22T17:08:28-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "d3b5dfad-a87a-4e1e-90c7-1afa5cf2f838": {
    "kind": "order",
@@ -159905,6 +160313,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "e33f5b2c-5fc0-45ea-9abe-888ac49bbc7e": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 1620.0,
+   "net": 1377.0,
+   "agency": "Del Cielo Media",
+   "advertiser": "POL/Accountability Project Inc PAC",
+   "order_no": "5447249",
+   "invoice_no": "5447249-1",
+   "flight": [
+    "10/28/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WNOL",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/Accountability Project Inc",
+   "name": "WNOL Accountability Project Inc 5447249 invoice",
+   "uploaded": "2026-12-22T17:19:53-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
+  },
   "e3563598-d753-476a-8f97-e285340b6943": {
    "kind": "order",
    "layout": "other",
@@ -168669,6 +169101,30 @@
    "uploaded": "2026-10-15T12:24:05-04:00",
    "name_kind": "request",
    "read_at": "2026-10-26T21:50:43Z"
+  },
+  "f0b6369e-8e25-49c1-90d5-e238f55a3495": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 14325.0,
+   "net": 12176.25,
+   "agency": "Del Cielo Media",
+   "advertiser": "POL/Accountability Project Inc PAC",
+   "order_no": "5447271",
+   "invoice_no": "5447271-1",
+   "flight": [
+    "10/28/26",
+    "11/03/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "tv",
+   "call": "WGNO",
+   "path": "Political Files/2026/Non-Candidate Issue Ads/Accountability Project Inc",
+   "name": "WGNO Accountability Project Inc 5447271 invoice",
+   "uploaded": "2026-12-22T17:17:06-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-23T18:03:46Z"
   },
   "f0ba3df9-c287-4ece-8bb9-fdd43692cf88": {
    "kind": "other",
@@ -178773,6 +179229,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-23T03:31:47Z",
+ "updated": "2026-12-23T18:05:56Z",
  "blocked": null
 }

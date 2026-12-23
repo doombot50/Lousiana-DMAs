@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "tv",
- "scraped": "2026-12-23T03:25:48Z",
+ "scraped": "2026-12-23T17:57:37Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "71357",
    "root_folder": "5cd0d281-3fcf-899c-d65a-5250cfc77f16",
    "profile": "tv-profile/wdsu",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "76a89b1c-f6e9-d931-aec1-d149e929e860",
     "2018": "3b27de73-dbec-c2f6-65ec-a0e18b0417f3",
@@ -3796,7 +3796,7 @@
    "facility_id": "4149",
    "root_folder": "2e0e449c-8ef9-5176-c2f9-fd95853238e4",
    "profile": "tv-profile/wvue-dt",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "3c4466ac-e017-f933-8b1e-14328701d47e",
     "2018": "01e320a0-7717-eb11-ad80-a5e2204ff500",
@@ -3908,6 +3908,15 @@
     "Political Files/2026/Terms and Disclosures": "9b2698d5-7171-5140-a682-b1a096c11e96"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Local/ST TAMMANY PARISH SHERIFF/DANIEL SEUZENEAU/NAB FORMS",
+     "name": "SEUZENEAU NAB 12.11.26",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:00:54-05:00",
+     "folder_id": "9398cc04-3cbb-4f88-83bd-c570398e1d44",
+     "file_id": "cfddd9ef-ec7d-cfaa-c54d-9eb80712f595",
+     "file_manager_id": "2650ae09-9208-4000-9abd-02656686c655"
+    },
     {
      "path": "Political Files/2026/Local/ST TAMMANY PARISH SHERIFF/DANIEL SEUZENEAU/NAB FORMS",
      "name": "SEUZENEAU NAB 10.14.26",
@@ -5951,7 +5960,7 @@
    "facility_id": "74192",
    "root_folder": "2d54d5d0-f0a1-9738-65fa-1d8add382feb",
    "profile": "tv-profile/wwl-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "a156aa72-b4a9-a156-5d96-eaae7c3ac16a",
     "2018": "92274efd-bc03-d6dc-134f-31f66de87d53",
@@ -11361,7 +11370,7 @@
    "facility_id": "72119",
    "root_folder": "11546965-13c9-bebc-d0e4-fa921b5bf416",
    "profile": "tv-profile/wgno",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "c47471f4-4dbf-0fe3-6540-26365c5325b0",
     "2018": "f3304528-0ba9-97a2-fc0f-6c287976e90b",
@@ -11415,6 +11424,159 @@
     "Political Files/2026/State": "83318994-cd0f-6ccd-33e5-da307dd20115"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Accountability Project Inc",
+     "name": "WGNO Accountability Project Inc 5447271 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:17:06-05:00",
+     "folder_id": "6fbad79a-031c-c50b-39dc-1f9b9c6b9a6f",
+     "file_id": "b920b944-7338-31f7-b149-00b374cd09fc",
+     "file_manager_id": "f0b6369e-8e25-49c1-90d5-e238f55a3495"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Alliance for Good Government",
+     "name": "WGNO Alliance for Good Govt 5447044 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:15:05-05:00",
+     "folder_id": "3a1d4b21-14e2-3626-25ae-5e9355de6cb2",
+     "file_id": "9e742c6c-1d9a-5653-5c1e-ed3141ac3c7b",
+     "file_manager_id": "2f041388-5de0-4659-be5a-e202ccc8bd82"
+    },
+    {
+     "path": "Political Files/2026/Local/St Tammany Parish/Sheriff/Robert Hodges",
+     "name": "WGNO Hodges 5449837 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:14:20-05:00",
+     "folder_id": "342eb225-1fc0-d252-667a-68b8175c6d09",
+     "file_id": "10420a07-ee76-adea-eb36-203358b2a7de",
+     "file_manager_id": "0f0861dd-26a8-4673-ae8b-917583f14bdd"
+    },
+    {
+     "path": "Political Files/2026/Local/St Tammany Parish/Sheriff/Daniel Seuzeneau",
+     "name": "WGNO Seuzeneau 5470747 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:12:07-05:00",
+     "folder_id": "3016557b-93c5-f834-9743-0fd14afacb1e",
+     "file_id": "fe2afb67-c6b9-ad15-8502-4812a352d9c8",
+     "file_manager_id": "6592b56c-20fd-42d8-9350-33448fbc7146"
+    },
+    {
+     "path": "Political Files/2026/Local/Orleans Parish/Judge Civil District Court Division L/Candace Newell",
+     "name": "WGNO Newell 5441897 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:11:37-05:00",
+     "folder_id": "75ff1513-57d2-c0c6-c6bd-c674166c6583",
+     "file_id": "8b5c88eb-23db-9a32-409c-f3392157dacc",
+     "file_manager_id": "80abf517-0ba1-46ee-a585-060269597a15"
+    },
+    {
+     "path": "Political Files/2026/Local/Jefferson Parish/Judge 1st Parish Court Division B/John Lee",
+     "name": "WGNO Lee 5437642 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:11:11-05:00",
+     "folder_id": "244d14bf-d5ce-4e10-e56e-57c582d889f8",
+     "file_id": "16b14676-7faa-3b22-d224-a69293d62d1e",
+     "file_manager_id": "2d1260fc-a2f0-4b7d-ba2d-92c1776a2171"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Julia Letlow",
+     "name": "WGNO Letlow 5425398 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:09:39-05:00",
+     "folder_id": "ddfa4766-bd01-d950-6288-13706a95de8b",
+     "file_id": "09617dac-346d-eee0-9cb3-8b1f4b72b7c1",
+     "file_manager_id": "b46f22e3-2006-4101-b81a-afb34e3bb2da"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+     "name": "WGNO Davis 5425385 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:08:28-05:00",
+     "folder_id": "a3d51ecc-2029-3343-3e8e-f338b32fd20e",
+     "file_id": "4c0a1ed6-2615-3dae-b9cc-aebb8b312797",
+     "file_manager_id": "ccc9a29b-d621-45ae-81fb-30330979071d"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+     "name": "WGNO Davis 5425428 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:08:28-05:00",
+     "folder_id": "a3d51ecc-2029-3343-3e8e-f338b32fd20e",
+     "file_id": "05b7db8d-421f-3adb-6646-aa723b051e3a",
+     "file_manager_id": "6cf54885-fc11-4704-9b06-ad05c8e701b0"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+     "name": "WGNO Davis 5442661 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:08:28-05:00",
+     "folder_id": "a3d51ecc-2029-3343-3e8e-f338b32fd20e",
+     "file_id": "11b91b3f-e8ad-fbbf-fc71-00d503010581",
+     "file_manager_id": "0fc2669b-72d5-4ff7-96f4-8c547abeccf1"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+     "name": "WGNO Davis 5445105 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:08:28-05:00",
+     "folder_id": "a3d51ecc-2029-3343-3e8e-f338b32fd20e",
+     "file_id": "fe24d558-b029-e055-57ed-9bd27381e3e3",
+     "file_manager_id": "1b47601a-457c-431a-87a4-2b56e9c477e6"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+     "name": "WGNO Davis 5451792 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:08:28-05:00",
+     "folder_id": "a3d51ecc-2029-3343-3e8e-f338b32fd20e",
+     "file_id": "a7ee5d66-47c4-9ab0-db51-eb3effbfcf87",
+     "file_manager_id": "c4961989-efb6-4a98-b2e8-5dfe1d5053dd"
+    },
+    {
+     "path": "Political Files/2026/Federal/US Senate/Jamie Davis",
+     "name": "WGNO Davis 5452252 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:08:28-05:00",
+     "folder_id": "a3d51ecc-2029-3343-3e8e-f338b32fd20e",
+     "file_id": "17ac73e9-a2fb-9a95-07ea-62ad5cc1abbb",
+     "file_manager_id": "d3a81b07-9573-43c7-b24e-2378d9c64d5b"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/1st Congressional District/Steve Scalise",
+     "name": "WGNO Scalise 5427587 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:04:57-05:00",
+     "folder_id": "1d57c41c-f910-f01f-d7f4-6f1c170a0c5a",
+     "file_id": "1cb87420-41f5-8e84-ec53-8e053b5167ef",
+     "file_manager_id": "6e94269b-8d58-4941-b7b1-892ce41dd9a1"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/1st Congressional District/Steve Scalise",
+     "name": "WGNO Scalise 5450919 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:04:57-05:00",
+     "folder_id": "1d57c41c-f910-f01f-d7f4-6f1c170a0c5a",
+     "file_id": "3f349f3b-8db2-3631-c4a3-a71339b4a330",
+     "file_manager_id": "3191a5af-613a-44b5-9020-7bbd5233c76b"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/1st Congressional District/Lauren Jewett",
+     "name": "WGNO Jewett 5443030 Nov invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:04:20-05:00",
+     "folder_id": "010d3f24-e38d-8cf2-4fe5-d4aaf830d400",
+     "file_id": "e6ba6fcb-ca3a-9c42-d46f-710919c4b76c",
+     "file_manager_id": "7b778758-eb02-442b-b01d-e9b6f3aabf38"
+    },
+    {
+     "path": "Political Files/2026/Federal/US House/1st Congressional District/Lauren Jewett",
+     "name": "WGNO Jewett 5449115 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:04:20-05:00",
+     "folder_id": "010d3f24-e38d-8cf2-4fe5-d4aaf830d400",
+     "file_id": "1f2c99ac-f569-93d7-03ce-88f48411eddf",
+     "file_manager_id": "6bbfb224-79bc-444b-8e22-69181f79cc0e"
+    },
     {
      "path": "Political Files/2026/Local/St Tammany Parish/Sheriff/Robert Hodges",
      "name": "WGNO Hodges 5476759 order",
@@ -13926,7 +14088,7 @@
    "facility_id": "13938",
    "root_folder": "fc8f8266-9929-cdf7-1999-ae430f14a725",
    "profile": "tv-profile/wupl",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2015": "f1603605-cb81-4311-203a-f87b390db1d3",
     "2017": "7621df02-232b-c1e4-5026-ae45e370e409",
@@ -15436,7 +15598,7 @@
    "facility_id": "54280",
    "root_folder": "c0882dd8-4018-5d1d-de87-45728b37efcc",
    "profile": "tv-profile/wnol-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "3bcc5f7e-979a-dbb4-05a4-69cddf905cd2",
     "2018": "8f764d8d-cab5-287e-2e6c-930b6ecc5543",
@@ -15464,6 +15626,24 @@
     "Political Files/2026/State/State Supreme Court/District 1/Associate Justice Supreme Court/Blair Downing Edwards": "fcfb471b-a7c0-ef58-f9b7-59d97db99f61"
    },
    "files": [
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Alliance for Good Government",
+     "name": "WNOL Alliance for Good Govt 5446982 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:20:28-05:00",
+     "folder_id": "03f6f04c-c57c-6332-6105-7afa3378239c",
+     "file_id": "9a5482af-c27c-e754-52c8-9bd4e36ee7c8",
+     "file_manager_id": "2052c772-1489-4530-a4c3-d761fa13bf05"
+    },
+    {
+     "path": "Political Files/2026/Non-Candidate Issue Ads/Accountability Project Inc",
+     "name": "WNOL Accountability Project Inc 5447249 invoice",
+     "ext": "pdf",
+     "uploaded": "2026-12-22T17:19:53-05:00",
+     "folder_id": "72c82529-3c87-90a1-1500-8081a9cc9d8b",
+     "file_id": "66ccb0a4-b2c1-3186-80b4-b98cad34a215",
+     "file_manager_id": "e33f5b2c-5fc0-45ea-9abe-888ac49bbc7e"
+    },
     {
      "path": "Political Files/2026/Non-Candidate Issue Ads/Alliance for Good Government",
      "name": "WNOL Alliance for Good Govt NAB",
@@ -16148,7 +16328,7 @@
    "facility_id": "18819",
    "root_folder": "3b3f087e-2252-72e8-0100-209bd3534851",
    "profile": "tv-profile/wlae-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2012": "b4286e7f-60bc-dffa-af95-338032627d18",
     "2013": "25979cc0-a290-908d-fab5-727c1f089e53",
@@ -16178,7 +16358,7 @@
    "facility_id": "589",
    "root_folder": "cdc91283-1e5a-b75e-2ad2-aa19cb822ebd",
    "profile": "tv-profile/wafb",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "427856e2-4249-1395-ac75-515b47dd99bf",
     "2018": "9622ae40-f309-8ffd-c21f-8f7d8d1ea584",
@@ -20509,7 +20689,7 @@
    "facility_id": "38616",
    "root_folder": "e7b17d62-7092-2fac-19d3-86391be87b48",
    "profile": "tv-profile/wbrz-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "59f0e199-f0a4-a3a9-0f26-2e194e2aa680",
     "2018": "edbeb72d-c0c1-838f-8e41-1860fe3eb605",
@@ -23797,7 +23977,7 @@
    "facility_id": "70021",
    "root_folder": "4c3899ce-a1b4-75b8-f141-0ef22e4dcde8",
    "profile": "tv-profile/wvla-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2015": "0775bb15-1bdc-248e-5fbb-417544a134fd",
     "2017": "f6854619-0b70-88f1-8f5c-d65ddcaa3d29",
@@ -26218,7 +26398,7 @@
    "facility_id": "12520",
    "root_folder": "cd9cc7d7-41e2-81ce-26ec-da3e530f17aa",
    "profile": "tv-profile/wgmb-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "35ad5814-c815-5b93-f71f-0c6a7bd0206d",
     "2018": "1c8bcdf6-e74c-0ee1-03ac-a7dad45e3b71",
@@ -28385,7 +28565,7 @@
    "facility_id": "24976",
    "root_folder": "a146d1bc-3544-e8b6-814b-ecd38c265a62",
    "profile": "tv-profile/wbrl-cd",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2018": "14a0bf1e-d465-870b-7247-1ab28226555b",
     "2019": "789bf9f1-7cbc-d252-b4ac-25a24543e1f4",
@@ -28874,7 +29054,7 @@
    "facility_id": "35652",
    "root_folder": "1f09d425-ebf2-ac3b-ac66-e21e9f0d29b5",
    "profile": "tv-profile/ktbs-tv",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "5d48fdc4-598f-ced1-d930-348ba57ab492",
     "2018": "ab97ab3d-0af9-1b15-71ed-fe2a74956731",
@@ -34865,7 +35045,7 @@
    "facility_id": "70482",
    "root_folder": "d199c42f-0c80-38bd-7e45-eb2cbd824d95",
    "profile": "tv-profile/ksla",
-   "scraped_at": "2026-12-22T17:58:59Z",
+   "scraped_at": "2026-12-23T17:54:49Z",
    "year_folders": {
     "2017": "158fbf22-b91d-c99c-593d-e341b1311546",
     "2018": "19c3b1b9-8df3-0d98-2751-cf6acf62c22a",
@@ -73653,23 +73833,23 @@
   "KNOE": "2026-12-23T03:24:14Z",
   "KPLC": "2026-12-23T03:24:14Z",
   "KPXJ": "2026-12-23T03:24:14Z",
-  "KSLA": "2026-12-22T17:58:59Z",
+  "KSLA": "2026-12-23T17:54:49Z",
   "KTAL": "2026-12-23T03:24:14Z",
-  "KTBS": "2026-12-22T17:58:59Z",
+  "KTBS": "2026-12-23T17:54:49Z",
   "KTVE": "2026-12-23T03:24:14Z",
   "KVHP": "2026-12-23T03:24:14Z",
-  "WAFB": "2026-12-22T17:58:59Z",
-  "WBRL-CD": "2026-12-22T17:58:59Z",
-  "WBRZ": "2026-12-22T17:58:59Z",
-  "WDSU": "2026-12-22T17:58:59Z",
-  "WGMB": "2026-12-22T17:58:59Z",
-  "WGNO": "2026-12-22T17:58:59Z",
-  "WLAE": "2026-12-22T17:58:59Z",
-  "WNOL": "2026-12-22T17:58:59Z",
+  "WAFB": "2026-12-23T17:54:49Z",
+  "WBRL-CD": "2026-12-23T17:54:49Z",
+  "WBRZ": "2026-12-23T17:54:49Z",
+  "WDSU": "2026-12-23T17:54:49Z",
+  "WGMB": "2026-12-23T17:54:49Z",
+  "WGNO": "2026-12-23T17:54:49Z",
+  "WLAE": "2026-12-23T17:54:49Z",
+  "WNOL": "2026-12-23T17:54:49Z",
   "WNTZ": "2026-12-23T03:24:14Z",
-  "WUPL": "2026-12-22T17:58:59Z",
-  "WVLA": "2026-12-22T17:58:59Z",
-  "WVUE": "2026-12-22T17:58:59Z",
-  "WWL-TV": "2026-12-22T17:58:59Z"
+  "WUPL": "2026-12-23T17:54:49Z",
+  "WVLA": "2026-12-23T17:54:49Z",
+  "WVUE": "2026-12-23T17:54:49Z",
+  "WWL-TV": "2026-12-23T17:54:49Z"
  }
 }

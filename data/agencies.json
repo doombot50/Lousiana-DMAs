@@ -2,7 +2,7 @@
  "generated": "2026-12-23",
  "data_through": "2026-12-14",
  "cycle_from": 2023,
- "documents_read": 8207,
+ "documents_read": 8226,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -200,9 +200,9 @@
    "name": "Del Cielo Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 283,
-    "priced": 237,
-    "usd": 4125880,
+    "docs": 285,
+    "priced": 239,
+    "usd": 4141825,
     "stations": [
      "KADN",
      "KARD",
@@ -238,7 +238,7 @@
      "Accountabiilty Project"
     ],
     "first": "2026-01-20",
-    "last": "2026-11-20",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -833,9 +833,9 @@
    "name": "Media Ad Ventures",
    "found_by": "political file",
    "fcc": {
-    "docs": 247,
-    "priced": 152,
-    "usd": 1673999,
+    "docs": 249,
+    "priced": 153,
+    "usd": 1689949,
     "stations": [
      "005341",
      "008048",
@@ -880,11 +880,11 @@
      "Original Date / Revision",
      "Echols for LA State Congress",
      "Scalise/R/Congress",
-     "Mike Johnson for Loulsiana",
-     "Steve Scalise/Congress/LA/Rep"
+     "Steve Scalise/Congress/LA/Rep",
+     "Mike Johnson for Loulsiana"
     ],
     "first": "2026-03-09",
-    "last": "2026-12-16",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -969,9 +969,9 @@
    "name": "BrabenderCox",
    "found_by": "political file",
    "fcc": {
-    "docs": 225,
+    "docs": 226,
     "priced": 105,
-    "usd": 1268978,
+    "usd": 1276778,
     "stations": [
      "002460",
      "003478",
@@ -1021,7 +1021,7 @@
      "Julla Letiow - US Senate (LA)"
     ],
     "first": "2026-02-06",
-    "last": "2026-12-16",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -1034,9 +1034,9 @@
    "name": "Smart Media Group",
    "found_by": "political file",
    "fcc": {
-    "docs": 78,
-    "priced": 42,
-    "usd": 401849,
+    "docs": 79,
+    "priced": 43,
+    "usd": 402849,
     "stations": [
      "003478",
      "004321",
@@ -1050,6 +1050,7 @@
      "KVHP",
      "KXKS",
      "WDSU",
+     "WGNO",
      "WUPL",
      "WVUE",
      "WWL-TV"
@@ -1066,10 +1067,10 @@
      "Hilferty for Public Service Commissioner",
      "Hilferty/R/Public Service Commissioner",
      "Hodges/R/St Tammany Sheriff",
-     "John E Atkins Campalgn"
+     "Robert Hodges/Sheriff/LA/Rep"
     ],
     "first": "2026-02-17",
-    "last": "2026-12-02",
+    "last": "2026-12-22",
     "away": {
      "docs": 26,
      "usd": 99935,
@@ -1424,9 +1425,9 @@
    "name": "Canal Partners Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 116,
-    "priced": 58,
-    "usd": 751894,
+    "docs": 122,
+    "priced": 62,
+    "usd": 760339,
     "stations": [
      "002460",
      "008048",
@@ -1458,7 +1459,7 @@
      "Ready for the Fight"
     ],
     "first": "2026-10-02",
-    "last": "2026-12-16",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -2437,9 +2438,9 @@
    "name": "Bull's Eye Media",
    "found_by": "political file",
    "fcc": {
-    "docs": 10,
+    "docs": 11,
     "priced": 9,
-    "usd": 93749,
+    "usd": 95429,
     "stations": [
      "005341",
      "WDSU",
@@ -2450,12 +2451,12 @@
     "clients": [
      "New Horizons USA",
      "Candace N. Newell / D / Judge Orleans / LA",
+     "Candace Newell/Judicial Court Judge/LA/Dem",
      "Newell for Judge",
-     "Newell/D/Orl Parish Civil Dist Court, Div",
-     "Candace Newell/Judicial Court Judge/LA/Dem"
+     "Newell/D/Orl Parish Civil Dist Court, Div"
     ],
     "first": "2026-06-09",
-    "last": "2026-11-10",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -2765,9 +2766,9 @@
    "name": "Carvin Consulting",
    "found_by": "political file",
    "fcc": {
-    "docs": 59,
+    "docs": 60,
     "priced": 42,
-    "usd": 185047,
+    "usd": 186674,
     "stations": [
      "005341",
      "WDSU",
@@ -2785,13 +2786,13 @@
      "Cao for LA BESE",
      "Cao/R/BESE District 1",
      "Sydney Barthelemy for Senate District 3",
+     "John F Lee/1st Parish Court/DivB/LA/Rep",
      "Lee/R/JP 1st Parish Court Div",
      "Lee for Judge",
-     "John F Lee/1st Parish Court/DivB/LA/Rep",
      "Barthelemy/D/State Senate Dist 3"
     ],
     "first": "2026-02-05",
-    "last": "2026-11-10",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -3393,11 +3394,12 @@
    "name": "Velocity Agency",
    "found_by": "political file",
    "fcc": {
-    "docs": 21,
-    "priced": 13,
-    "usd": 161885,
+    "docs": 22,
+    "priced": 14,
+    "usd": 165675,
     "stations": [
      "WDSU",
+     "WGNO",
      "WUPL",
      "WVUE",
      "WWL-TV"
@@ -3405,10 +3407,11 @@
     "clients": [
      "Seuzeneau/R/St Tammany Sheriff",
      "Seuzeneau For Sheriff",
-     "Daniel Seuzeneau / R / Sheriff StTammany / LA"
+     "Daniel Seuzeneau / R / Sheriff StTammany / LA",
+     "Daniel Seuzeneau/Sheriff/LA/Rep"
     ],
     "first": "2026-08-11",
-    "last": "2026-12-11",
+    "last": "2026-12-22",
     "away": {
      "docs": 0,
      "usd": 0,
@@ -7804,6 +7807,163 @@
    }
   },
   {
+   "key": "BRANDONGUICHARDADVERTISING",
+   "name": "Brandon Guichard Advertising",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 7,
+    "priced": 6,
+    "usd": 38445,
+    "stations": [
+     "KARD",
+     "KTVE",
+     "WGNO",
+     "WNTZ"
+    ],
+    "clients": [
+     "Patricia Moore/Congress/LA/Dem",
+     "Lauren Jewett/US Congress/LA/Dem Invoice",
+     "Patricia Moore/Congress/LA/Der"
+    ],
+    "first": "2026-11-04",
+    "last": "2026-12-22",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 495251,
+    "media": 2500,
+    "rows": 97,
+    "media_cycle": 2500,
+    "cycle": 312038,
+    "years": {
+     "2020": 31762,
+     "2021": 89051,
+     "2022": 62400,
+     "2023": 124838,
+     "2024": 7000,
+     "2025": 38000,
+     "2026": 142200
+    },
+    "committees": 37,
+    "top": [
+     {
+      "f": "4623",
+      "n": "Scott Walker",
+      "p": "REP",
+      "usd": 48500,
+      "cycle": 48500
+     },
+     {
+      "f": "1190",
+      "n": "Shawn Wilson",
+      "p": "DEM",
+      "usd": 36714,
+      "cycle": 36714
+     },
+     {
+      "f": "5854",
+      "n": "Leon Roche",
+      "p": "DEM",
+      "usd": 34000,
+      "cycle": 34000
+     },
+     {
+      "f": "6596",
+      "n": "JUSTICE PAC",
+      "p": "OTH",
+      "usd": 28500,
+      "cycle": 28500
+     },
+     {
+      "f": "7263",
+      "n": "SAL BROCATO",
+      "p": "OTH",
+      "usd": 24500,
+      "cycle": 24500
+     },
+     {
+      "f": "3442",
+      "n": "Scott P. Illing",
+      "p": "REP",
+      "usd": 22750,
+      "cycle": 22750
+     },
+     {
+      "f": "2620",
+      "n": "Edwin M. Shorty, Jr.",
+      "p": "DEM",
+      "usd": 16500,
+      "cycle": 16500
+     },
+     {
+      "f": "5471",
+      "n": "Delisha Boyd",
+      "p": "DEM",
+      "usd": 13500,
+      "cycle": 13500
+     },
+     {
+      "f": "3760",
+      "n": "Wendell Jay Luneau",
+      "p": "DEM",
+      "usd": 12373,
+      "cycle": 12373
+     },
+     {
+      "f": "5219",
+      "n": "Elroy James",
+      "p": "DEM",
+      "usd": 10700,
+      "cycle": 10700
+     },
+     {
+      "f": "5599",
+      "n": "W. Keith Hinkley",
+      "p": "REP",
+      "usd": 8500,
+      "cycle": 8500
+     },
+     {
+      "f": "6569",
+      "n": "Brett Joseph Lawson",
+      "p": "OTH",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "2631",
+      "n": "Dana Henry",
+      "p": "DEM",
+      "usd": 8000,
+      "cycle": 8000
+     },
+     {
+      "f": "957",
+      "n": "Byron Lee",
+      "p": "DEM",
+      "usd": 7250,
+      "cycle": 7250
+     },
+     {
+      "f": "7517",
+      "n": "Jessica Raines",
+      "p": "OTH",
+      "usd": 6750,
+      "cycle": 6750
+     }
+    ],
+    "spellings": [
+     "BRANDON GUICHARD ADVERTISING",
+     "BRANDON GUICHARD",
+     "BRANDON GUICHARD ADVERTISING, LLC"
+    ]
+   }
+  },
+  {
    "key": "OCARROLL",
    "name": "O'Carroll Group",
    "found_by": "political file",
@@ -7963,6 +8123,166 @@
      "O'CARROLL GROUP",
      "O'CARROLL GROUP(PETER O'CARROLL ADVERTISING, INC.)",
      "THE O'CARROLL GROUP"
+    ]
+   }
+  },
+  {
+   "key": "BROWNPUBLICRELATIONSPOL",
+   "name": "Brown Public Relations LLC / POL",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 31,
+    "priced": 4,
+    "usd": 31530,
+    "stations": [
+     "WGNO",
+     "WNOL",
+     "WUPL",
+     "WWL-TV"
+    ],
+    "clients": [
+     "Alliance for Good Government"
+    ],
+    "first": "2026-11-10",
+    "last": "2026-12-22",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   },
+   "paid": {
+    "total": 877384,
+    "media": 59294,
+    "rows": 237,
+    "media_cycle": 7350,
+    "cycle": 367708,
+    "years": {
+     "2017": 25490,
+     "2018": 34183,
+     "2019": 202284,
+     "2020": 78975,
+     "2021": 98863,
+     "2022": 69881,
+     "2023": 144834,
+     "2024": 13572,
+     "2025": 79470,
+     "2026": 129832
+    },
+    "committees": 163,
+    "top": [
+     {
+      "f": "1763",
+      "n": "William (Billy) Nungesser",
+      "p": "REP",
+      "usd": 39885,
+      "cycle": 20180
+     },
+     {
+      "f": "6600",
+      "n": "Michelle M. Woodfork",
+      "p": "DEM",
+      "usd": 16287,
+      "cycle": 16287
+     },
+     {
+      "f": "2603",
+      "n": "Darren Lombard",
+      "p": "DEM",
+      "usd": 16287,
+      "cycle": 16287
+     },
+     {
+      "f": "2781",
+      "n": "Dominick Impastato",
+      "p": "REP",
+      "usd": 12101,
+      "cycle": 12101
+     },
+     {
+      "f": "1498",
+      "n": "Ricky Templet",
+      "p": "REP",
+      "usd": 12101,
+      "cycle": 12101
+     },
+     {
+      "f": "7517",
+      "n": "Jessica Raines",
+      "p": "OTH",
+      "usd": 12008,
+      "cycle": 12008
+     },
+     {
+      "f": "5698",
+      "n": "Simone Levine",
+      "p": "DEM",
+      "usd": 11295,
+      "cycle": 11295
+     },
+     {
+      "f": "3731",
+      "n": "Stephanie Hilferty",
+      "p": "REP",
+      "usd": 19140,
+      "cycle": 11205
+     },
+     {
+      "f": "6646",
+      "n": "Joseph R. McMahon III",
+      "p": "OTH",
+      "usd": 10861,
+      "cycle": 10861
+     },
+     {
+      "f": "1796",
+      "n": "Arita Bohannan",
+      "p": "REP",
+      "usd": 21497,
+      "cycle": 10770
+     },
+     {
+      "f": "1374",
+      "n": "Hans J. Liljeberg",
+      "p": "REP",
+      "usd": 34482,
+      "cycle": 10295
+     },
+     {
+      "f": "4943",
+      "n": "Matthew Willard",
+      "p": "DEM",
+      "usd": 10015,
+      "cycle": 10015
+     },
+     {
+      "f": "1813",
+      "n": "Juana Marine-Lombard",
+      "p": "DEM",
+      "usd": 12569,
+      "cycle": 9542
+     },
+     {
+      "f": "2044",
+      "n": "Randy Smith",
+      "p": "REP",
+      "usd": 18326,
+      "cycle": 8977
+     },
+     {
+      "f": "1456",
+      "n": "Erroll G. Williams",
+      "p": "DEM",
+      "usd": 17184,
+      "cycle": 8835
+     }
+    ],
+    "spellings": [
+     "BROWN PUBLIC RELATIONS",
+     "BROWN PUBLIC RELATIONS LLC",
+     "BROWN PUBLIC RELATIONS, LLC",
+     "BROWN PUBLIC RELATIONS, L.L.C.",
+     "BROWN PUBLIC RELATIONS (ALLIANCE FOR GOOD GOV.)"
     ]
    }
   },
@@ -8136,163 +8456,6 @@
     ],
     "spellings": [
      "MCS AD AGENCY"
-    ]
-   }
-  },
-  {
-   "key": "BRANDONGUICHARDADVERTISING",
-   "name": "Brandon Guichard Advertising",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 5,
-    "priced": 5,
-    "usd": 34490,
-    "stations": [
-     "KARD",
-     "KTVE",
-     "WGNO",
-     "WNTZ"
-    ],
-    "clients": [
-     "Patricia Moore/Congress/LA/Dem",
-     "Patricia Moore/Congress/LA/Der",
-     "Lauren Jewett/US Congress/LA/Dem Invoice"
-    ],
-    "first": "2026-11-04",
-    "last": "2026-12-09",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 495251,
-    "media": 2500,
-    "rows": 97,
-    "media_cycle": 2500,
-    "cycle": 312038,
-    "years": {
-     "2020": 31762,
-     "2021": 89051,
-     "2022": 62400,
-     "2023": 124838,
-     "2024": 7000,
-     "2025": 38000,
-     "2026": 142200
-    },
-    "committees": 37,
-    "top": [
-     {
-      "f": "4623",
-      "n": "Scott Walker",
-      "p": "REP",
-      "usd": 48500,
-      "cycle": 48500
-     },
-     {
-      "f": "1190",
-      "n": "Shawn Wilson",
-      "p": "DEM",
-      "usd": 36714,
-      "cycle": 36714
-     },
-     {
-      "f": "5854",
-      "n": "Leon Roche",
-      "p": "DEM",
-      "usd": 34000,
-      "cycle": 34000
-     },
-     {
-      "f": "6596",
-      "n": "JUSTICE PAC",
-      "p": "OTH",
-      "usd": 28500,
-      "cycle": 28500
-     },
-     {
-      "f": "7263",
-      "n": "SAL BROCATO",
-      "p": "OTH",
-      "usd": 24500,
-      "cycle": 24500
-     },
-     {
-      "f": "3442",
-      "n": "Scott P. Illing",
-      "p": "REP",
-      "usd": 22750,
-      "cycle": 22750
-     },
-     {
-      "f": "2620",
-      "n": "Edwin M. Shorty, Jr.",
-      "p": "DEM",
-      "usd": 16500,
-      "cycle": 16500
-     },
-     {
-      "f": "5471",
-      "n": "Delisha Boyd",
-      "p": "DEM",
-      "usd": 13500,
-      "cycle": 13500
-     },
-     {
-      "f": "3760",
-      "n": "Wendell Jay Luneau",
-      "p": "DEM",
-      "usd": 12373,
-      "cycle": 12373
-     },
-     {
-      "f": "5219",
-      "n": "Elroy James",
-      "p": "DEM",
-      "usd": 10700,
-      "cycle": 10700
-     },
-     {
-      "f": "5599",
-      "n": "W. Keith Hinkley",
-      "p": "REP",
-      "usd": 8500,
-      "cycle": 8500
-     },
-     {
-      "f": "6569",
-      "n": "Brett Joseph Lawson",
-      "p": "OTH",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "2631",
-      "n": "Dana Henry",
-      "p": "DEM",
-      "usd": 8000,
-      "cycle": 8000
-     },
-     {
-      "f": "957",
-      "n": "Byron Lee",
-      "p": "DEM",
-      "usd": 7250,
-      "cycle": 7250
-     },
-     {
-      "f": "7517",
-      "n": "Jessica Raines",
-      "p": "OTH",
-      "usd": 6750,
-      "cycle": 6750
-     }
-    ],
-    "spellings": [
-     "BRANDON GUICHARD ADVERTISING",
-     "BRANDON GUICHARD",
-     "BRANDON GUICHARD ADVERTISING, LLC"
     ]
    }
   },
@@ -9457,164 +9620,6 @@
      "BRAVE NEW TELEVISION",
      "BRAVE NEW TELEVISION LLC",
      "BRAVENEW TELEVISION"
-    ]
-   }
-  },
-  {
-   "key": "BROWNPUBLICRELATIONSPOL",
-   "name": "Brown Public Relations LLC / POL",
-   "found_by": "political file",
-   "fcc": {
-    "docs": 29,
-    "priced": 2,
-    "usd": 14580,
-    "stations": [
-     "WUPL",
-     "WWL-TV"
-    ],
-    "clients": [
-     "Alliance for Good Government"
-    ],
-    "first": "2026-11-10",
-    "last": "2026-11-10",
-    "away": {
-     "docs": 0,
-     "usd": 0,
-     "clients": []
-    }
-   },
-   "paid": {
-    "total": 877384,
-    "media": 59294,
-    "rows": 237,
-    "media_cycle": 7350,
-    "cycle": 367708,
-    "years": {
-     "2017": 25490,
-     "2018": 34183,
-     "2019": 202284,
-     "2020": 78975,
-     "2021": 98863,
-     "2022": 69881,
-     "2023": 144834,
-     "2024": 13572,
-     "2025": 79470,
-     "2026": 129832
-    },
-    "committees": 163,
-    "top": [
-     {
-      "f": "1763",
-      "n": "William (Billy) Nungesser",
-      "p": "REP",
-      "usd": 39885,
-      "cycle": 20180
-     },
-     {
-      "f": "6600",
-      "n": "Michelle M. Woodfork",
-      "p": "DEM",
-      "usd": 16287,
-      "cycle": 16287
-     },
-     {
-      "f": "2603",
-      "n": "Darren Lombard",
-      "p": "DEM",
-      "usd": 16287,
-      "cycle": 16287
-     },
-     {
-      "f": "2781",
-      "n": "Dominick Impastato",
-      "p": "REP",
-      "usd": 12101,
-      "cycle": 12101
-     },
-     {
-      "f": "1498",
-      "n": "Ricky Templet",
-      "p": "REP",
-      "usd": 12101,
-      "cycle": 12101
-     },
-     {
-      "f": "7517",
-      "n": "Jessica Raines",
-      "p": "OTH",
-      "usd": 12008,
-      "cycle": 12008
-     },
-     {
-      "f": "5698",
-      "n": "Simone Levine",
-      "p": "DEM",
-      "usd": 11295,
-      "cycle": 11295
-     },
-     {
-      "f": "3731",
-      "n": "Stephanie Hilferty",
-      "p": "REP",
-      "usd": 19140,
-      "cycle": 11205
-     },
-     {
-      "f": "6646",
-      "n": "Joseph R. McMahon III",
-      "p": "OTH",
-      "usd": 10861,
-      "cycle": 10861
-     },
-     {
-      "f": "1796",
-      "n": "Arita Bohannan",
-      "p": "REP",
-      "usd": 21497,
-      "cycle": 10770
-     },
-     {
-      "f": "1374",
-      "n": "Hans J. Liljeberg",
-      "p": "REP",
-      "usd": 34482,
-      "cycle": 10295
-     },
-     {
-      "f": "4943",
-      "n": "Matthew Willard",
-      "p": "DEM",
-      "usd": 10015,
-      "cycle": 10015
-     },
-     {
-      "f": "1813",
-      "n": "Juana Marine-Lombard",
-      "p": "DEM",
-      "usd": 12569,
-      "cycle": 9542
-     },
-     {
-      "f": "2044",
-      "n": "Randy Smith",
-      "p": "REP",
-      "usd": 18326,
-      "cycle": 8977
-     },
-     {
-      "f": "1456",
-      "n": "Erroll G. Williams",
-      "p": "DEM",
-      "usd": 17184,
-      "cycle": 8835
-     }
-    ],
-    "spellings": [
-     "BROWN PUBLIC RELATIONS",
-     "BROWN PUBLIC RELATIONS LLC",
-     "BROWN PUBLIC RELATIONS, LLC",
-     "BROWN PUBLIC RELATIONS, L.L.C.",
-     "BROWN PUBLIC RELATIONS (ALLIANCE FOR GOOD GOV.)"
     ]
    }
   },
