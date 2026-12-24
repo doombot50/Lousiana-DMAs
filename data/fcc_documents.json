@@ -46468,6 +46468,30 @@
    "name_kind": "other",
    "read_at": "2026-10-25T01:53:09Z"
   },
+  "4412d4b3-285c-4796-ba47-8645bae2e3d4": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Fields/D/Senate",
+   "order_no": "1665432",
+   "invoice_no": null,
+   "flight": [
+    "12/09/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KQXL",
+   "path": "Political Files/2026/State",
+   "name": "1665432-FIELDS_D_SENATE-KQXL-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:41:49-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T17:50:10Z"
+  },
   "441406ca-11ef-4a8a-9c76-9687370462dc": {
    "kind": "order",
    "layout": "other",
@@ -67157,6 +67181,30 @@
    "uploaded": "2026-11-10T16:30:17-05:00",
    "name_kind": "invoice",
    "read_at": "2026-11-12T19:07:04Z"
+  },
+  "61693b8b-95d6-444a-a2ef-52d17cdc4fe8": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 8280.0,
+   "net": 7038.0,
+   "agency": "Alpha Media & Public Relations",
+   "advertiser": "Moore/D/Congress",
+   "order_no": "1664983",
+   "invoice_no": null,
+   "flight": [
+    "12/08/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KQXL",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1664983-MOORE_D_CONGRESS-KQXL-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:42:41-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T17:50:10Z"
   },
   "61816f08-68bd-4e11-864e-13b44a398441": {
    "kind": "order",
@@ -130532,6 +130580,30 @@
    "name_kind": "other",
    "read_at": "2026-10-26T03:05:28Z"
   },
+  "b9ebdace-bc56-4c91-98bc-1d868a042241": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 14680.0,
+   "net": 12478.0,
+   "agency": "Alpha Media & Public Relations",
+   "advertiser": "Moore/D/Congress",
+   "order_no": "1662621",
+   "invoice_no": null,
+   "flight": [
+    "12/02/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KQXL",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1662621-MOORE_D_CONGRESS-KQXL-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:42:41-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T17:50:10Z"
+  },
   "b9f73ba9-aaeb-414b-b7f8-fdd1277447d7": {
    "kind": "order",
    "layout": "contract",
@@ -148610,6 +148682,30 @@
    "uploaded": "2026-04-03T16:08:47-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T16:49:42Z"
+  },
+  "d2340676-38e9-4190-b10a-8295b079bb9d": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Banks/D/Congress",
+   "order_no": "1662252",
+   "invoice_no": null,
+   "flight": [
+    "12/02/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KQXL",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1662252-BANKS_D_CONGRESS-KQXL-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:42:41-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T17:50:10Z"
   },
   "d2376087-b2f1-491e-8896-2150eb00ef33": {
    "kind": "request",
@@ -179394,9 +179490,33 @@
    "uploaded": "2026-04-07T13:25:53-04:00",
    "name_kind": "other",
    "read_at": "2026-10-26T08:05:54Z"
+  },
+  "fffa3a33-5a43-4167-8e82-3c29d54723fd": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Banks/D/Congress",
+   "order_no": "1664955",
+   "invoice_no": null,
+   "flight": [
+    "12/09/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KQXL",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1664955-BANKS_D_CONGRESS-KQXL-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:42:41-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T17:50:10Z"
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-24T03:35:57Z",
+ "updated": "2026-12-24T17:50:56Z",
  "blocked": null
 }
