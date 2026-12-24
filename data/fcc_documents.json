@@ -1572,6 +1572,30 @@
    "name_kind": "other",
    "read_at": "2026-12-08T22:40:39Z"
   },
+  "0288f4f6-b6de-4aad-8156-5a76590ab837": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Banks/D/Congress",
+   "order_no": "1664964",
+   "invoice_no": null,
+   "flight": [
+    "12/09/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WXOK",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1664964-BANKS_D_CONGRESS-WXOK-AM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T12:50:03-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
+  },
   "028d086a-3a0c-43f2-ad8b-904ca2610491": {
    "kind": "invoice",
    "layout": "invoice",
@@ -26301,6 +26325,30 @@
    "name_kind": "invoice",
    "read_at": "2026-11-03T18:39:00Z"
   },
+  "256caec8-9e6c-494a-95c6-e812ccefea5d": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 7650.0,
+   "net": 6502.5,
+   "agency": "Alpha Media & Public Relations",
+   "advertiser": "Moore/D/Congress",
+   "order_no": "1664995",
+   "invoice_no": null,
+   "flight": [
+    "12/08/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WEMX",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1664995-MOORE_D_CONGRESS-WEMX-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:50:56-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
+  },
   "2572a149-7ec7-4509-8b23-db4ba604da6f": {
    "kind": "invoice",
    "layout": "invoice",
@@ -42118,6 +42166,30 @@
    "name_kind": "other",
    "read_at": "2026-10-26T02:45:22Z"
   },
+  "3d0c9bea-777f-458a-bcc5-5b7ef6c3a6be": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 12620.0,
+   "net": 10727.0,
+   "agency": "Alpha Media & Public Relations",
+   "advertiser": "Moore/D/Congress",
+   "order_no": "1662640",
+   "invoice_no": null,
+   "flight": [
+    "12/02/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WEMX",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1662640-MOORE_D_CONGRESS-WMEX-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:50:56-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
+  },
   "3d1ab418-b9ac-4446-8ca8-ed40c2bee946": {
    "kind": "order",
    "layout": "contract",
@@ -42159,6 +42231,30 @@
    "uploaded": "2026-10-23T14:01:59-04:00",
    "name_kind": "other",
    "read_at": "2026-10-24T02:12:15Z"
+  },
+  "3d386a17-8d6d-4a02-88c7-2001f53865ee": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Fields/D/Senate",
+   "order_no": "1665440",
+   "invoice_no": null,
+   "flight": [
+    "12/09/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WEMX",
+   "path": "Political Files/2026/State",
+   "name": "1665440-FIELDS_D_SENATE-WEMX-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:50:25-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
   },
   "3d3889e7-c21e-404e-84d0-5b0c14369b4a": {
    "kind": "invoice",
@@ -80077,6 +80173,30 @@
    "name_kind": "other",
    "read_at": "2026-10-24T02:38:21Z"
   },
+  "73ecce99-bbf0-4d58-a8d7-23bdc411cdfd": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Fields/D/Senate",
+   "order_no": "1665434",
+   "invoice_no": null,
+   "flight": [
+    "12/09/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WXOK",
+   "path": "Political Files/2026/State",
+   "name": "1665434-FIELDS_D_SENATE-WXOK-AM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T12:50:31-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
+  },
   "73f0e374-7d06-4ae3-983f-557b91462d79": {
    "kind": "invoice",
    "layout": "invoice",
@@ -101074,6 +101194,30 @@
    "uploaded": "2026-10-15T09:47:37-04:00",
    "name_kind": "other",
    "read_at": "2026-10-25T15:25:46Z"
+  },
+  "900a3ee8-608e-4337-9bc3-5764c9954d52": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Banks/D/Congress",
+   "order_no": "1664962",
+   "invoice_no": null,
+   "flight": [
+    "12/09/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WEMX",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1664962-BANKS_D_CONGRESS-WEMX-FM INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:50:56-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
   },
   "900ecc8e-46c8-44ae-8cec-369ce9a43578": {
    "kind": "order",
@@ -164370,6 +164514,30 @@
    "name_kind": "aired",
    "read_at": "2026-10-29T17:08:04Z"
   },
+  "e9800098-4ec2-4271-9788-dfc9095cd405": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Banks/D/Congress",
+   "order_no": "1662260",
+   "invoice_no": null,
+   "flight": [
+    "12/02/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WEMX",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1662260-BANKS_D_CONGRESS-WEMX-FM INVOICE DEC2026",
+   "uploaded": "2026-12-23T11:50:56-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-24T03:34:56Z"
+  },
   "e980497a-0840-4d5a-aece-4e9c059eb1b1": {
    "kind": "request",
    "layout": "nab",
@@ -179229,6 +179397,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-23T18:05:56Z",
+ "updated": "2026-12-24T03:35:57Z",
  "blocked": null
 }
