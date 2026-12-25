@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24",
- "data_through": "2026-12-18",
+ "generated": "2026-12-25",
+ "data_through": "2026-12-25",
  "cycle_from": 2023,
- "documents_read": 8238,
+ "documents_read": 8240,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -5500,9 +5500,9 @@
    "name": "KATZ MEDIA GROUP",
    "found_by": "political file",
    "fcc": {
-    "docs": 47,
-    "priced": 39,
-    "usd": 114795,
+    "docs": 48,
+    "priced": 40,
+    "usd": 115367,
     "stations": [
      "KDKS",
      "KEEL",
@@ -5510,6 +5510,7 @@
      "WBRP",
      "WDGL",
      "WNXX",
+     "WRQQ",
      "WTGE",
      "WWL"
     ],
@@ -5523,10 +5524,11 @@
      "m Louisiana Freedom Fund",
      "John E Atkins Campaign",
      "m Cajun PAC II",
-     "First Principles PAC"
+     "First Principles PAC",
+     "Firment/R/Congress"
     ],
     "first": "2026-01-30",
-    "last": "2026-12-10",
+    "last": "2026-12-23",
     "away": {
      "docs": 0,
      "usd": 0,

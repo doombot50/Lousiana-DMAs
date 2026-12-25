@@ -92957,6 +92957,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T19:53:16Z"
   },
+  "845dc841-789d-4539-adf8-0fc13e5123ee": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": null,
+   "net": null,
+   "agency": null,
+   "advertiser": "Banks/D/Congress",
+   "order_no": "1662266",
+   "invoice_no": null,
+   "flight": [
+    "12/02/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WRQQ",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1662266-BANKS_D_CONGRESS-WRQQ-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T12:32:06-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-25T03:21:02Z"
+  },
   "845ef8e8-4392-403a-a355-6368860ace1d": {
    "kind": "invoice",
    "layout": "invoice",
@@ -169651,6 +169675,30 @@
    "name_kind": "invoice",
    "read_at": "2026-10-27T14:53:59Z"
   },
+  "f134bd87-3635-49aa-8306-3c30a550c0c1": {
+   "kind": "invoice",
+   "layout": "invoice",
+   "gross": 572.0,
+   "net": 486.2,
+   "agency": "Katz Media Group",
+   "advertiser": "Firment/R/Congress",
+   "order_no": "1665131",
+   "invoice_no": null,
+   "flight": [
+    "12/06/26",
+    "12/12/26"
+   ],
+   "reissue": false,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WRQQ",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "1665131-FIRMENT_R_CONGRESS-WRQQ-FM-INVOICE DEC2026",
+   "uploaded": "2026-12-23T12:32:40-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-25T03:21:02Z"
+  },
   "f13aa08c-c815-48e9-abbc-6ad09ae33aef": {
    "kind": "other",
    "layout": "other",
@@ -179517,6 +179565,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-24T17:50:56Z",
+ "updated": "2026-12-25T03:21:31Z",
  "blocked": null
 }
