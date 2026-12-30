@@ -1,7 +1,7 @@
 {
  "source": "FCC public inspection files, political file folders (publicfiles.fcc.gov)",
  "media": "dbs",
- "scraped": "2026-12-30T03:46:57Z",
+ "scraped": "2026-12-30T18:42:25Z",
  "years": [
   2026,
   2027
@@ -13,7 +13,7 @@
    "facility_id": "DIRECTV",
    "root_folder": "23e667b6-8d7f-f8a8-baf0-bea543cb9364",
    "profile": "dbs-profile/directv",
-   "scraped_at": "2026-12-30T03:46:25Z",
+   "scraped_at": "2026-12-30T18:38:37Z",
    "year_folders": {
     "2016": "cf6bbbbc-5cde-3653-6860-e704bff0977c",
     "2017": "bf9175cf-ce6c-6a82-936c-c1fcf25304a8",
@@ -2654,12 +2654,14 @@
    "stale": false
   }
  ],
- "failed": [],
+ "failed": [
+  "DISH"
+ ],
  "unmatched": [],
  "no_online_file": [],
  "blocked": null,
  "attempted": {
-  "DIRECTV": "2026-12-30T03:46:25Z",
-  "DISH": "2026-12-30T03:46:25Z"
+  "DIRECTV": "2026-12-30T18:38:37Z",
+  "DISH": "2026-12-30T18:38:37Z"
  }
 }
