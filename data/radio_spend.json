@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-31",
  "source": "Louisiana Ethics Administration expenditure filings via .la_cache",
- "rows_scanned": 1517082,
+ "rows_scanned": 1517101,
  "data_through": "2026-12-25",
  "years_covered": [
   2000,
@@ -10,7 +10,7 @@
  "years_missing": [
   2008
  ],
- "total_spend": 13291386.87,
+ "total_spend": 13291836.87,
  "gov_year_share": 0.5422,
  "by_year": {
   "2000": 27912.25,
@@ -4270,7 +4270,7 @@
  ],
  "classified_spend": 11230210.44,
  "unclassified_tail": {
-  "amount": 2061176.43,
+  "amount": 2061626.43,
   "stations": 254,
   "note": "identifiable as radio by an explicit band marker, but not in the verified station reference — a long tail of small stations, the largest about $55K"
  },
@@ -4358,7 +4358,7 @@
   },
   {
    "category": "Unclassified (long tail)",
-   "spend": 2061176.43,
+   "spend": 2061626.43,
    "stations": 254,
    "rows": 0,
    "committees": 0,
@@ -7337,22 +7337,22 @@
     2024,
     2026
    ],
-   "total": 697876.52,
+   "total": 698326.52,
    "categories": [
     {
      "category": "News/Talk",
      "spend": 249478.14,
-     "share": 0.3575
+     "share": 0.3573
     },
     {
      "category": "Black-audience",
      "spend": 201182.65,
-     "share": 0.2883
+     "share": 0.2881
     },
     {
      "category": "Unclassified (long tail)",
-     "spend": 125611.88,
-     "share": 0.18
+     "spend": 126061.88,
+     "share": 0.1805
     },
     {
      "category": "Country",
@@ -7382,7 +7382,7 @@
     {
      "category": "Christian",
      "spend": 4501.36,
-     "share": 0.0065
+     "share": 0.0064
     },
     {
      "category": "Spanish",
@@ -7623,12 +7623,12 @@
  "caveats": {
   "classified_share": 0.8449,
   "unclassified_station_shaped": {
-   "amount": 2061176.43,
+   "amount": 2061626.43,
    "calls": 254,
    "note": "in the total and shown as its own bucket, but absent from the format breakdown"
   },
   "name_collisions_rejected": {
-   "amount": 9262574.1,
+   "amount": 9262824.1,
    "examples": [
     "WORD",
     "WEST",
