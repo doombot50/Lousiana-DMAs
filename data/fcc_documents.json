@@ -23916,6 +23916,27 @@
    "name_kind": "order",
    "read_at": "2026-10-20T20:13:18Z"
   },
+  "21ba7366-5a20-4048-9cab-b9373a218423": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1678.75,
+   "net": 1678.75,
+   "agency": null,
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": "38931938",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WJBO",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "chauna_banks_for_congress_invoice_5524693081_1100699754",
+   "uploaded": "2026-12-30T21:54:52-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-31T03:56:16Z"
+  },
   "21c06557-2280-4098-bdc1-bd9b5db2f4c6": {
    "kind": "request",
    "layout": "nab",
@@ -30269,6 +30290,27 @@
    "uploaded": "2026-05-06T09:57:49-04:00",
    "name_kind": "invoice",
    "read_at": "2026-10-27T20:04:19Z"
+  },
+  "2b1e8988-771e-482e-afa7-7f860a0e99fa": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1421.5,
+   "net": 1421.5,
+   "agency": null,
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": "38931866",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "KRVE",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "chauna_banks_for_congress_invoice_5524693079_1100699725",
+   "uploaded": "2026-12-30T21:54:53-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-31T03:56:16Z"
   },
   "2b1f0c6e-e30e-4ca2-a230-b44a9d691e5a": {
    "kind": "order",
@@ -149655,6 +149697,27 @@
    "name_kind": "order",
    "read_at": "2026-11-14T03:32:42Z"
   },
+  "d3149928-16ea-453f-80d9-844ead8216a7": {
+   "kind": "order",
+   "layout": "contract",
+   "gross": 1687.25,
+   "net": 1687.25,
+   "agency": null,
+   "advertiser": "Chauna Banks for Congress",
+   "order_no": "38931939",
+   "invoice_no": null,
+   "flight": null,
+   "reissue": null,
+   "status": "read",
+   "via": "text",
+   "media": "radio",
+   "call": "WYNK",
+   "path": "Political Files/2026/Federal/US House",
+   "name": "chauna_banks_for_congress_invoice_5524693080_1100699727",
+   "uploaded": "2026-12-30T21:54:54-05:00",
+   "name_kind": "invoice",
+   "read_at": "2026-12-31T03:56:16Z"
+  },
   "d315ec49-a3e7-4e5a-b744-9a697fab154b": {
    "kind": "order",
    "layout": "order",
@@ -180018,6 +180081,6 @@
   }
  },
  "source": "FCC political-file documents (publicfiles.fcc.gov), read with pdftotext",
- "updated": "2026-12-30T18:44:22Z",
+ "updated": "2026-12-31T03:56:47Z",
  "blocked": null
 }
