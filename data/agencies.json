@@ -2,7 +2,7 @@
  "generated": "2027-01-01",
  "data_through": "2026-12-25",
  "cycle_from": 2024,
- "documents_read": 8263,
+ "documents_read": 8264,
  "caveats": [
   "An agency named in a political-file document placed that buy; what committees paid it in the state filings can include production and consulting as well as airtime. `media` is the part whose description says TV, television, broadcast, air time or a media buy.",
   "Federal campaigns report to the FEC, not the state, so an agency that buys only for federal candidates shows political-file orders and no state payments.",
@@ -20864,6 +20864,27 @@
     ],
     "first": "2026-10-22",
     "last": "2026-10-22",
+    "away": {
+     "docs": 0,
+     "usd": 0,
+     "clients": []
+    }
+   }
+  },
+  {
+   "key": "MADHIVE",
+   "name": "MadHive",
+   "found_by": "political file",
+   "fcc": {
+    "docs": 1,
+    "priced": 0,
+    "usd": 0,
+    "stations": [
+     "007036"
+    ],
+    "clients": [],
+    "first": "2026-12-31",
+    "last": "2026-12-31",
     "away": {
      "docs": 0,
      "usd": 0,
